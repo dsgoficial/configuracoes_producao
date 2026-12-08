@@ -3838,6 +3838,13 @@
         },
         {
             "schema": "edgv",
+            "camada": "llp_delimitacao_fisica_l",
+            "subfase": "Extração de Área sem Dados",
+            "camada_apontamento": false,
+            "camada_incomum": false
+        },
+        {
+            "schema": "edgv",
             "camada": "delimitador_area_edificada_l",
             "subfase": "Extração de Edificação",
             "camada_apontamento": false,

@@ -1188,6 +1188,13 @@
         },
         {
             "schema": "edgv",
+            "camada": "llp_delimitacao_fisica_l",
+            "subfase": "Extração de Área sem Dados",
+            "camada_apontamento": false,
+            "camada_incomum": false
+        },
+        {
+            "schema": "edgv",
             "camada": "aux_observacao_p",
             "subfase": "Extração de Ferrovia",
             "camada_apontamento": false,
