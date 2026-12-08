@@ -1,8 +1,8 @@
 {
-    "nome": "Conjunto de dados geoespaciais vetoriais para EDGV 3.0 Topo 2.0 v1.0.1",
+    "nome": "Conjunto de dados geoespaciais vetoriais para EDGV 3.0 Topo 2.0 v1.0.2",
     "descricao": "Linha de produção padrão para vetores da EDGV",
-    "versao": "1.0.1",
-    "nome_abrev": "cdgv_edgv_3topo20_v1.0.1",
+    "versao": "1.0.2",
+    "nome_abrev": "cdgv_edgv_3topo20_v1.0.2",
     "tipo_produto_id": 7,
     "fases": [
         {
@@ -88,19 +88,9 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Ferrovia",
-                    "subfase_posterior": "Extração de Ferrovia",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração da Hidrografia e Altimetria",
                     "subfase_posterior": "Extração de Elemento Hidrográfico",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração da Hidrografia e Altimetria",
-                    "subfase_posterior": "Extração da Hidrografia e Altimetria",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Topônimos",
@@ -108,11 +98,6 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Topônimos",
-                    "subfase_posterior": "Extração de Topônimos",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Vias de Deslocamento",
                     "subfase_posterior": "Extração de Área sem Dados",
                     "tipo_pre_requisito_id": 1
@@ -121,11 +106,6 @@
                     "subfase_anterior": "Extração de Vias de Deslocamento",
                     "subfase_posterior": "Extração de Interseção de Hidrografia e Transporte",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Vias de Deslocamento",
-                    "subfase_posterior": "Extração de Vias de Deslocamento",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Elemento Hidrográfico",
@@ -138,11 +118,6 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Elemento Hidrográfico",
-                    "subfase_posterior": "Extração de Elemento Hidrográfico",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Vias de Deslocamento",
                     "subfase_posterior": "Extração de Limites",
                     "tipo_pre_requisito_id": 1
@@ -171,11 +146,6 @@
                     "subfase_anterior": "Extração de Elemento Hidrográfico",
                     "subfase_posterior": "Extração de Área Edificada",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Área sem Dados",
-                    "subfase_posterior": "Extração de Área sem Dados",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Limites",
@@ -183,21 +153,11 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Limites",
-                    "subfase_posterior": "Extração de Limites",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Interseção de Hidrografia e Transporte",
                     "subfase_posterior": "Verificação Final",
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Interseção de Hidrografia e Transporte",
-                    "subfase_posterior": "Extração de Interseção de Hidrografia e Transporte",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Vias de Deslocamento",
                     "subfase_posterior": "Extração de Edificação",
                     "tipo_pre_requisito_id": 1
@@ -236,11 +196,6 @@
                     "subfase_anterior": "Extração de Área Edificada",
                     "subfase_posterior": "Extração de Vegetação",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Área Edificada",
-                    "subfase_posterior": "Extração de Área Edificada",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Vias de Deslocamento",
@@ -268,34 +223,14 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Edificação",
-                    "subfase_posterior": "Extração de Edificação",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Vegetação",
                     "subfase_posterior": "Verificação Final",
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Vegetação",
-                    "subfase_posterior": "Extração de Vegetação",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Planimetria",
                     "subfase_posterior": "Verificação Final",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Planimetria",
-                    "subfase_posterior": "Extração de Planimetria",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Verificação Final",
-                    "subfase_posterior": "Verificação Final",
-                    "tipo_pre_requisito_id": 2
                 }
             ]
         },
