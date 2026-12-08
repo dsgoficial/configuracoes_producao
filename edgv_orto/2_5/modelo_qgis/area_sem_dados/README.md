@@ -287,7 +287,7 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 
 - arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/area_sem_dados/identificar_pontas_soltas_pequenas_delimitador_area_sem_dados_l.model3
 - camadas do pontas livre de primeira ordem: infra_ferrovia_l,infra_mobilidade_urbana_l,infra_travessia_hidroviaria_l,infra_via_deslocamento_l
-- raio de busca: 1000 m (0.01 grau)
+- raio de busca: 11 m (0.0001 grau)
 - tamanho: 5 m (0.00005 grau)
 - nome camada flags: flags_pontas_soltas_pequenas
 
@@ -314,3 +314,20 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 - camadas de restrição: delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l
 - processos utilizados: Build Polygons From Center Points and Boundaries 
 - nome camada de flags: flag_llp_area_sem_dados_a, flag_vertices_invalidos, flag_delimitadores_nao_utilizados, flag_poligonos_sem_centroide
+
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` nos modelos de pontas soltas pequenas e de elementos pequenos na rede passou de `0.01` para `0.0001` grau no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), como a Topo 2.0 fez nos commits 75ab12b e f7233a4. Com o raio de 1,1 km, uma ponta presa na rede saía como solta só por haver uma linha de filtro a até 1,1 km dela.
+
+Aqui muda o passo 21, no arquivo `identificar_pontas_soltas_pequenas_delimitador_area_sem_dados_l.model3` e no passo embutido de `workflow/area_sem_dados_cdgv_orto_25.workflow`. A prova A/B está no README de transportes (`modelo_qgis/transportes/README.md`).
+
+**O passo 21 passou a embutir o modelo da área sem dados (decisão do chefe, 2026-12-08).** Até aqui o passo embutia o modelo de transportes ("Identifica pontas soltas pequenas transportes", grupo `CDGV_EDGV_Topo`, filtro `infra_*`), diferente do arquivo da pasta. Agora o passo é igual byte a byte ao `identificar_pontas_soltas_pequenas_delimitador_area_sem_dados_l.model3` ("Identifica pontas soltas pequenas area sem dados", grupo `CDGV_EDGV_Orto`), com o filtro `delimitador_massa_dagua_l`, `elemnat_trecho_drenagem_l`, `infra_barragem_l`, `infra_ferrovia_l` e `infra_via_deslocamento_l` e o raio de 0,0001. O displayName ("Identificar pontas soltas pequenas nas linhas"), o `onFlagsRaised` (`halt`) e o `flagLayerNames` (`flags_pontas_soltas_pequenas`, a saída que o modelo produz) ficaram como estavam.
+
+Prova A/B no banco de teste Orto 2.5 descartável, com o projeto em EPSG:4674 e as camadas de linha da subfase "Extração de Área sem Dados" da linha de produção (`elemnat_curva_nivel_l`, `elemnat_elemento_hidrografico_l`, `elemnat_trecho_drenagem_l`, `infra_barragem_l`, `infra_ferrovia_l`, `infra_via_deslocamento_l`, `delimitador_area_sem_dados_l`, `delimitador_massa_dagua_l`, `delimitador_elemento_hidrografico_l`) e `aux_moldura_a`. O passo rodou como o DSGTools roda o item do workflow (`DSGToolsWorkflowItem`, DSGTools `dev` fd544bb3), o de antes (o workflow em 180d208) e o de depois no mesmo processo, em dois processos com o mesmo resultado. Trechos de 0,00003 grau (cerca de 3,3 m), abaixo do `MIN_LENGTH` de 0,00005:
+
+- D1, delimitador que sai do interior de outro delimitador e acaba solto: apontado antes e depois. É a ponta solta curta verdadeira, e o modelo antigo também a pegava.
+- D2, delimitador que sai de um vértice partilhado e acaba no início de uma drenagem: apontado antes, não depois. A drenagem não era filtro no modelo de transportes.
+- T1, ramal de ferrovia que liga a principal a outra ferrovia, com uma via a cerca de 700 m: apontado antes, não depois. Saía pelo raio de 1,1 km.
+- T3, ramal de ferrovia que acaba no início de uma via: não sai nem antes nem depois (a via é filtro nos dois).
+
+Antes, 3 apontamentos (T1, D1 e D2). Depois, 1 (D1). O workflow pausa nos dois, porque o passo segue com camada de flag declarada. Não há caso de ponta solta verdadeira que saia só depois: o modelo novo tem mais filtros e raio menor, e o que ele aponta a mais é só o ramal ligado nas duas pontas com um filtro a menos de 11 m da ponta presa no interior da rede, que é a pendência do algoritmo descrita no README de transportes.

@@ -198,11 +198,13 @@ Organização dos dados:
 - camadas: infra_ferrovia_l
 - nome camada flags: flags_elem_rede_nao_segmentados
 
-## 22. Identificar elementos pequenos na rede
-- arquivo: identificar_elementos_pequenos_na_rede.model3
-- camadas do pontas livre de primeira ordem: infra_ferrovia_l
+## 22. Identificar pontas soltas pequenas nas linhas
+- arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/transportes/identificar_pontas_soltas_pequenas_via.model3 (o mesmo modelo do workflow de via de deslocamento; item 23 da lista do workflow)
+- camadas: as camadas de linha do projeto, menos rascunho, revisão, validação, aux, moldura e flags; filtro: infra_via_deslocamento_l
 - tamanho: 5 m (0.00005 grau)
-- nome camada flags: flags_linhas_pequenas
+- raio de busca: 11 m (0.0001 grau)
+- nome camada flags: flags_pontas_soltas_pequenas
+- correção (2026-12-08): esta seção apontava o `identificar_elementos_pequenos_na_rede.model3`, que o workflow da ferrovia não embute.
 
 ## 23. Identificar erros na construção das redes de ferroviárias
 
@@ -234,3 +236,16 @@ Organização dos dados:
 
 
 
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` nos modelos de pontas soltas pequenas e de elementos pequenos na rede passou de `0.01` para `0.0001` grau no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), como a Topo 2.0 fez nos commits 75ab12b e f7233a4. Com o raio de 1,1 km, uma ponta presa na rede saía como solta só por haver uma linha de filtro a até 1,1 km dela.
+
+Aqui muda o passo 22, que embute `transportes/identificar_pontas_soltas_pequenas_via.model3`, e o passo do workflow segue igual byte a byte ao arquivo. A prova A/B está no README de transportes (`modelo_qgis/transportes/README.md`).
+
+## Camada de flag do passo de pontas soltas pequenas (2026-12-08)
+
+O passo 22 (item 23 da lista do workflow) não declarava camada de flag (`flagLayerNames` vazio), e passou a declarar `flags_pontas_soltas_pequenas`, a saída do modelo, como o mesmo passo do workflow de via de deslocamento. Vazio não era intencional: o DSGTools só dá o status "finished with flags" quando uma camada de saída com nome em `flagLayerNames` tem feição (`workflowItem.py`, `getOnFinishedFunction`, linhas 459 a 467, DSGTools `dev` fd544bb3), e o workflow só pausa nesse status (`workflow.py`, `postProcessWorkflowItem`, linhas 247 a 254). O `onFlagsRaised` não entra nessa decisão. Com a lista vazia, o passo terminava como "finished" mesmo com apontamento, o workflow seguia, e a camada de flag nem era carregada.
+
+Prova no banco de teste Orto 2.5 descartável, projeto em EPSG:4674 com as camadas de linha da subfase "Extração de Ferrovia" (só `infra_ferrovia_l`) e `aux_moldura_a`, rodando o item como o DSGTools roda (`DSGToolsWorkflowItem`): com 1 apontamento, o passo de antes terminou "finished" e o workflow não pausou; o de depois terminou "finished with flags" e o workflow pausou.
+
+Fica para o chefe: a subfase "Extração de Ferrovia" não carrega `infra_via_deslocamento_l`, que é a camada de filtro deste modelo. Sem ela no projeto, o ramal de ferrovia que acaba numa via sai apontado nessa subfase (o ramal da prova acima é esse caso).

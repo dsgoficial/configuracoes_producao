@@ -208,8 +208,10 @@ Organização dos dados:
 
 # 22. Identificar Pontas Soltas Pequenas
 
-- arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/transportes/identificar_pontas_soltas_pequenas_via.model3.model3
+- arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/transportes/identificar_pontas_soltas_pequenas_via.model3
 - camadas: infra_ferrovia_l,infra_via_deslocamento_l
+- tamanho: 5 m (0.00005 grau)
+- raio de busca: 11 m (0.0001 grau)
 - camada de moldura: aux_moldura_area_continua_a | aux_moldura_a | moldura
 - nome camada flags: flags_pontas_soltas_pequenas
 
@@ -274,3 +276,22 @@ Organização dos dados:
 
 
 
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` nos modelos de pontas soltas pequenas e de elementos pequenos na rede passou de `0.01` para `0.0001` grau no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), como a Topo 2.0 fez nos commits 75ab12b e f7233a4. Com o raio de 1,1 km, uma ponta presa na rede saía como solta só por haver uma linha de filtro a até 1,1 km dela.
+
+Neste tema mudam:
+
+- `identificar_pontas_soltas_pequenas_via.model3`, em lote (`batchrunalgorithmwithgeographicboundsconstraint`). O passo "Identificar pontas soltas pequenas nas linhas" embute este modelo no `workflow/via_deslocamento_cdgv_orto.workflow` e no `workflow/ferrovia_cdgv_orto.workflow` (item 23 da lista de cada um), e os dois passos seguem iguais byte a byte ao arquivo.
+- `identificar_elementos_pequenos_na_rede_transportes.model3`, nas duas chamadas diretas (ferrovia e via). Nenhum workflow embute este modelo. Ele não tem linha de filtro, e sem filtro o raio não muda o que sai: o `identifyDangles` só usa o raio na etapa do filtro (lido no código do DSGTools `dev` fd544bb3, não medido aqui; o gêmeo da Topo 2.0, `edgv_topo/2_0/modelo_qgis/orto/transportes/README.md`, mediu 3 apontamentos antes e 3 depois).
+
+Prova A/B no banco de teste Orto 2.5 descartável, com o projeto em EPSG:4674 (`infra_ferrovia_l`, `infra_via_deslocamento_l` e `aux_moldura_a`, todas as camadas que o modelo lê). O modelo de antes e o de depois rodaram no mesmo processo, sobre o mesmo dado, em dois processos com o mesmo resultado. Os ramais têm 0,00003 grau (cerca de 3,3 m), abaixo do `MIN_LENGTH` de 0,00005, e saem de uma ferrovia principal:
+
+- F1, que sai do interior da principal e acaba solto: apontado nos dois raios.
+- F3, que sai do interior da principal e acaba no início de outra ferrovia, com a via mais próxima a cerca de 520 m: apontado antes, e não depois. Com o raio de 1,1 km, a ponta presa no interior da principal não toca a camada de filtro (`infra_via_deslocamento_l`) e tem uma via no raio, e sai como solta antes de o algoritmo ver que ela toca outra ferrovia.
+- F2, que sai do interior da principal e acaba no início da via R1, com a via R2 paralela a cerca de 440 m: apontado nos dois raios. A ponta que toca a via não conta como solta, mas a outra ponta, presa no interior da principal, tem a R1 a 3,3 m, dentro dos dois raios, e sai pela mesma regra do F3.
+- F4, controle do F2: igual a ele, mas sai de um ponto que é extremidade de três linhas (a principal partida ali), e esse ponto não é candidato a ponta solta. Não sai em raio nenhum.
+
+Antes, 3 apontamentos (F1, F2 e F3). Depois, 2 (F1 e F2). Na Topo 2.0 o ramal que acaba na via deixou de sair, porque lá o `MIN_LENGTH` é maior que o raio novo e o plugin ainda não tinha o conserto da ponta que toca o filtro.
+
+**A pendência do algoritmo.** Com o `MIN_LENGTH` de 0,00005 grau abaixo do raio de 0,0001, o ramal curto que liga a rede ao filtro sempre tem o filtro no raio da ponta presa no interior da rede. O `identifyDangles` de fronteira aponta essa ponta já na etapa do filtro (`identifyDanglesAlgorithm.py`, `getDanglesWithFilterLayers`, linhas 527 a 532, e a união na linha 235), sem a conferência de ligação com a própria camada que a etapa seguinte faz (linha 423), no DSGTools `dev` fd544bb3. É defeito do plugin, e o raio de 0,01 também não o evitava.

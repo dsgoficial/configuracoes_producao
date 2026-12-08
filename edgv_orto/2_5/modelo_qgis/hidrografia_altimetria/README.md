@@ -54,7 +54,7 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 25. Fechar polígonos de elementos hidrográficos e construir ilhas;
 26. Corrigir atributação dentro_de_poligono nas drenagens;
 27. Unir drenagens;
-28. Identificar drenagens de primeira ordem menores que o tamanho mínimo;
+28. Identificar elementos pequenos na rede de drenagem;
 29. Identificar erros na construção da rede de drenagem;
 30. Identificar linhas segmentadas com mesmo conjunto de atributos;
 31. Linha para multipart (drenagens);
@@ -325,12 +325,20 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 - para após a execução? Somente se tiver flags
 - Texto para tooltip: Realiza a união de trechos de drenagem que compartilham extremidades e possuem os mesmos atributos, criando uma rede hidrográfica contínua.
 
-### 28. Identificar drenagens de primeira ordem menores que o tamanho mínimo
+### 28. Identificar elementos pequenos na rede de drenagem
 
-- arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/hidrografia_altimetria/identificar_pontas_soltas_pequenas_hidrografia.model3
-- camada: elemnat_trecho_drenagem_l
-- tamanho: 1000 m (0.01 grau)
+- arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/hidrografia_altimetria/identificar_elementos_pequenos_na_rede.model3
+- processos utilizados: Identify Small First Order Dangles na elemnat_trecho_drenagem_l (tamanho 0.001 grau, cerca de 110 m; raio de busca 0.0001 grau, cerca de 11 m; filtro delimitador_massa_dagua_l, infra_barragem_l) e Identify Small Lines em lote na delimitador_massa_dagua_l e na infra_barragem_l (tolerância 0.00001 grau)
 - nome camada flags: flags_linhas_pequenas
+- correção (2026-12-08): esta seção apontava o `identificar_pontas_soltas_pequenas_hidrografia.model3`, que nenhum passo do workflow embute. O passo 28 de `workflow/hidrografia_altimetria_cdgv_orto_25.workflow` embute este modelo, e o raio dele já era 0.0001.
+
+#### Modelo solto: identificar_pontas_soltas_pequenas_hidrografia.model3
+
+- arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/hidrografia_altimetria/identificar_pontas_soltas_pequenas_hidrografia.model3 (nenhum workflow da Orto 2.5 o embute)
+- camada: elemnat_trecho_drenagem_l; filtro: delimitador_massa_dagua_l, infra_barragem_l
+- tamanho: 5 m (0.00005 grau)
+- raio de busca: 11 m (0.0001 grau)
+- nome camada flags: flags_pontas_soltas_pequenas
 - dependência da condição (2026-12-08): o filho `native:condition_1` ("Tem drenagens") testa `@elemnat_trecho_drenagem_l_OUTPUT` e passou a depender do filho que produz essa variável (`dsgtools:stringcsvtofirstlayerwithelementsalgorithm_1`). Sem a dependência, o QGIS podia rodar a condição antes do produtor, a variável saía NULL e a conferência era pulada sem erro: num banco de teste Orto 2.5, 3 de 9 processos do QGIS 4 saíram sem apontamento antes do conserto e 9 de 9 com o apontamento depois. O mesmo conserto da Topo 2.0 (`edgv_topo/2_0/modelo_qgis/orto/hidrografia_altimetria/README.md`, rodada 6). Nenhum workflow da Orto 2.5 embute este modelo.
 
 ### 29. Identificação de erros na construção da rede de drenagem
@@ -467,3 +475,9 @@ if(@productiontools_scale = 25000, 10, if(@productiontools_scale = 50000, 20, if
 - admite falsos positivos? Raramente
 - para após a execução? Somente se tiver flags
 - Texto para tooltip: Este processo identifica inconsistências nos relacionamentos espaciais entre os elementos hidrográficos, como sumidouros desconectados da rede, elementos hidrográficos isolados, ou relacionamentos topológicos inválidos.
+
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` nos modelos de pontas soltas pequenas e de elementos pequenos na rede passou de `0.01` para `0.0001` grau no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), como a Topo 2.0 fez nos commits 75ab12b e f7233a4. Com o raio de 1,1 km, uma ponta presa na rede saía como solta só por haver uma linha de filtro a até 1,1 km dela.
+
+Aqui muda só o modelo solto `identificar_pontas_soltas_pequenas_hidrografia.model3`, na chamada direta. O passo 28 do workflow (`identificar_elementos_pequenos_na_rede.model3`) já usava `0.0001` e não mudou. A prova A/B está no README de transportes (`modelo_qgis/transportes/README.md`).

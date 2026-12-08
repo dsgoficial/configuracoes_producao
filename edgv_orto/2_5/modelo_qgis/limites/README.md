@@ -257,7 +257,7 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 - arquivo: /configuracoes_producao/edgv_orto/2_5/modelo_qgis/limites/identificar_pontas_soltas_pequenas_limites.model3
 - processos utilizados: identify small first order dangles;
 - camadas do pontas livre de primeira ordem: delimitador_limite_especial_l,llp_limite_legal_l;
-- raio de busca: 1000 m (0.01 grau)
+- raio de busca: 11 m (0.0001 grau)
 - tamanho: 5 m (0.00005 grau)
 - nome camada flags: flags_pontas_soltas_pequenas
 
@@ -287,3 +287,9 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 - para após a execução? Sim
 - nome camada de flags: flags_erros_atributos
 - nome camada de saída: atributos_incomuns
+
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` nos modelos de pontas soltas pequenas e de elementos pequenos na rede passou de `0.01` para `0.0001` grau no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), como a Topo 2.0 fez nos commits 75ab12b e f7233a4. Com o raio de 1,1 km, uma ponta presa na rede saía como solta só por haver uma linha de filtro a até 1,1 km dela.
+
+Aqui muda o passo 22, no arquivo `identificar_pontas_soltas_pequenas_limites.model3` e no passo embutido de `workflow_limites_orto.workflow`, que segue igual byte a byte ao arquivo. A prova A/B está no README de transportes (`modelo_qgis/transportes/README.md`).
