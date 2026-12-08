@@ -48,7 +48,7 @@
         <Option name="PARAMETER_DICT" type="List">
           <Option type="Map">
             <Option name="source" value="2" type="int"/>
-            <Option name="static_value" value="{&#xa;  &quot;area_units&quot;: &quot;m2&quot;,&#xa;  &quot;distance_units&quot;: &quot;meters&quot;,&#xa;  &quot;ellipsoid&quot;: &quot;EPSG:7030&quot;,&#xa;  &quot;inputs&quot;: {&#xa;    &quot;BEHAVIOR&quot;: 0,&#xa;    &quot;BUILD_CACHE&quot;: false,&#xa;    &quot;INPUT&quot;: &quot;postgres://dbname='DSGTools_Testes' host=localhost port=5432 user='postgres' password='admin' key='id' checkPrimaryKeyUnicity='1' table=\&quot;edgv\&quot;.\&quot;delimitador_area_sem_dados_l\&quot; (geom)&quot;,&#xa;    &quot;REFERENCE_LAYER&quot;: &quot;postgres://dbname='DSGTools_Testes' host=localhost port=5432 user='postgres' password='admin' key='id' checkPrimaryKeyUnicity='1' table=\&quot;edgv\&quot;.\&quot;delimitador_massa_dagua_l\&quot; (geom)&quot;,&#xa;    &quot;SELECTED&quot;: false,&#xa;    &quot;TOLERANCE&quot;: 1e-05&#xa;  }&#xa;}" type="QString"/>
+            <Option name="static_value" value="{&#xa;  &quot;area_units&quot;: &quot;m2&quot;,&#xa;  &quot;distance_units&quot;: &quot;meters&quot;,&#xa;  &quot;ellipsoid&quot;: &quot;EPSG:7030&quot;,&#xa;  &quot;inputs&quot;: {&#xa;    &quot;BEHAVIOR&quot;: 0,&#xa;    &quot;BUILD_CACHE&quot;: false,&#xa;    &quot;INPUT&quot;: &quot;delimitador_area_sem_dados_l&quot;,&#xa;    &quot;REFERENCE_LAYER&quot;: &quot;delimitador_massa_dagua_l&quot;,&#xa;    &quot;SELECTED&quot;: false,&#xa;    &quot;TOLERANCE&quot;: 1e-05&#xa;  }&#xa;}" type="QString"/>
           </Option>
         </Option>
       </Option>
