@@ -257,34 +257,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 </fieldConfiguration>
 <aliases>
 <alias field="id" index="0" name=""/>
@@ -292,10 +264,6 @@
 <alias field="tipo" index="2" name=""/>
 <alias field="jurisdicao" index="3" name=""/>
 <alias field="observacao" index="4" name=""/>
-<alias field="operador_criacao" index="5" name=""/>
-<alias field="data_criacao" index="6" name=""/>
-<alias field="operador_atualizacao" index="7" name=""/>
-<alias field="data_atualizacao" index="8" name=""/>
 </aliases>
 <splitPolicies>
 <policy field="id" policy="Duplicate"/>
@@ -314,10 +282,6 @@
 <default field="tipo" expression="" applyOnUpdate="0"/>
 <default field="jurisdicao" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
 <constraint field="id" notnull_strength="1" unique_strength="1" exp_strength="0" constraints="3"/>
@@ -325,10 +289,6 @@
 <constraint field="tipo" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="jurisdicao" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
 <constraint field="id" exp="" desc=""/>
@@ -336,10 +296,6 @@
 <constraint field="tipo" exp="" desc=""/>
 <constraint field="jurisdicao" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields/>
 <attributeactions>
@@ -352,10 +308,6 @@
 <column hidden="0" name="tipo" width="-1" type="field"/>
 <column hidden="0" name="jurisdicao" width="-1" type="field"/>
 <column hidden="0" name="observacao" width="-1" type="field"/>
-<column hidden="0" name="operador_criacao" width="-1" type="field"/>
-<column hidden="0" name="data_criacao" width="-1" type="field"/>
-<column hidden="0" name="operador_atualizacao" width="-1" type="field"/>
-<column hidden="0" name="data_atualizacao" width="-1" type="field"/>
 <column hidden="1" width="-1" type="actions"/>
 </columns>
 </attributetableconfig>

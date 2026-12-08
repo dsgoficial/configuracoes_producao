@@ -289,43 +289,11 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 </fieldConfiguration>
 <aliases>
 <alias field="id" index="0" name=""/>
 <alias field="descricao" index="1" name=""/>
 <alias field="observacao" index="2" name=""/>
-<alias field="operador_criacao" index="3" name=""/>
-<alias field="data_criacao" index="4" name=""/>
-<alias field="operador_atualizacao" index="5" name=""/>
-<alias field="data_atualizacao" index="6" name=""/>
 </aliases>
 <splitPolicies>
 <policy field="id" policy="Duplicate"/>
@@ -340,28 +308,16 @@
 <default field="id" expression="" applyOnUpdate="0"/>
 <default field="descricao" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
 <constraint field="id" notnull_strength="1" unique_strength="1" exp_strength="0" constraints="3"/>
 <constraint field="descricao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
 <constraint field="id" exp="" desc=""/>
 <constraint field="descricao" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields/>
 <attributeactions>
@@ -372,10 +328,6 @@
 <column hidden="0" name="id" width="-1" type="field"/>
 <column hidden="0" name="descricao" width="-1" type="field"/>
 <column hidden="0" name="observacao" width="-1" type="field"/>
-<column hidden="0" name="operador_criacao" width="-1" type="field"/>
-<column hidden="0" name="data_criacao" width="-1" type="field"/>
-<column hidden="0" name="operador_atualizacao" width="-1" type="field"/>
-<column hidden="0" name="data_atualizacao" width="-1" type="field"/>
 <column hidden="1" width="-1" type="actions"/>
 </columns>
 </attributetableconfig>
@@ -408,31 +360,19 @@ def my_form_open(dialog, layer, feature):
 <featformsuppress>0</featformsuppress>
 <editorlayout>generatedlayout</editorlayout>
 <editable>
-<field editable="1" name="data_atualizacao"/>
-<field editable="1" name="data_criacao"/>
 <field editable="1" name="descricao"/>
 <field editable="1" name="id"/>
 <field editable="1" name="observacao"/>
-<field editable="1" name="operador_atualizacao"/>
-<field editable="1" name="operador_criacao"/>
 </editable>
 <labelOnTop>
-<field labelOnTop="0" name="data_atualizacao"/>
-<field labelOnTop="0" name="data_criacao"/>
 <field labelOnTop="0" name="descricao"/>
 <field labelOnTop="0" name="id"/>
 <field labelOnTop="0" name="observacao"/>
-<field labelOnTop="0" name="operador_atualizacao"/>
-<field labelOnTop="0" name="operador_criacao"/>
 </labelOnTop>
 <reuseLastValue>
-<field reuseLastValue="0" name="data_atualizacao"/>
-<field reuseLastValue="0" name="data_criacao"/>
 <field reuseLastValue="0" name="descricao"/>
 <field reuseLastValue="0" name="id"/>
 <field reuseLastValue="0" name="observacao"/>
-<field reuseLastValue="0" name="operador_atualizacao"/>
-<field reuseLastValue="0" name="operador_criacao"/>
 </reuseLastValue>
 <dataDefinedFieldProperties/>
 <widgets/>

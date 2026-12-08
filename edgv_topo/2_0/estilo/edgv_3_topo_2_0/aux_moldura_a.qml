@@ -230,34 +230,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 <field configurationFlags="None" name="area_otf">
 <editWidget type="">
 <config>
@@ -272,10 +244,6 @@
 <alias field="mi" index="2" name=""/>
 <alias field="inom" index="3" name=""/>
 <alias field="observacao" index="4" name=""/>
-<alias field="operador_criacao" index="5" name=""/>
-<alias field="data_criacao" index="6" name=""/>
-<alias field="operador_atualizacao" index="7" name=""/>
-<alias field="data_atualizacao" index="8" name=""/>
 <alias field="area_otf" index="9" name=""/>
 </aliases>
 <splitPolicies>
@@ -296,10 +264,6 @@
 <default field="mi" expression="" applyOnUpdate="0"/>
 <default field="inom" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 <default field="area_otf" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
@@ -308,10 +272,6 @@
 <constraint field="mi" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="inom" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="area_otf" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
@@ -320,10 +280,6 @@
 <constraint field="mi" exp="" desc=""/>
 <constraint field="inom" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 <constraint field="area_otf" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields>

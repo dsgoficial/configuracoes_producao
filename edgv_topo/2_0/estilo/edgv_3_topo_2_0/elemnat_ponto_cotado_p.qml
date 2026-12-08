@@ -318,34 +318,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 </fieldConfiguration>
 <aliases>
 <alias field="id" index="0" name=""/>
@@ -359,10 +331,6 @@
 <alias field="ancora_vertical" index="8" name=""/>
 <alias field="suprimir_simbologia" index="9" name=""/>
 <alias field="observacao" index="10" name=""/>
-<alias field="operador_criacao" index="11" name=""/>
-<alias field="data_criacao" index="12" name=""/>
-<alias field="operador_atualizacao" index="13" name=""/>
-<alias field="data_atualizacao" index="14" name=""/>
 </aliases>
 <splitPolicies>
 <policy field="id" policy="Duplicate"/>
@@ -393,10 +361,6 @@
 <default field="ancora_vertical" expression="" applyOnUpdate="0"/>
 <default field="suprimir_simbologia" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
 <constraint field="id" notnull_strength="1" unique_strength="1" exp_strength="0" constraints="3"/>
@@ -410,10 +374,6 @@
 <constraint field="ancora_vertical" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="suprimir_simbologia" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
 <constraint field="id" exp="" desc=""/>
@@ -427,10 +387,6 @@
 <constraint field="ancora_vertical" exp="" desc=""/>
 <constraint field="suprimir_simbologia" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields/>
 <attributeactions>

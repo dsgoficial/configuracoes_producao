@@ -145,7 +145,7 @@
 </elevation>
 <renderer-v2 symbollevels="0" enableorderby="0" forceraster="0" referencescale="-1" type="RuleRenderer">
 <rules key="{4c44d509-ea2f-41e4-b3d6-f69fb3c51c2f}">
-<rule symbol="0" key="{4a41f53c-f371-4638-9d07-abbb90d4b2bf}" filter=" &quot;tipo&quot; in (701,501,301,201,202,203,607,608,609,401,402,101,102,302)" label="Ok"/>
+<rule symbol="0" key="{4a41f53c-f371-4638-9d07-abbb90d4b2bf}" filter=" &quot;tipo&quot; in (501,301,201,202,203,204,205,401,402,101,102,302)" label="Ok"/>
 <rule symbol="1" key="{51197276-4795-4077-95dc-dc0166a4014a}" filter="ELSE" label="Erro"/>
 <rule symbol="2" key="{a8934afa-c5b4-4ed4-9ac9-95f381d7d25a}" label="Vértices"/>
 </rules>
@@ -865,34 +865,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 </fieldConfiguration>
 <aliases>
 <alias field="id" index="0" name=""/>
@@ -913,10 +885,6 @@
 <alias field="exibir_lado_simbologia" index="15" name=""/>
 <alias field="exibir_ponta_simbologia" index="16" name=""/>
 <alias field="observacao" index="17" name=""/>
-<alias field="operador_criacao" index="18" name=""/>
-<alias field="data_criacao" index="19" name=""/>
-<alias field="operador_atualizacao" index="20" name=""/>
-<alias field="data_atualizacao" index="21" name=""/>
 </aliases>
 <splitPolicies>
 <policy field="id" policy="Duplicate"/>
@@ -961,10 +929,6 @@
 <default field="exibir_lado_simbologia" expression="" applyOnUpdate="0"/>
 <default field="exibir_ponta_simbologia" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
 <constraint field="id" notnull_strength="1" unique_strength="1" exp_strength="0" constraints="3"/>
@@ -985,10 +949,6 @@
 <constraint field="exibir_lado_simbologia" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="exibir_ponta_simbologia" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
 <constraint field="id" exp="" desc=""/>
@@ -1009,10 +969,6 @@
 <constraint field="exibir_lado_simbologia" exp="" desc=""/>
 <constraint field="exibir_ponta_simbologia" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields/>
 <attributeactions>
@@ -1038,10 +994,6 @@
 <column hidden="0" name="exibir_lado_simbologia" width="-1" type="field"/>
 <column hidden="0" name="exibir_ponta_simbologia" width="-1" type="field"/>
 <column hidden="0" name="observacao" width="-1" type="field"/>
-<column hidden="0" name="operador_criacao" width="-1" type="field"/>
-<column hidden="0" name="data_criacao" width="-1" type="field"/>
-<column hidden="0" name="operador_atualizacao" width="-1" type="field"/>
-<column hidden="0" name="data_atualizacao" width="-1" type="field"/>
 <column hidden="1" width="-1" type="actions"/>
 </columns>
 </attributetableconfig>
@@ -1074,8 +1026,6 @@ def my_form_open(dialog, layer, feature):
 <featformsuppress>0</featformsuppress>
 <editorlayout>generatedlayout</editorlayout>
 <editable>
-<field editable="1" name="data_atualizacao"/>
-<field editable="1" name="data_criacao"/>
 <field editable="1" name="exibir_lado_simbologia"/>
 <field editable="1" name="exibir_ponta_simbologia"/>
 <field editable="1" name="id"/>
@@ -1089,8 +1039,6 @@ def my_form_open(dialog, layer, feature):
 <field editable="1" name="nr_faixas"/>
 <field editable="1" name="nr_pistas"/>
 <field editable="1" name="observacao"/>
-<field editable="1" name="operador_atualizacao"/>
-<field editable="1" name="operador_criacao"/>
 <field editable="1" name="posicao_pista"/>
 <field editable="1" name="situacao_fisica"/>
 <field editable="1" name="texto_edicao"/>
@@ -1098,8 +1046,6 @@ def my_form_open(dialog, layer, feature):
 <field editable="1" name="visivel"/>
 </editable>
 <labelOnTop>
-<field labelOnTop="0" name="data_atualizacao"/>
-<field labelOnTop="0" name="data_criacao"/>
 <field labelOnTop="0" name="exibir_lado_simbologia"/>
 <field labelOnTop="0" name="exibir_ponta_simbologia"/>
 <field labelOnTop="0" name="id"/>
@@ -1113,8 +1059,6 @@ def my_form_open(dialog, layer, feature):
 <field labelOnTop="0" name="nr_faixas"/>
 <field labelOnTop="0" name="nr_pistas"/>
 <field labelOnTop="0" name="observacao"/>
-<field labelOnTop="0" name="operador_atualizacao"/>
-<field labelOnTop="0" name="operador_criacao"/>
 <field labelOnTop="0" name="posicao_pista"/>
 <field labelOnTop="0" name="situacao_fisica"/>
 <field labelOnTop="0" name="texto_edicao"/>
@@ -1122,8 +1066,6 @@ def my_form_open(dialog, layer, feature):
 <field labelOnTop="0" name="visivel"/>
 </labelOnTop>
 <reuseLastValue>
-<field reuseLastValue="0" name="data_atualizacao"/>
-<field reuseLastValue="0" name="data_criacao"/>
 <field reuseLastValue="0" name="exibir_lado_simbologia"/>
 <field reuseLastValue="0" name="exibir_ponta_simbologia"/>
 <field reuseLastValue="0" name="id"/>
@@ -1137,8 +1079,6 @@ def my_form_open(dialog, layer, feature):
 <field reuseLastValue="0" name="nr_faixas"/>
 <field reuseLastValue="0" name="nr_pistas"/>
 <field reuseLastValue="0" name="observacao"/>
-<field reuseLastValue="0" name="operador_atualizacao"/>
-<field reuseLastValue="0" name="operador_criacao"/>
 <field reuseLastValue="0" name="posicao_pista"/>
 <field reuseLastValue="0" name="situacao_fisica"/>
 <field reuseLastValue="0" name="texto_edicao"/>

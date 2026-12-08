@@ -192,7 +192,7 @@
 <rules key="{6a612ed7-21c9-4374-b969-4058b82daa53}">
 <rule key="{e686aea6-405c-4b26-abfc-3d701e717ea0}" filter="is_selected()">
 <settings calloutType="simple">
-<text-style fontStrikeout="0" fontSizeUnit="Point" textOpacity="1" previewBkgrdColor="255,255,255,255" multilineHeight="1" fontKerning="1" textOrientation="horizontal" fontWeight="50" legendString="Aa" namedStyle="Normal" forcedBold="0" fontUnderline="0" textColor="50,50,50,255" fontFamily="Arial" fontSize="12" fieldName="nome" fontWordSpacing="0" forcedItalic="0" blendMode="0" isExpression="0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" useSubstitutions="0" capitalization="0" fontItalic="0" allowHtml="0" fontLetterSpacing="0" multilineHeightUnit="Percentage">
+<text-style fontStrikeout="0" fontSizeUnit="Point" textOpacity="1" previewBkgrdColor="255,255,255,255" multilineHeight="1" fontKerning="1" textOrientation="horizontal" fontWeight="50" legendString="Aa" namedStyle="Normal" forcedBold="0" fontUnderline="0" textColor="50,50,50,255" fontFamily="Arial" fontSize="12" fieldName="cod_ponto" fontWordSpacing="0" forcedItalic="0" blendMode="0" isExpression="0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" useSubstitutions="0" capitalization="0" fontItalic="0" allowHtml="0" fontLetterSpacing="0" multilineHeightUnit="Percentage">
 <families/>
 <text-buffer bufferSize="1" bufferJoinStyle="128" bufferOpacity="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferDraw="1" bufferNoFill="1" bufferSizeUnits="MM" bufferBlendMode="0" bufferColor="250,250,250,255"/>
 <text-mask maskSize="0" maskSizeUnits="MM" maskJoinStyle="128" maskEnabled="0" maskSizeMapUnitScale="3x:0,0,0,0,0,0" maskOpacity="1" maskedSymbolLayers="" maskType="0"/>
@@ -967,34 +967,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 </fieldConfiguration>
 <aliases>
 <alias field="id" index="0" name=""/>
@@ -1015,10 +987,6 @@
 <alias field="label_y" index="15" name=""/>
 <alias field="justificativa_txt" index="16" name=""/>
 <alias field="observacao" index="17" name=""/>
-<alias field="operador_criacao" index="18" name=""/>
-<alias field="data_criacao" index="19" name=""/>
-<alias field="operador_atualizacao" index="20" name=""/>
-<alias field="data_atualizacao" index="21" name=""/>
 </aliases>
 <splitPolicies>
 <policy field="id" policy="Duplicate"/>
@@ -1063,10 +1031,6 @@
 <default field="label_y" expression="" applyOnUpdate="0"/>
 <default field="justificativa_txt" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
 <constraint field="id" notnull_strength="1" unique_strength="1" exp_strength="0" constraints="3"/>
@@ -1087,10 +1051,6 @@
 <constraint field="label_y" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="justificativa_txt" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
 <constraint field="id" exp="" desc=""/>
@@ -1111,10 +1071,6 @@
 <constraint field="label_y" exp="" desc=""/>
 <constraint field="justificativa_txt" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields/>
 <attributeactions>
@@ -1140,10 +1096,6 @@
 <column hidden="0" name="label_y" width="-1" type="field"/>
 <column hidden="0" name="justificativa_txt" width="-1" type="field"/>
 <column hidden="0" name="observacao" width="-1" type="field"/>
-<column hidden="0" name="operador_criacao" width="-1" type="field"/>
-<column hidden="0" name="data_criacao" width="-1" type="field"/>
-<column hidden="0" name="operador_atualizacao" width="-1" type="field"/>
-<column hidden="0" name="data_atualizacao" width="-1" type="field"/>
 <column hidden="1" width="-1" type="actions"/>
 </columns>
 </attributetableconfig>
@@ -1179,8 +1131,6 @@ def my_form_open(dialog, layer, feature):
 <field editable="1" name="altitude_geometrica"/>
 <field editable="1" name="altitude_ortometrica"/>
 <field editable="1" name="cod_ponto"/>
-<field editable="1" name="data_atualizacao"/>
-<field editable="1" name="data_criacao"/>
 <field editable="1" name="id"/>
 <field editable="1" name="justificativa_txt"/>
 <field editable="1" name="label_x"/>
@@ -1188,8 +1138,6 @@ def my_form_open(dialog, layer, feature):
 <field editable="1" name="latitude"/>
 <field editable="1" name="longitude"/>
 <field editable="1" name="observacao"/>
-<field editable="1" name="operador_atualizacao"/>
-<field editable="1" name="operador_criacao"/>
 <field editable="1" name="orgao_responsavel"/>
 <field editable="1" name="referencial_altim"/>
 <field editable="1" name="referencial_grav"/>
@@ -1203,8 +1151,6 @@ def my_form_open(dialog, layer, feature):
 <field labelOnTop="0" name="altitude_geometrica"/>
 <field labelOnTop="0" name="altitude_ortometrica"/>
 <field labelOnTop="0" name="cod_ponto"/>
-<field labelOnTop="0" name="data_atualizacao"/>
-<field labelOnTop="0" name="data_criacao"/>
 <field labelOnTop="0" name="id"/>
 <field labelOnTop="0" name="justificativa_txt"/>
 <field labelOnTop="0" name="label_x"/>
@@ -1212,8 +1158,6 @@ def my_form_open(dialog, layer, feature):
 <field labelOnTop="0" name="latitude"/>
 <field labelOnTop="0" name="longitude"/>
 <field labelOnTop="0" name="observacao"/>
-<field labelOnTop="0" name="operador_atualizacao"/>
-<field labelOnTop="0" name="operador_criacao"/>
 <field labelOnTop="0" name="orgao_responsavel"/>
 <field labelOnTop="0" name="referencial_altim"/>
 <field labelOnTop="0" name="referencial_grav"/>
@@ -1227,8 +1171,6 @@ def my_form_open(dialog, layer, feature):
 <field reuseLastValue="0" name="altitude_geometrica"/>
 <field reuseLastValue="0" name="altitude_ortometrica"/>
 <field reuseLastValue="0" name="cod_ponto"/>
-<field reuseLastValue="0" name="data_atualizacao"/>
-<field reuseLastValue="0" name="data_criacao"/>
 <field reuseLastValue="0" name="id"/>
 <field reuseLastValue="0" name="justificativa_txt"/>
 <field reuseLastValue="0" name="label_x"/>
@@ -1236,8 +1178,6 @@ def my_form_open(dialog, layer, feature):
 <field reuseLastValue="0" name="latitude"/>
 <field reuseLastValue="0" name="longitude"/>
 <field reuseLastValue="0" name="observacao"/>
-<field reuseLastValue="0" name="operador_atualizacao"/>
-<field reuseLastValue="0" name="operador_criacao"/>
 <field reuseLastValue="0" name="orgao_responsavel"/>
 <field reuseLastValue="0" name="referencial_altim"/>
 <field reuseLastValue="0" name="referencial_grav"/>

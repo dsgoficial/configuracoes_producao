@@ -2,7 +2,7 @@
 <qgis labelsEnabled="0" layerType="Vector" styleCategories="Symbology|Labeling" version="4.2.0-Belém do Pará">
   <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="RuleRenderer">
     <rules key="{ec6f5812-843e-4ae4-8832-a8a21ef4eaf6}">
-      <rule filter="tipo in (31, 26, 33, 32, 35, 34, 28, 30, 27, 29, 2, 5, 24, 25, 36)" key="{3eb748db-7ef2-443b-a876-d00c4e097066}" label="Ok" symbol="0"/>
+      <rule filter="tipo in (1, 2, 3, 4)" key="{3eb748db-7ef2-443b-a876-d00c4e097066}" label="Ok" symbol="0"/>
       <rule filter="ELSE" key="{73322089-852c-4b02-b201-d9f9983f766f}" label="Erro" symbol="1"/>
     </rules>
     <symbols>

@@ -5,7 +5,6 @@
       <rule key="{16eac743-5b3f-47a2-b372-bb9c0bb07aee}" label="Limites">
         <rule filter="&quot;tipo&quot; = 1" key="{3ff1a29b-5091-4ea0-b226-1263722c7363}" label="Internacional" symbol="0"/>
         <rule filter="&quot;tipo&quot; = 2" key="{5ca68305-84bc-403e-b46a-7a88b7741941}" label="Estadual" symbol="1"/>
-        <rule filter="&quot;tipo&quot; = 97" key="{95f62d79-53d1-405e-85ee-4c873b3d93c0}" label="Não Aplicável" symbol="2"/>
         <rule filter="&quot;tipo&quot; = 3" key="{fa7f786d-16fb-40ae-9c01-68cb6ee1435e}" label="Municipal" symbol="3"/>
         <rule filter="&quot;tipo&quot; = 4" key="{82db3b31-ff01-4ce0-99f8-14bc3ad1eff7}" label="Distrital" symbol="4"/>
         <rule filter=" &quot;tipo&quot; = 9999" key="{e18d9176-53a0-4827-ac21-35f6431110f7}" symbol="5"/>

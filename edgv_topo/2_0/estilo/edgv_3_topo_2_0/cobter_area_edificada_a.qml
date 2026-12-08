@@ -202,26 +202,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="nome">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="densamente_edificada">
-<editWidget type="ValueMap">
-<config>
-<Option type="Map">
-<Option name="map" type="Map">
-<Option value="9999" name="A SER PREENCHIDO (9999)" type="QString"/>
-<Option value="2" name="Não (2)" type="QString"/>
-<Option value="1" name="Sim (1)" type="QString"/>
-</Option>
-</Option>
-</config>
-</editWidget>
-</field>
 <field configurationFlags="None" name="assentamento_precario">
 <editWidget type="ValueMap">
 <config>
@@ -242,34 +222,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 <field configurationFlags="None" name="area_otf">
 <editWidget type="">
 <config>
@@ -280,14 +232,8 @@
 </fieldConfiguration>
 <aliases>
 <alias field="id" index="0" name=""/>
-<alias field="nome" index="1" name=""/>
-<alias field="densamente_edificada" index="2" name=""/>
 <alias field="assentamento_precario" index="3" name=""/>
 <alias field="observacao" index="4" name=""/>
-<alias field="operador_criacao" index="5" name=""/>
-<alias field="data_criacao" index="6" name=""/>
-<alias field="operador_atualizacao" index="7" name=""/>
-<alias field="data_atualizacao" index="8" name=""/>
 <alias field="area_otf" index="9" name=""/>
 </aliases>
 <splitPolicies>
@@ -304,38 +250,20 @@
 </splitPolicies>
 <defaults>
 <default field="id" expression="" applyOnUpdate="0"/>
-<default field="nome" expression="" applyOnUpdate="0"/>
-<default field="densamente_edificada" expression="" applyOnUpdate="0"/>
 <default field="assentamento_precario" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 <default field="area_otf" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
 <constraint field="id" notnull_strength="1" unique_strength="1" exp_strength="0" constraints="3"/>
-<constraint field="nome" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="densamente_edificada" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="assentamento_precario" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="area_otf" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
 <constraint field="id" exp="" desc=""/>
-<constraint field="nome" exp="" desc=""/>
-<constraint field="densamente_edificada" exp="" desc=""/>
 <constraint field="assentamento_precario" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 <constraint field="area_otf" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields>

@@ -401,7 +401,7 @@
         {
             "atributo": "material_construcao",
             "descricao": "material_construcao - Atributo Misto e Outros devem ser indicados no atributo observacao (R152_V)",
-            "regra": "material_construcao in (95, 98) and (observacao is NULL or observacao = '')",
+            "regra": "material_construcao in (98) and (observacao is NULL or observacao = '')",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.constr_deposito_*",
@@ -836,7 +836,7 @@
         {
             "atributo": "modal_uso",
             "descricao": "modal_uso - Atributo incorreto para este tipo (R81_V)",
-            "regra": "((tipo - tipo %100)/100) in (1) and not (modal_uso in (4,5,6,8))",
+            "regra": "((tipo - tipo %100)/100) in (1) and not (modal_uso in (4,5,6))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -845,7 +845,7 @@
         {
             "atributo": "modal_uso",
             "descricao": "modal_uso - Incomum, confirmar atributação (R82_A)",
-            "regra": "modal_uso in (3,8,9)",
+            "regra": "modal_uso in (9)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -854,7 +854,7 @@
         {
             "atributo": "modal_uso",
             "descricao": "modal_uso - Atributo incorreto para este tipo (R87_V)",
-            "regra": "((tipo - tipo %100)/100) in (2) and not (modal_uso in (4,5,8,9))",
+            "regra": "((tipo - tipo %100)/100) in (2) and not (modal_uso in (4,5,9))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -863,7 +863,7 @@
         {
             "atributo": "modal_uso",
             "descricao": "modal_uso - Atributo incorreto para este tipo (R90_V)",
-            "regra": "((tipo - tipo %100)/100) in (3) and not (modal_uso in (3,4,5,8,9))",
+            "regra": "((tipo - tipo %100)/100) in (3) and not (modal_uso in (4,5,9))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -951,7 +951,7 @@
         {
             "atributo": "nr_faixas",
             "descricao": "nr_faixas - Atributo incorreto para este tipo (R83_V)",
-            "regra": "(modal_uso in (4,8) and not (nr_faixas >=1)) or (modal_uso not in (4,8) and not(nr_faixas =0))",
+            "regra": "(modal_uso in (4) and not (nr_faixas >=1)) or (modal_uso not in (4) and not(nr_faixas =0))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -1024,7 +1024,7 @@
         {
             "atributo": "nr_pistas",
             "descricao": "nr_pistas - Atributo incorreto para este tipo (R84_V)",
-            "regra": "(modal_uso in (4,8) and not (nr_pistas >=1)) or (modal_uso not in (4,8) and not(nr_pistas =0))",
+            "regra": "(modal_uso in (4) and not (nr_pistas >=1)) or (modal_uso not in (4) and not(nr_pistas =0))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -1125,7 +1125,7 @@
         {
             "atributo": "posicao_pista",
             "descricao": "posicao_pista - Atributo incorreto para este tipo (R88_V)",
-            "regra": "((nr_pistas <= 1) and posicao_pista not in (97)) or ((nr_pistas > 1) and posicao_pista not in (12,13)) or (modal_uso in (3,5,6,97) and posicao_pista not in (97))",
+            "regra": "((nr_pistas <= 1) and posicao_pista not in (97)) or ((nr_pistas > 1) and posicao_pista not in (12,13)) or (modal_uso in (5,6,97) and posicao_pista not in (97))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_elemento_viario_*"
@@ -1215,7 +1215,7 @@
         {
             "atributo": "referencial_grav",
             "descricao": "referencial_grav - Atributo incorreto para este tipo (R146_V)",
-            "regra": "tipo in (1, 2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16) and not (referencial_grav in (97))",
+            "regra": "tipo in (1, 2, 4, 5, 6, 7, 8, 9, 14, 15, 16) and not (referencial_grav in (97))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.llp_ponto_controle_p"
@@ -1414,7 +1414,7 @@
         {
             "atributo": "situacao_marco",
             "descricao": "situacao_marco - Atributo incorreto para este tipo (R148_V)",
-            "regra": "tipo in (1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13) and not (situacao_marco in (1, 2, 3, 4, 5, 6))",
+            "regra": "tipo in (1, 2, 3, 4, 5, 6, 7, 8, 9) and not (situacao_marco in (1, 2, 3, 4, 5, 6))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.llp_ponto_controle_p"
@@ -1570,15 +1570,6 @@
         },
         {
             "atributo": "tipo",
-            "descricao": "tipo - Incomum, confirmar atributação (R76_A)",
-            "regra": "tipo in (302)",
-            "tipo_estilo": "Atributo incomum",
-            "camadas": [
-                "edgv.infra_elemento_energia_*"
-            ]
-        },
-        {
-            "atributo": "tipo",
             "descricao": "tipo - Incomum, confirmar atributação (R77_A)",
             "regra": "((tipo - tipo %100)/100) in (7, 8, 10, 13, 14, 15, 16, 17, 18, 20) or tipo in (1938, 1939, 1940, 1941, 1943, 1944)",
             "tipo_estilo": "Atributo incomum",
@@ -1715,7 +1706,7 @@
         {
             "atributo": "tipo_ref",
             "descricao": "tipo_ref - Atributo incorreto para este tipo (R143_V)",
-            "regra": "tipo in (1, 4, 5, 7, 8, 9, 12, 13, 14, 15, 16) and not (tipo_ref in (2, 3))",
+            "regra": "tipo in (1, 4, 5, 7, 8, 9, 14, 15, 16) and not (tipo_ref in (2, 3))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.llp_ponto_controle_p"

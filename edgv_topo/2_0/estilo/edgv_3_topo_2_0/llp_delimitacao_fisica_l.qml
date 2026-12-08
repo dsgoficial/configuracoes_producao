@@ -399,34 +399,6 @@
 </config>
 </editWidget>
 </field>
-<field configurationFlags="None" name="operador_criacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_criacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="operador_atualizacao">
-<editWidget type="TextEdit">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
-<field configurationFlags="None" name="data_atualizacao">
-<editWidget type="DateTime">
-<config>
-<Option/>
-</config>
-</editWidget>
-</field>
 <field configurationFlags="None" name="length_otf">
 <editWidget type="TextEdit">
 <config>
@@ -441,10 +413,6 @@
 <alias field="material_construcao" index="2" name=""/>
 <alias field="visivel" index="3" name=""/>
 <alias field="observacao" index="4" name=""/>
-<alias field="operador_criacao" index="5" name=""/>
-<alias field="data_criacao" index="6" name=""/>
-<alias field="operador_atualizacao" index="7" name=""/>
-<alias field="data_atualizacao" index="8" name=""/>
 <alias field="length_otf" index="9" name=""/>
 </aliases>
 <splitPolicies>
@@ -465,10 +433,6 @@
 <default field="material_construcao" expression="" applyOnUpdate="0"/>
 <default field="visivel" expression="" applyOnUpdate="0"/>
 <default field="observacao" expression="" applyOnUpdate="0"/>
-<default field="operador_criacao" expression="" applyOnUpdate="0"/>
-<default field="data_criacao" expression="" applyOnUpdate="0"/>
-<default field="operador_atualizacao" expression="" applyOnUpdate="0"/>
-<default field="data_atualizacao" expression="" applyOnUpdate="0"/>
 <default field="length_otf" expression="" applyOnUpdate="0"/>
 </defaults>
 <constraints>
@@ -477,10 +441,6 @@
 <constraint field="material_construcao" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="visivel" notnull_strength="1" unique_strength="0" exp_strength="0" constraints="1"/>
 <constraint field="observacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_criacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="operador_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
-<constraint field="data_atualizacao" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 <constraint field="length_otf" notnull_strength="0" unique_strength="0" exp_strength="0" constraints="0"/>
 </constraints>
 <constraintExpressions>
@@ -489,10 +449,6 @@
 <constraint field="material_construcao" exp="" desc=""/>
 <constraint field="visivel" exp="" desc=""/>
 <constraint field="observacao" exp="" desc=""/>
-<constraint field="operador_criacao" exp="" desc=""/>
-<constraint field="data_criacao" exp="" desc=""/>
-<constraint field="operador_atualizacao" exp="" desc=""/>
-<constraint field="data_atualizacao" exp="" desc=""/>
 <constraint field="length_otf" exp="" desc=""/>
 </constraintExpressions>
 <expressionfields>
@@ -508,10 +464,6 @@
 <column hidden="0" name="material_construcao" width="-1" type="field"/>
 <column hidden="0" name="visivel" width="-1" type="field"/>
 <column hidden="0" name="observacao" width="-1" type="field"/>
-<column hidden="0" name="operador_criacao" width="-1" type="field"/>
-<column hidden="0" name="data_criacao" width="-1" type="field"/>
-<column hidden="0" name="operador_atualizacao" width="-1" type="field"/>
-<column hidden="0" name="data_atualizacao" width="-1" type="field"/>
 <column hidden="0" name="length_otf" width="-1" type="field"/>
 <column hidden="1" width="-1" type="actions"/>
 </columns>
@@ -545,38 +497,26 @@ def my_form_open(dialog, layer, feature):
 <featformsuppress>0</featformsuppress>
 <editorlayout>generatedlayout</editorlayout>
 <editable>
-<field editable="1" name="data_atualizacao"/>
-<field editable="1" name="data_criacao"/>
 <field editable="1" name="id"/>
 <field editable="0" name="length_otf"/>
 <field editable="1" name="material_construcao"/>
 <field editable="1" name="observacao"/>
-<field editable="1" name="operador_atualizacao"/>
-<field editable="1" name="operador_criacao"/>
 <field editable="1" name="tipo"/>
 <field editable="1" name="visivel"/>
 </editable>
 <labelOnTop>
-<field labelOnTop="0" name="data_atualizacao"/>
-<field labelOnTop="0" name="data_criacao"/>
 <field labelOnTop="0" name="id"/>
 <field labelOnTop="0" name="length_otf"/>
 <field labelOnTop="0" name="material_construcao"/>
 <field labelOnTop="0" name="observacao"/>
-<field labelOnTop="0" name="operador_atualizacao"/>
-<field labelOnTop="0" name="operador_criacao"/>
 <field labelOnTop="0" name="tipo"/>
 <field labelOnTop="0" name="visivel"/>
 </labelOnTop>
 <reuseLastValue>
-<field reuseLastValue="0" name="data_atualizacao"/>
-<field reuseLastValue="0" name="data_criacao"/>
 <field reuseLastValue="0" name="id"/>
 <field reuseLastValue="0" name="length_otf"/>
 <field reuseLastValue="0" name="material_construcao"/>
 <field reuseLastValue="0" name="observacao"/>
-<field reuseLastValue="0" name="operador_atualizacao"/>
-<field reuseLastValue="0" name="operador_criacao"/>
 <field reuseLastValue="0" name="tipo"/>
 <field reuseLastValue="0" name="visivel"/>
 </reuseLastValue>
