@@ -1,5 +1,5 @@
 {
-    "displayName": "limites",
+    "displayName": "Limites Orto 2.5",
     "metadata": {
         "author": "luizguilherme",
         "version": "1.0",
