@@ -99,7 +99,7 @@
         <Option name="PARAMETER_DICT" type="List">
           <Option type="Map">
             <Option name="source" type="int" value="2"/>
-            <Option name="static_value" type="QString" value="{&#xa;  &quot;FLAGS&quot;: &quot;memory:&quot;,&#xa;  &quot;LINEFILTERLAYERS&quot;: [&quot;infra_*&quot;],&#xa;  &quot;MIN_LENGTH&quot;: 0.0050,&#xa;  &quot;POLYGONFILTERLAYERS&quot;: [],&#xa;  &quot;SEARCH_RADIUS&quot;: 0.01,&#xa;  &quot;SELECTED&quot;: false&#xa;}"/>
+            <Option name="static_value" type="QString" value="{&#xa;  &quot;FLAGS&quot;: &quot;memory:&quot;,&#xa;  &quot;LINEFILTERLAYERS&quot;: [&quot;infra_*&quot;],&#xa;  &quot;MIN_LENGTH&quot;: 0.0050,&#xa;  &quot;POLYGONFILTERLAYERS&quot;: [],&#xa;  &quot;SEARCH_RADIUS&quot;: 0.0001,&#xa;  &quot;SELECTED&quot;: false&#xa;}"/>
           </Option>
         </Option>
       </Option>

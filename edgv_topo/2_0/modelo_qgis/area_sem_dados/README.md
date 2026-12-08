@@ -80,3 +80,9 @@ Editou um modelo no QGIS? O passo embutido no workflow não muda sozinho: regere
 - **Unir linhas não fecha anel.** Duas linhas de mesmo atributo que fecham um anel continuam separadas depois do passo 3, e o passo 20 não as aponta. O par aberto se une.
 - **Passos 22 e 23 sem camada de flag no workflow.** A ortografia e os erros de atributação não declaram camada, mas pausam depois, e o operador confere a saída.
 - **Manipulação preliminar** não rodou fora da interface do QGIS 4 no teste: o passo de unicode pede o canvas, como no piloto da ferrovia. A limpeza suave, a limpeza completa e a simplificação usam o GRASS, que o runner de teste não configura. Na segunda rodada os quatro rodaram de novo com o projeto em EPSG:4674, o CRS do projeto que o SAP monta, e falharam pelos mesmos motivos (canvas e GRASS), não por erro de camada nem de reprojeção: a classificação como limite do ambiente de teste fica. A conferência deles fica para o operador, no QGIS com a interface.
+
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` rodado em lote (`batchrunalgorithmwithgeographicboundsconstraint`) passou de `0.01` para `0.0001`, em graus no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), em todos os modelos de pontas soltas pequenas da Topo 2.0. Com o raio de 1,1 km, qualquer linha que não toca a ponta e está a até 1,1 km dela fazia da ponta uma ponta solta, e a linha de filtro quase nunca a fechava. Aqui muda o passo 21, `area_sem_dados/identificar_pontas_soltas_pequenas_delimitador_area_sem_dados_l.model3`, e o passo embutido no workflow acompanha, igual byte a byte ao arquivo.
+
+A prova A/B está no README da ferrovia (`modelo_qgis/ferrovia/README.md`): o ramal curto que termina numa via deixa de sair, e o ramal curto de ponta livre continua apontado.

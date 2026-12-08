@@ -81,3 +81,9 @@ Editou um modelo no QGIS? O passo embutido no workflow não muda sozinho: regere
 
 - **`identifyandfixinvalidgeometries` com `TYPE` verdadeiro esconde a geometria que não consegue consertar** (DSGTools 5.4.0, `core/GeometricTools/layerHandler.py`, `identifyInvalidGeometries`, função `evaluate`: com `fixInput` o `flagDict` é zerado, e `fixGeometryFromInput` devolve lista vazia quando o `make_valid` não muda a geometria). Fora de edição, o `changeGeometry` falha calado e nada é gravado. Atinge os passos 6 e 12 deste workflow; a autointerseção continua apontada pelos passos 2, 8 e 10, que só identificam.
 - **Com geometria inválida e a configuração padrão do Processing ("parar quando a geometria é inválida"), o passo 2 falha** no algoritmo de ângulos pequenos, em vez de apontar. Visto no teste pelo runner do workflow, com a autointerseção do caso. O passo falho também para o workflow, mas o operador vê erro, não flag.
+
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` rodado em lote (`batchrunalgorithmwithgeographicboundsconstraint`) passou de `0.01` para `0.0001`, em graus no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), em todos os modelos de pontas soltas pequenas da Topo 2.0. Com o raio de 1,1 km, qualquer linha que não toca a ponta e está a até 1,1 km dela fazia da ponta uma ponta solta, e a linha de filtro quase nunca a fechava. Aqui muda o passo 20, `via_deslocamento/identificar_pontas_soltas_pequenas_transportes.model3`, e o passo embutido no workflow acompanha, igual byte a byte ao arquivo.
+
+A prova A/B está no README da ferrovia (`modelo_qgis/ferrovia/README.md`): o ramal curto que termina numa via deixa de sair, e o ramal curto de ponta livre continua apontado.

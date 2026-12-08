@@ -71,9 +71,13 @@ Editou um modelo no QGIS? O passo embutido no workflow não muda sozinho: regere
   - `identifica_entrelacamento` apontava 0 e agora aponta 1, a ponte no atributo que cruza três vezes a via vizinha.
 - Dinâmica da rodada 1, num banco Topo 2.0 de teste com 11 vias, 2 ferrovias, 1 mobilidade urbana, 1 travessia e 6 drenagens sintéticas: o passo 18 apontou as duas pontas da ponte solta e nenhuma da ponte ligada à via dos dois lados; o 19 apontou as duas pontas da galeria solta e nenhuma da galeria entre dois trechos normais; unir linhas uniu as duas vias de mesmo conjunto de atributos (11 para 10); o 17 apontou os atributos a preencher das duas vias com 9999.
 
+## Conserto da rodada 4 (2026-12-08): o texto da flag de interseção
+
+- **`verifica_interseccoes` dizia "drenagem permanente" e confere toda drenagem.** Decisão do chefe: a conferência continua em toda drenagem, porque a carta manda deixar o `regime` Desconhecido sem fonte, e filtrar `regime` = 1 sumiria com ela; só o texto muda. O motivo passou de "interseccao de drenagem permanente com via_deslocamento nao possui elemento viario" para "Intersecção de drenagem com via de deslocamento não possui elemento viário". O modelo não está em workflow, e nenhum outro modelo do perfil tinha o texto.
+- **Prova A/B** no banco de teste Topo 2.0, projeto em EPSG:4674: uma via com `tipo_elemento_viario` 97 cruzada por uma drenagem permanente (`regime` 1) e por uma temporária (`regime` 3), as duas fora de galeria. Antes e depois, 2 apontamentos, nos dois cruzamentos; antes os dois diziam "drenagem permanente", inclusive o da temporária, e depois os dois trazem o texto novo.
+
 ## Defeitos e lacunas que ficam
 
-- **`verifica_interseccoes` diz "drenagem permanente" e confere toda drenagem.** O motivo da flag fala em drenagem permanente, e o modelo não filtra o `regime`. Na Topo 2.0, permanente é `regime` = 1, código único. Filtrar mudaria o que o modelo aponta no cruzamento de drenagem temporária, e a decisão fica com o Chefe da DGEO.
 - **O passo 2 e o 7 corrigem e escondem a geometria que não conseguem consertar.** O `identifyandfixinvalidgeometries` roda aqui com `TYPE` verdadeiro, e no DSGTools 5.4.0 (`core/GeometricTools/layerHandler.py`, `identifyInvalidGeometries`, função `evaluate`) a flag é zerada quando há correção e só volta se o `make_valid` mudar a geometria. No banco de teste, com a camada em edição, o vértice duplicado foi consertado e a autointerseção passou sem flag nem conserto; fora de edição, as duas flags somem e nada é gravado. O conserto é no plugin.
 - **Unicode e GRASS.** O passo 1 (unicode) pede o canvas e os passos com GRASS (4, 8 e 10) não gravam no runner, como no piloto. A conferência deles fica para o operador, no QGIS com a interface.
 - **Os passos 4, 8, 10 e 16 não declaram camada de flag**, como na 1.4, mas pausam depois de rodar e carregam a saída, então o workflow não segue sozinho.

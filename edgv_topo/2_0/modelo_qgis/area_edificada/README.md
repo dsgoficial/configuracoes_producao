@@ -102,3 +102,9 @@ Limpezas e simplificação (passos 6, 8 e 16) usam GRASS. Na primeira rodada fal
 
 - **`seccionar_linhas_com_linhas`** está na pasta do tema mas não entra no workflow. Na primeira rodada falhava com "At least one reference line layer is required"; o arquivo é de outra frente do porte, que o alterou na segunda rodada, e não foi conferido aqui.
 - **Snap hierárquico** (passo 12) falha fora da interface com "A field with the same name (featid) already exists", com o projeto com e sem CRS, e o modelo da 1.4 falha igual. A conferência fica para o operador, no QGIS com a interface.
+
+## Raio de busca das pontas soltas pequenas (2026-12-08)
+
+Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` rodado em lote (`batchrunalgorithmwithgeographicboundsconstraint`) passou de `0.01` para `0.0001`, em graus no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), em todos os modelos de pontas soltas pequenas da Topo 2.0. Com o raio de 1,1 km, qualquer linha que não toca a ponta e está a até 1,1 km dela fazia da ponta uma ponta solta, e a linha de filtro quase nunca a fechava. Aqui muda o passo 26, `gerais_edit_area_edificada/identificar_pontas_soltas_pequenas_falso_positivo.model3`, e o passo embutido no workflow acompanha, igual byte a byte ao arquivo.
+
+A prova A/B está no README da ferrovia (`modelo_qgis/ferrovia/README.md`): o ramal curto que termina numa via deixa de sair, e o ramal curto de ponta livre continua apontado.

@@ -88,7 +88,7 @@
         </Option>
         <Option type="List" name="SCALE">
           <Option type="Map">
-            <Option type="QString" name="expression" value="if(@productiontools_scale =5000, 1, if(@productiontools_scale =10000, 2, if(@productiontools_scale =25000, 3, if(@productiontools_scale =50000, 4, if(@productiontools_scale =100000, 5, if(@productiontools_scale =250000, 6, 3))))))"/>
+            <Option type="QString" name="expression" value="if(@productiontools_scale = 2000, 0, if(@productiontools_scale = 5000, 1, if(@productiontools_scale = 10000, 2, if(@productiontools_scale = 25000, 3, if(@productiontools_scale = 50000, 4, if(@productiontools_scale = 100000, 5, if(@productiontools_scale = 250000, 6, to_int('ERRO: a variável de projeto productiontools_scale está ausente ou fora de 2000, 5000, 10000, 25000, 50000, 100000 e 250000; defina-a nas variáveis do projeto antes de definir o tamanho do texto'))))))))"/>
             <Option type="int" name="source" value="3"/>
           </Option>
         </Option>

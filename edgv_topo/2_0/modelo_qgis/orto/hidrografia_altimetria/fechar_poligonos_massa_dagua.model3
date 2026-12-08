@@ -130,8 +130,21 @@
       <Option name="params" type="Map">
         <Option name="ATTRIBUTE_BLACK_LIST" type="List">
           <Option type="Map">
-            <Option name="expression" type="QString" value="'id;observacao;operador_criacao;data_criacao;operador_atualizacao;data_atualizacao'"/>
-            <Option name="source" type="int" value="3"/>
+            <Option name="source" type="int" value="2"/>
+            <Option name="static_value" type="StringList">
+              <Option type="QString" value="id"/>
+              <Option type="QString" value="observacao"/>
+              <Option type="QString" value="geocodigo"/>
+              <Option type="QString" value="fontes"/>
+              <Option type="QString" value="status_ciclo_vida"/>
+              <Option type="QString" value="validacao"/>
+              <Option type="QString" value="confirmacao_geometria"/>
+              <Option type="QString" value="confirmacao_atributos"/>
+              <Option type="QString" value="acuracia_planimetrica"/>
+              <Option type="QString" value="acuracia_altimetrica"/>
+              <Option type="QString" value="data_confirmacao"/>
+              <Option type="QString" value="escala_minima_derivacao"/>
+            </Option>
           </Option>
         </Option>
         <Option name="BOUNDARY_LINE_LAYER" type="List">

@@ -490,7 +490,7 @@
               <Option type="Map">
                 <Option type="invalid" name="alias"/>
                 <Option type="invalid" name="comment"/>
-                <Option type="QString" name="expression" value="'interseccao de drenagem permanente com via_deslocamento nao possui elemento viario'"/>
+                <Option type="QString" name="expression" value="'Intersecção de drenagem com via de deslocamento não possui elemento viário'"/>
                 <Option type="int" name="length" value="150"/>
                 <Option type="QString" name="name" value="reason"/>
                 <Option type="int" name="precision" value="0"/>
