@@ -234,7 +234,12 @@
       <Option type="double" value="390.66666666666663" name="component_pos_x"/>
       <Option type="double" value="106.33333333333326" name="component_pos_y"/>
       <Option type="double" value="200" name="component_width"/>
-      <Option name="dependencies"/>
+      <Option type="List" name="dependencies">
+        <Option type="Map">
+          <Option type="QString" value="dsgtools:stringcsvtofirstlayerwithelementsalgorithm_1" name="child_id"/>
+          <Option type="QString" value="" name="conditional_branch"/>
+        </Option>
+      </Option>
       <Option type="QString" value="native:condition_1" name="id"/>
       <Option name="outputs"/>
       <Option type="bool" value="true" name="outputs_collapsed"/>

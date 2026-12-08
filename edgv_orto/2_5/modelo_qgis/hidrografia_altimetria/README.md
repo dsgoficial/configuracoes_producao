@@ -331,6 +331,7 @@ array_to_string ( array_foreach ( array_filter ( array_filter (@layers,not (rege
 - camada: elemnat_trecho_drenagem_l
 - tamanho: 1000 m (0.01 grau)
 - nome camada flags: flags_linhas_pequenas
+- dependência da condição (2026-12-08): o filho `native:condition_1` ("Tem drenagens") testa `@elemnat_trecho_drenagem_l_OUTPUT` e passou a depender do filho que produz essa variável (`dsgtools:stringcsvtofirstlayerwithelementsalgorithm_1`). Sem a dependência, o QGIS podia rodar a condição antes do produtor, a variável saía NULL e a conferência era pulada sem erro: num banco de teste Orto 2.5, 3 de 9 processos do QGIS 4 saíram sem apontamento antes do conserto e 9 de 9 com o apontamento depois. O mesmo conserto da Topo 2.0 (`edgv_topo/2_0/modelo_qgis/orto/hidrografia_altimetria/README.md`, rodada 6). Nenhum workflow da Orto 2.5 embute este modelo.
 
 ### 29. Identificação de erros na construção da rede de drenagem
 

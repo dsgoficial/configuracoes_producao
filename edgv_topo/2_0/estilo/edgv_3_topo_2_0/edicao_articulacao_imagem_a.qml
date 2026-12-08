@@ -252,10 +252,6 @@
 <policy policy="Duplicate" field="nome_abrev_sensor"/>
 <policy policy="Duplicate" field="data"/>
 <policy policy="Duplicate" field="observacao"/>
-<policy policy="Duplicate" field="operador_criacao"/>
-<policy policy="Duplicate" field="data_criacao"/>
-<policy policy="Duplicate" field="operador_atualizacao"/>
-<policy policy="Duplicate" field="data_atualizacao"/>
 <policy policy="Duplicate" field="area_otf"/>
 </splitPolicies>
 <defaults>

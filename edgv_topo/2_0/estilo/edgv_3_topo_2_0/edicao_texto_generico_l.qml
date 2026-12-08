@@ -286,10 +286,6 @@
 <policy field="espacamento" policy="Duplicate"/>
 <policy field="cor" policy="Duplicate"/>
 <policy field="observacao" policy="Duplicate"/>
-<policy field="operador_criacao" policy="Duplicate"/>
-<policy field="data_criacao" policy="Duplicate"/>
-<policy field="operador_atualizacao" policy="Duplicate"/>
-<policy field="data_atualizacao" policy="Duplicate"/>
 <policy field="length_otf" policy="Duplicate"/>
 </splitPolicies>
 <defaults>

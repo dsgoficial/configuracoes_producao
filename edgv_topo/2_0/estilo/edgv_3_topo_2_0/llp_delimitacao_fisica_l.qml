@@ -421,10 +421,6 @@
 <policy field="material_construcao" policy="Duplicate"/>
 <policy field="visivel" policy="Duplicate"/>
 <policy field="observacao" policy="Duplicate"/>
-<policy field="operador_criacao" policy="Duplicate"/>
-<policy field="data_criacao" policy="Duplicate"/>
-<policy field="operador_atualizacao" policy="Duplicate"/>
-<policy field="data_atualizacao" policy="Duplicate"/>
 <policy field="length_otf" policy="Duplicate"/>
 </splitPolicies>
 <defaults>

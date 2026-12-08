@@ -905,10 +905,6 @@
 <policy field="exibir_lado_simbologia" policy="Duplicate"/>
 <policy field="exibir_ponta_simbologia" policy="Duplicate"/>
 <policy field="observacao" policy="Duplicate"/>
-<policy field="operador_criacao" policy="Duplicate"/>
-<policy field="data_criacao" policy="Duplicate"/>
-<policy field="operador_atualizacao" policy="Duplicate"/>
-<policy field="data_atualizacao" policy="Duplicate"/>
 </splitPolicies>
 <defaults>
 <default field="id" expression="" applyOnUpdate="0"/>

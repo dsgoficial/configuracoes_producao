@@ -234,10 +234,6 @@
 <policy field="id" policy="Duplicate"/>
 <policy field="texto_edicao" policy="Duplicate"/>
 <policy field="observacao" policy="Duplicate"/>
-<policy field="operador_criacao" policy="Duplicate"/>
-<policy field="data_criacao" policy="Duplicate"/>
-<policy field="operador_atualizacao" policy="Duplicate"/>
-<policy field="data_atualizacao" policy="Duplicate"/>
 </splitPolicies>
 <defaults>
 <default field="id" expression="" applyOnUpdate="0"/>
