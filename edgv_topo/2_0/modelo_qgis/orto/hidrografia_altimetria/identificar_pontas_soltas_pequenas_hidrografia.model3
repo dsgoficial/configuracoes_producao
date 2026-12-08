@@ -94,7 +94,7 @@
         <Option type="List" name="SEARCH_RADIUS">
           <Option type="Map">
             <Option type="int" value="2" name="source"/>
-            <Option type="double" value="0.01" name="static_value"/>
+            <Option type="double" value="0.0001" name="static_value"/>
           </Option>
         </Option>
         <Option type="List" name="SELECTED">

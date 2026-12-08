@@ -10,7 +10,7 @@ Os sete modelos da 1.4 são cópia dos limites da Orto 2.5 (`edgv_orto/2_5/model
 
 - delimitador_limite_especial_l, centroide_limite_especial_p e as duas linhas de limite legal, llp_limite_legal_l (a linha da carta) e delimitador_limite_legal_l (a linha de construção do motor);
 - na construção da área especial: delimitador_limite_legal_l, delimitador_massa_dagua_l, elemnat_trecho_drenagem_l, infra_ferrovia_l, infra_via_deslocamento_l e llp_delimitacao_fisica_l;
-- no snap: delimitador_elemento_hidrografico_l, elemnat_elemento_hidrografico_l, delimitador_massa_dagua_l, elemnat_trecho_drenagem_l, infra_barragem_l, infra_ferrovia_l, infra_via_deslocamento_l, e no lote do limite especial também llp_limite_legal_l e delimitador_limite_legal_l, por último;
+- no snap: delimitador_elemento_hidrografico_l, elemnat_elemento_hidrografico_l, delimitador_massa_dagua_l, elemnat_trecho_drenagem_l, infra_barragem_l, infra_ferrovia_l, infra_via_deslocamento_l e llp_delimitacao_fisica_l, nessa ordem; no lote do limite especial, depois delas, llp_limite_legal_l e delimitador_limite_legal_l, por último;
 - a moldura: o modelo usa a primeira camada com feição da lista. Na construção da área especial a lista é `aux_moldura_area_continua_a,moldura,aux_moldura_a`, na ordem da regra; nos outros modelos continua `aux_moldura_a,moldura,aux_moldura_area_continua_a`.
 
 Todas passam 1:1 pelo mapa de classes da conversão Topo 1.4 para Topo 2.0 (`conversao_pg-edgv300topo14_pg-edgv-topo20.json`, do repositório de modelagens), com o mesmo nome.
@@ -92,6 +92,20 @@ Prova A/B no banco de teste Topo 2.0, projeto em EPSG:4674, com feições sinté
   - o delimitador legal que para a 0,5 m de uma drenagem e o especial que para junto da ponta dele: antes, o legal foi para a drenagem e o especial ficou a 0,5 m da ponta nova do legal; depois, os dois acabam no mesmo ponto sobre a drenagem.
   - Uma variante sem a dependência deu o mesmo resultado nesta rodada: o QGIS rodou o lote do legal primeiro mesmo sem ela. A dependência fica para que a ordem não dependa do QGIS.
 - **Raio de busca das pontas soltas pequenas.** Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` rodado em lote (`batchrunalgorithmwithgeographicboundsconstraint`) passou de `0.01` para `0.0001`, em graus no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), em todos os modelos de pontas soltas pequenas da Topo 2.0. Com o raio de 1,1 km, qualquer linha que não toca a ponta e está a até 1,1 km dela fazia da ponta uma ponta solta, e a linha de filtro quase nunca a fechava. Aqui muda o `identificar_pontas_soltas_pequenas_limites`, que nenhum workflow embute. A prova está no README da ferrovia (`modelo_qgis/ferrovia/README.md`).
+
+## Conserto da rodada 5 (2026-12-08): a delimitação física no snap
+
+- **A regra.** O `topo20.regras` (`dsg_topology`, branch `main`, commit d32566f) conta `llp_delimitacao_fisica_l` como linha de fechamento do limite legal, com `limite_legal in 1` no país (linha 133), `in 1,2` na UF (143) e `in 1,2,3` no município (153), e do limite especial, com `limite_especial in 1` (186) ou `limite_legal in 1,2,3,4` (192). Nenhum lote do `snap_limites` a usava como referência.
+- **A ordem.** O lote roda o `snaplayeronlayer` uma vez por camada de referência, na ordem da lista, e só a entrada se move: a ponta que cai na tolerância de duas referências fica na última. A delimitação física em geral já foi ajustada à hidrografia e aos transportes, então o limite vai para cima dela, e ela não se move. Nos dois lotes do limite legal ela entra no FIM da lista, depois da via; no lote do especial, depois da via e antes das duas linhas legais, que continuam por último, porque o especial vai para o legal, e o legal já foi para cima da física no lote anterior. A última vence só se a ponta, onde a referência anterior a deixou, ainda estiver na tolerância dela.
+- **O filtro de atributo fica de fora.** O lote passa a camada inteira como `REFERENCE_LAYER`, sem filtro: a física entra como a drenagem, o delimitador de massa d'água, a via e a ferrovia já entravam, e uma ponta a menos de 1 m de uma física com `limite_legal` e `limite_especial` vazios também vai para cima dela. O que a regra cobra pelo atributo fica para o motor `dsg_topology`.
+- Nenhum workflow da Topo 2.0 embute o `snap_limites`.
+- **Prova A/B**, relida no banco depois de gravar, com o dado reposto entre os braços (tolerância `1e-05` grau, cerca de 1 m; projeto em EPSG:4674):
+  - as pontas do `llp_limite_legal_l`, do `delimitador_limite_legal_l` e do especial a 0,5 m da física: antes não se moveram; depois foram para cima dela (y de -30,0099955, e de -30,0100045 no especial, para -30,01);
+  - as mesmas três pontas a 48 m da física: não se moveram nos dois braços;
+  - as cinco delimitações físicas e as duas drenagens: iguais à carga nos dois braços;
+  - interação no limite legal: uma drenagem sem vértice no ponto, uma física que acaba em cima dela (em T) e as pontas das duas linhas legais a 0,5 m da drenagem e 0,6 m da física, uma de cada lado. Antes, as duas foram para a drenagem, cada uma a 0,6 m da física e a 1,2 m uma da outra, e o limite não fechava na física. Depois, o lote passa pela drenagem e por último pela física, cujo vértice final fica a 0,6 m da ponta já na drenagem: as duas pontas vão para o T, em cima da drenagem e da física, no mesmo ponto;
+  - a mesma interação no especial: antes na drenagem a 0,6 m da física; depois no T;
+  - o especial a 0,6 m de um delimitador legal que cruza a física e a 0,5 m da física: antes foi para o legal, a 0,5 m da física; depois a física o leva para ela, e o legal, por último, para o cruzamento, em cima dos dois. A física não tira o especial do legal.
 
 ## Pendências
 

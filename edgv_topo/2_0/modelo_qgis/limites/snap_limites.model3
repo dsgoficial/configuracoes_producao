@@ -58,7 +58,7 @@
         <Option type="List" name="INPUTLAYERS">
           <Option type="Map">
             <Option value="2" type="int" name="source"/>
-            <Option value="delimitador_elemento_hidrografico_l,elemnat_elemento_hidrografico_l,delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l,llp_limite_legal_l,delimitador_limite_legal_l" type="QString" name="static_value"/>
+            <Option value="delimitador_elemento_hidrografico_l,elemnat_elemento_hidrografico_l,delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l,llp_delimitacao_fisica_l,llp_limite_legal_l,delimitador_limite_legal_l" type="QString" name="static_value"/>
           </Option>
         </Option>
         <Option type="List" name="INPUT_LAYER_PARAMETER_NAME">
@@ -135,7 +135,7 @@
         <Option type="List" name="INPUTLAYERS">
           <Option type="Map">
             <Option value="2" type="int" name="source"/>
-            <Option value="delimitador_elemento_hidrografico_l,elemnat_elemento_hidrografico_l,delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l" type="QString" name="static_value"/>
+            <Option value="delimitador_elemento_hidrografico_l,elemnat_elemento_hidrografico_l,delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l,llp_delimitacao_fisica_l" type="QString" name="static_value"/>
           </Option>
         </Option>
         <Option type="List" name="INPUT_LAYER_PARAMETER_NAME">
@@ -212,7 +212,7 @@
         <Option type="List" name="INPUTLAYERS">
           <Option type="Map">
             <Option value="2" type="int" name="source"/>
-            <Option value="delimitador_elemento_hidrografico_l,elemnat_elemento_hidrografico_l,delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l" type="QString" name="static_value"/>
+            <Option value="delimitador_elemento_hidrografico_l,elemnat_elemento_hidrografico_l,delimitador_massa_dagua_l,elemnat_trecho_drenagem_l,infra_barragem_l,infra_ferrovia_l,infra_via_deslocamento_l,llp_delimitacao_fisica_l" type="QString" name="static_value"/>
           </Option>
         </Option>
         <Option type="List" name="INPUT_LAYER_PARAMETER_NAME">

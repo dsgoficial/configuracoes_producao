@@ -61,7 +61,7 @@
         <Option name="SEARCH_RADIUS" type="List">
           <Option type="Map">
             <Option name="source" type="int" value="2"/>
-            <Option name="static_value" type="double" value="0.01"/>
+            <Option name="static_value" type="double" value="0.0001"/>
           </Option>
         </Option>
         <Option name="SELECTED" type="List">
@@ -132,7 +132,7 @@
         <Option name="SEARCH_RADIUS" type="List">
           <Option type="Map">
             <Option name="source" type="int" value="2"/>
-            <Option name="static_value" type="double" value="0.01"/>
+            <Option name="static_value" type="double" value="0.0001"/>
           </Option>
         </Option>
         <Option name="SELECTED" type="List">
