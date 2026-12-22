@@ -106,6 +106,28 @@
                 <Option value="12" type="int" name="predicate"/>
                 <Option value="false" type="bool" name="useDE9IM"/>
               </Option>
+              <Option type="Map">
+                <Option value="1..*" type="QString" name="cardinality"/>
+                <Option value="" type="QString" name="de9im_predicate"/>
+                <Option value="" type="QString" name="filter_a"/>
+                <Option value="" type="QString" name="filter_b"/>
+                <Option value="infra_via_deslocamento_l" type="QString" name="layer_a"/>
+                <Option value="infra_ferrovia_l" type="QString" name="layer_b"/>
+                <Option value="Via de deslocamento toda em cima de infra_ferrovia_l" type="QString" name="name"/>
+                <Option value="10" type="int" name="predicate"/>
+                <Option value="false" type="bool" name="useDE9IM"/>
+              </Option>
+              <Option type="Map">
+                <Option value="1..*" type="QString" name="cardinality"/>
+                <Option value="" type="QString" name="de9im_predicate"/>
+                <Option value="" type="QString" name="filter_a"/>
+                <Option value="" type="QString" name="filter_b"/>
+                <Option value="infra_via_deslocamento_l" type="QString" name="layer_a"/>
+                <Option value="infra_mobilidade_urbana_l" type="QString" name="layer_b"/>
+                <Option value="Via de deslocamento toda em cima de infra_mobilidade_urbana_l" type="QString" name="name"/>
+                <Option value="10" type="int" name="predicate"/>
+                <Option value="false" type="bool" name="useDE9IM"/>
+              </Option>
             </Option>
           </Option>
         </Option>

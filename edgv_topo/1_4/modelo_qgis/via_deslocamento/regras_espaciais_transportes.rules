@@ -42,5 +42,25 @@
         "5": "infra_via_deslocamento_l",
         "6": "\"tipo_elemento_viario\" != 97\r\n",
         "7": ""
+    },
+    "4": {
+        "0": "Via de deslocamento toda em cima de infra_ferrovia_l",
+        "1": "infra_via_deslocamento_l",
+        "2": "",
+        "3": 10,
+        "4": "",
+        "5": "infra_ferrovia_l",
+        "6": "",
+        "7": ""
+    },
+    "5": {
+        "0": "Via de deslocamento toda em cima de infra_mobilidade_urbana_l",
+        "1": "infra_via_deslocamento_l",
+        "2": "",
+        "3": 10,
+        "4": "",
+        "5": "infra_mobilidade_urbana_l",
+        "6": "",
+        "7": ""
     }
 }

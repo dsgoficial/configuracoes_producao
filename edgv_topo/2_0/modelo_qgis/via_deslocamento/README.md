@@ -87,3 +87,10 @@ Editou um modelo no QGIS? O passo embutido no workflow não muda sozinho: regere
 Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` rodado em lote (`batchrunalgorithmwithgeographicboundsconstraint`) passou de `0.01` para `0.0001`, em graus no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), em todos os modelos de pontas soltas pequenas da Topo 2.0. Com o raio de 1,1 km, qualquer linha que não toca a ponta e está a até 1,1 km dela fazia da ponta uma ponta solta, e a linha de filtro quase nunca a fechava. Aqui muda o passo 20, `via_deslocamento/identificar_pontas_soltas_pequenas_transportes.model3`, e o passo embutido no workflow acompanha, igual byte a byte ao arquivo.
 
 A prova A/B está no README da ferrovia (`modelo_qgis/ferrovia/README.md`): o ramal curto que termina numa via deixa de sair, e o ramal curto de ponta livre continua apontado.
+
+## Via toda em cima da ferrovia ou da mobilidade urbana (decisão do chefe, 2026-12-22)
+
+- **A via igual à ferrovia passava calada no passo 26**, e a igual à mobilidade urbana também. As regras usam "não sobrepõe" (predicado 12), e pela definição da OGC duas linhas iguais, ou uma contida na outra, não se sobrepõem. Entram duas regras com "não está dentro" (predicado 10), "Via de deslocamento toda em cima de infra_ferrovia_l" e "... de infra_mobilidade_urbana_l", que pegam a via igual e a via mais curta que corre toda em cima. Estão no `.rules`, no `.model3` e no passo embutido, na 1.4 e na 2.0.
+- **O motor do DSGTools não muda.** Se "sobrepõe" passasse a incluir "igual", as regras dos topônimos que comparam uma camada com ela mesma apontariam todas as feições, cada uma igual a si própria.
+- **Fica de fora** a mobilidade urbana mais curta que corre toda em cima de uma via mais longa, que nenhum passo aponta. A ferrovia nesse caso já sai no passo 21.
+- **Prova**: `.dev/prova_transportes.py`, no QGIS 4, no arquivo e no passo embutido. Numa folha real de 3.504 vias e 36 ferrovias, nenhum apontamento antes e nenhum depois.

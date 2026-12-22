@@ -33,12 +33,18 @@ RETA, CRUZA, LONGE = [(1, 5), (5, 5), (9, 5)], [(5, 1), (5, 5), (5, 9)], [(1, 9.
 PONTE, GALERIA = {"tipo_elemento_viario": 203}, {"em_galeria_bueiro": 1}
 
 INTERSECCAO = "interseccao/verifica_interseccoes"
+REGRAS = "via_deslocamento/identifica_erros_relacionamentos_espaciais_transportes"
 # Modelo, caso, o que há nele, e o texto que tem de sair em cada achado (nenhum, se vazio).
 CASOS = [
     (INTERSECCAO, "ferrovia cruza rio sem obra", [(VIA, {}, LONGE), (FERROVIA, {}, RETA), (RIO, {}, CRUZA)], ["ferrovia"]),
     (INTERSECCAO, "ferrovia com ponte sobre o rio", [(VIA, {}, LONGE), (FERROVIA, PONTE, RETA), (RIO, {}, CRUZA)], []),
     (INTERSECCAO, "ferrovia sobre rio em galeria", [(VIA, {}, LONGE), (FERROVIA, {}, RETA), (RIO, GALERIA, CRUZA)], []),
     (INTERSECCAO, "via cruza rio sem obra, e não há ferrovia", [(VIA, {}, RETA), (RIO, {}, CRUZA)], ["via"]),
+    (REGRAS, "via igual à ferrovia", [(VIA, {}, RETA), (FERROVIA, {}, RETA)], [f"toda em cima de {FERROVIA}"]),
+    (REGRAS, "via mais curta, em cima da ferrovia", [(VIA, {}, RETA[:2]), (FERROVIA, {}, RETA)], [f"toda em cima de {FERROVIA}"]),
+    (REGRAS, "via igual à mobilidade urbana", [(VIA, {}, RETA), (MOBILIDADE, {}, RETA)], [f"toda em cima de {MOBILIDADE}"]),
+    (REGRAS, "via em parte sobre a ferrovia", [(VIA, {}, [*RETA[:2], (5, 9)]), (FERROVIA, {}, RETA)], ["Sobreposição inválida"]),
+    (REGRAS, "via cruza a ferrovia e acaba na mobilidade", [(VIA, {}, CRUZA), (FERROVIA, {}, RETA), (MOBILIDADE, {}, [(1, 9), (5, 9), (9, 9)])], []),
 ]
 
 
