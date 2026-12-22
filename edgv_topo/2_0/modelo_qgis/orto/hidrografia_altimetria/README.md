@@ -141,3 +141,11 @@ Editou um modelo no QGIS? O passo embutido no workflow não muda sozinho: regere
   - depois: nos 10 o produtor rodou antes da condição, e o QGIS passou a listar o produtor entre as exigências da condição. Saiu 1 apontamento nos 10, o trecho de 3 m preso no nó de duas drenagens com a outra ponta livre. O trecho fechado pela barragem e o trecho com as duas pontas no delimitador de massa d'água não foram apontados.
 - **Os outros modelos com o mesmo teste.** Um levantamento por parser de todos os `.model3` e de todos os passos embutidos do perfil (o tema, os gerais, o preparo da vegetação, o `modelo_sap` e o `modelo_reambulacao`) achou 19 leituras de variável de saída de filho. Este modelo era o único em que o produtor não era dependência direta nem transitiva do filho que lê a variável. O mesmo defeito estava na Orto 2.5 e foi consertado do mesmo jeito em 2026-12-08 (`edgv_orto/2_5/modelo_qgis/hidrografia_altimetria/README.md`, processo 28).
 - **Régua.** O conferidor da skill ganhou o eixo `dependencia`, que reprova a expressão de filho que lê `@<filho>_<saída>` sem depender do produtor. Contra este arquivo antes do conserto, ele reprova; depois, aprova.
+
+## Rodada 7 (2026-12-22): água sem fluxo no direcionamento
+
+O `WATER_BODY_WITHOUT_FLOW_FILTER_EXPRESSION` do passo 32 passou de `"tipo" in (6,7)` para `"tipo" in (6,7,11,12)`, no `direcionar_rede_drenagem.model3` e no passo embutido no workflow. A represa/açude sem fluxo (11) e o canal não operacional (12) ficavam fora de todos os filtros do passo, e nunca eram conferidos.
+
+O filtro só pesa na conferência que o passo faz antes e depois de direcionar: passa a sair em `flags_direcionamento_a` a água desses tipos em que um rio entra e outro sai, e a ponta de rio que chega a ela deixa de sair como interseção inválida. O cálculo do sentido não usa este filtro: numa folha real de 5.317 trechos, os mesmos 2.161 viraram com o filtro antigo e com o novo.
+
+Prova no QGIS 4 com o modelo inteiro, rio que entra e rio que sai de direção fixada: antes, apontadas as águas dos tipos 6 e 7; depois, as dos tipos 6, 7, 11 e 12.

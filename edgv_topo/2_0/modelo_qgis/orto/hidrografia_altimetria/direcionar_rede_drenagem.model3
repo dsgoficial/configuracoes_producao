@@ -169,7 +169,7 @@
         <Option type="List" name="WATER_BODY_WITHOUT_FLOW_FILTER_EXPRESSION">
           <Option type="Map">
             <Option type="int" value="2" name="source"/>
-            <Option type="QString" value="&quot;tipo&quot; in (6,7)" name="static_value"/>
+            <Option type="QString" value="&quot;tipo&quot; in (6,7,11,12)" name="static_value"/>
           </Option>
         </Option>
         <Option type="List" name="WATER_BODY_WITH_FLOW_FILTER_EXPRESSION">

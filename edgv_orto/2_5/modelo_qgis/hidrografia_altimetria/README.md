@@ -481,3 +481,11 @@ if(@productiontools_scale = 25000, 10, if(@productiontools_scale = 50000, 20, if
 Decisão do chefe (2026-12-08): o `SEARCH_RADIUS` do `identifysmallfirstorderdangles` nos modelos de pontas soltas pequenas e de elementos pequenos na rede passou de `0.01` para `0.0001` grau no EPSG:4674 (de cerca de 1,1 km para cerca de 11 m), como a Topo 2.0 fez nos commits 75ab12b e f7233a4. Com o raio de 1,1 km, uma ponta presa na rede saía como solta só por haver uma linha de filtro a até 1,1 km dela.
 
 Aqui muda só o modelo solto `identificar_pontas_soltas_pequenas_hidrografia.model3`, na chamada direta. O passo 28 do workflow (`identificar_elementos_pequenos_na_rede.model3`) já usava `0.0001` e não mudou. A prova A/B está no README de transportes (`modelo_qgis/transportes/README.md`).
+
+## Água sem fluxo no direcionamento (2026-12-22)
+
+O `WATER_BODY_WITHOUT_FLOW_FILTER_EXPRESSION` do passo 32 passou de `"tipo" in (6,7)` para `"tipo" in (6,7,11,12)`, no `direcionar_rede_drenagem.model3` e no passo embutido no workflow. A represa/açude sem fluxo (11) e o canal não operacional (12) ficavam fora de todos os filtros do passo, e nunca eram conferidos.
+
+O filtro só pesa na conferência que o passo faz antes e depois de direcionar: passa a sair em `flags_direcionamento_a` a água desses tipos em que um rio entra e outro sai, e a ponta de rio que chega a ela deixa de sair como interseção inválida. O cálculo do sentido não usa este filtro: numa folha real de 5.317 trechos, os mesmos 2.161 viraram com o filtro antigo e com o novo.
+
+Prova no QGIS 4 com o modelo inteiro, rio que entra e rio que sai de direção fixada: antes, apontadas as águas dos tipos 6 e 7; depois, as dos tipos 6, 7, 11 e 12.
