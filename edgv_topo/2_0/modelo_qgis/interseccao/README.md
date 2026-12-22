@@ -76,6 +76,12 @@ Editou um modelo no QGIS? O passo embutido no workflow não muda sozinho: regere
 - **`verifica_interseccoes` dizia "drenagem permanente" e confere toda drenagem.** Decisão do chefe: a conferência continua em toda drenagem, porque a carta manda deixar o `regime` Desconhecido sem fonte, e filtrar `regime` = 1 sumiria com ela; só o texto muda. O motivo passou de "interseccao de drenagem permanente com via_deslocamento nao possui elemento viario" para "Intersecção de drenagem com via de deslocamento não possui elemento viário". O modelo não está em workflow, e nenhum outro modelo do perfil tinha o texto.
 - **Prova A/B** no banco de teste Topo 2.0, projeto em EPSG:4674: uma via com `tipo_elemento_viario` 97 cruzada por uma drenagem permanente (`regime` 1) e por uma temporária (`regime` 3), as duas fora de galeria. Antes e depois, 2 apontamentos, nos dois cruzamentos; antes os dois diziam "drenagem permanente", inclusive o da temporária, e depois os dois trazem o texto novo.
 
+## A ferrovia no `verifica_interseccoes` (decisão do chefe, 2026-12-22)
+
+- **A ferrovia que cruza a drenagem sem obra de arte passava calada**, porque o modelo só lia a via. Agora ele junta `infra_via_deslocamento_l` e `infra_ferrovia_l` antes do filtro de obra de arte, e a ferrovia segue o mesmo critério da via, com o texto "Intersecção de drenagem com ferrovia não possui elemento viário". O que ele aponta na via não muda, e folha sem ferrovia, ou com a camada vazia, roda como antes. Na 1.4 o conserto é o mesmo, com o filtro só na ferrovia.
+- **A ferrovia que cruza a via sem estar dividida não entrou aqui**, porque já é apontada na subfase da via: passo 21 do `via_deslocamento.workflow`, "Line from input not split on intersection".
+- **Prova**: `.dev/prova_transportes.py`, no QGIS 4. Numa folha real de 3.504 vias, 36 ferrovias e 5.317 drenagens, os apontamentos passam de 1.260 para 1.325, e os 65 novos são todos de ferrovia.
+
 ## Defeitos e lacunas que ficam
 
 - **O passo 2 e o 7 corrigem e escondem a geometria que não conseguem consertar.** O `identifyandfixinvalidgeometries` roda aqui com `TYPE` verdadeiro, e no DSGTools 5.4.0 (`core/GeometricTools/layerHandler.py`, `identifyInvalidGeometries`, função `evaluate`) a flag é zerada quando há correção e só volta se o `make_valid` mudar a geometria. No banco de teste, com a camada em edição, o vértice duplicado foi consertado e a autointerseção passou sem flag nem conserto; fora de edição, as duas flags somem e nada é gravado. O conserto é no plugin.
