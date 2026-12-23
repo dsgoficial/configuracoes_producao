@@ -22,7 +22,7 @@
             <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
             <Option name="draw_inside_polygon" type="QString" value="0"/>
             <Option name="joinstyle" type="QString" value="bevel"/>
-            <Option name="line_color" type="QString" value="0,112,192,255,rgb:1,0.03137254901960784,0.03137254901960784,1"/>
+            <Option name="line_color" type="QString" value="0,112,192,255,rgb:0,0.4392156862745098,0.7529411764705882,1"/>
             <Option name="line_style" type="QString" value="solid"/>
             <Option name="line_width" type="QString" value="1"/>
             <Option name="line_width_unit" type="QString" value="MM"/>

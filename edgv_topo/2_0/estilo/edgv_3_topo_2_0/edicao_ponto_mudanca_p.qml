@@ -14,7 +14,7 @@
           <Option type="Map">
             <Option name="angle" type="QString" value="0"/>
             <Option name="cap_style" type="QString" value="square"/>
-            <Option name="color" type="QString" value="230,120,0,255,rgb:1,0.03137254901960784,0.03137254901960784,1"/>
+            <Option name="color" type="QString" value="230,120,0,255,rgb:0.9019607843137255,0.47058823529411764,0,1"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
             <Option name="joinstyle" type="QString" value="bevel"/>
             <Option name="name" type="QString" value="asterisk_fill"/>
