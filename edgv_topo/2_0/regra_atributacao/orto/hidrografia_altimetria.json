@@ -105,15 +105,6 @@
             ]
         },
         {
-            "atributo": "regime",
-            "descricao": "regime - Atributo incorreto para este tipo",
-            "regra": "tipo in (3, 4, 5, 9) and not(regime in (1))",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.centroide_massa_dagua_p"
-            ]
-        },
-        {
             "atributo": "indice",
             "descricao": "indice -  Preencher atributo",
             "regra": "indice in (9999)",

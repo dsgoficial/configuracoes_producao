@@ -154,6 +154,48 @@
                 "edgv.constr_extracao_mineral_p",
                 "edgv.constr_extracao_mineral_a"
             ]
+        },
+        {
+            "atributo": "tipo",
+            "descricao": "tipo - Heliponto se adquire em infra_pista_pouso_p",
+            "regra": "tipo in (11)",
+            "tipo_estilo": "Atributo incorreto",
+            "camadas": [
+                "edgv.aux_pista_pouso_p",
+                "edgv.infra_pista_pouso_l",
+                "edgv.infra_pista_pouso_a"
+            ]
+        },
+        {
+            "atributo": "tipo",
+            "descricao": "tipo - Casa de força, torre e aerogerador não são da ortoimagem",
+            "regra": "tipo in (501, 1401, 1701, 1702)",
+            "tipo_estilo": "Atributo incomum",
+            "camadas": [
+                "edgv.infra_elemento_energia_p"
+            ]
+        },
+        {
+            "atributo": "tipo",
+            "descricao": "tipo - Pista de táxi não é da ortoimagem",
+            "regra": "tipo in (10)",
+            "tipo_estilo": "Atributo incomum",
+            "camadas": [
+                "edgv.aux_pista_pouso_p",
+                "edgv.infra_pista_pouso_l",
+                "edgv.infra_pista_pouso_a"
+            ]
+        },
+        {
+            "atributo": "tipo",
+            "descricao": "tipo - Desta classe, só o atracadouro é da ortoimagem",
+            "regra": "tipo not in (1938, 1939, 1940, 1941, 1942, 1943, 1944, 9999)",
+            "tipo_estilo": "Atributo incomum",
+            "camadas": [
+                "edgv.infra_elemento_infraestrutura_p",
+                "edgv.infra_elemento_infraestrutura_l",
+                "edgv.infra_elemento_infraestrutura_a"
+            ]
         }
     ]
 }

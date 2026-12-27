@@ -146,6 +146,7 @@
 <renderer-v2 symbollevels="0" enableorderby="0" forceraster="0" referencescale="-1" type="RuleRenderer">
 <rules key="{fc603a8b-b5ff-4935-b473-58761eb295d3}">
 <rule symbol="0" key="{b33d0f59-d48c-484b-9851-4a510c30b9cc}" filter="tipo in (6,8,12,14,15,16,17,18,19)" label="Ok"/>
+<rule symbol="2" key="{eceb9842-9c61-5f21-bc47-293bf5a78dd9}" filter="tipo in (9999)" label="A preencher"/>
 <rule symbol="1" key="{c8471eb4-3f1a-4365-8ba8-556cd4eff924}" filter="ELSE" label="Erro"/>
 </rules>
 <symbols>
@@ -244,6 +245,45 @@
 <Option value="MM" name="outline_width_unit" type="QString"/>
 <Option value="area" name="scale_method" type="QString"/>
 <Option value="1" name="size" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString"/>
+<Option value="MM" name="size_unit" type="QString"/>
+<Option value="1" name="vertical_anchor_point" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="2" force_rhr="0" type="marker">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{b150ca46-c4e3-580c-887d-6f4fd2fc3c0f}" class="SimpleMarker" pass="0">
+<Option type="Map">
+<Option value="0" name="angle" type="QString"/>
+<Option value="square" name="cap_style" type="QString"/>
+<Option value="210,255,36,255" name="color" type="QString"/>
+<Option value="1" name="horizontal_anchor_point" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="circle" name="name" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="0,0,0,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0" name="outline_width" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="diameter" name="scale_method" type="QString"/>
+<Option value="4" name="size" type="QString"/>
 <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString"/>
 <Option value="MM" name="size_unit" type="QString"/>
 <Option value="1" name="vertical_anchor_point" type="QString"/>

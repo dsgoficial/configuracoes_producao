@@ -35,7 +35,8 @@
             "camadas": [
                 "edgv.elemnat_toponimo_fisiografico_natural_p",
                 "edgv.llp_localidade_p",
-                "edgv.elemnat_toponimo_fisiografico_natural_l"
+                "edgv.elemnat_toponimo_fisiografico_natural_l",
+                "edgv.llp_localidade_a"
             ]
         },
         {
@@ -46,7 +47,8 @@
             "camadas": [
                 "edgv.elemnat_toponimo_fisiografico_natural_p",
                 "edgv.llp_localidade_p",
-                "edgv.elemnat_toponimo_fisiografico_natural_l"
+                "edgv.elemnat_toponimo_fisiografico_natural_l",
+                "edgv.llp_localidade_a"
             ]
         },
         {
@@ -57,7 +59,8 @@
             "camadas": [
                 "edgv.elemnat_toponimo_fisiografico_natural_p",
                 "edgv.llp_localidade_p",
-                "edgv.elemnat_toponimo_fisiografico_natural_l"
+                "edgv.elemnat_toponimo_fisiografico_natural_l",
+                "edgv.llp_localidade_a"
             ]
         },
         {

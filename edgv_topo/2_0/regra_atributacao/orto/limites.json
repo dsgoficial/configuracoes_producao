@@ -41,7 +41,9 @@
                 "edgv.centroide_massa_dagua_p",
                 "edgv.elemnat_trecho_drenagem_l",
                 "edgv.infra_ferrovia_l",
-                "edgv.infra_via_deslocamento_l"
+                "edgv.infra_via_deslocamento_l",
+                "edgv.centroide_limite_especial_p",
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -56,7 +58,9 @@
                 "edgv.elemnat_ilha_p",
                 "edgv.centroide_ilha_p",
                 "edgv.centroide_massa_dagua_p",
-                "edgv.elemnat_trecho_drenagem_l"
+                "edgv.elemnat_trecho_drenagem_l",
+                "edgv.centroide_limite_especial_p",
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -88,7 +92,9 @@
                 "edgv.infra_ferrovia_l",
                 "edgv.infra_via_deslocamento_l",
                 "edgv.centroide_limite_especial_p",
-                "edgv.llp_limite_legal_l"
+                "edgv.llp_limite_legal_l",
+                "edgv.delimitador_limite_legal_l",
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -440,7 +446,7 @@
         {
             "atributo": "jurisdicao",
             "descricao": "jurisdicao - Atributo incorreto para este tipo",
-            "regra": "tipo in (4) and not (jurisdicao in (1,2))",
+            "regra": "tipo in (4) and not (jurisdicao in (1,2,9999))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_via_deslocamento_l"
@@ -458,7 +464,7 @@
         {
             "atributo": "sigla",
             "descricao": "sigla - Rodovia Federal sem sigla BR",
-            "regra": "jurisdicao in (1) and not (array_contains( array_foreach( string_to_array( sigla,';'),(regexp_match( @element, '^BR-\\\\d\\\\d\\\\d$'))), true))",
+            "regra": "sigla is not NULL and sigla <> '' and jurisdicao in (1) and not (array_contains( array_foreach( string_to_array( sigla,';'),(regexp_match( @element, '^BR-\\\\d\\\\d\\\\d$'))), true))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_via_deslocamento_l"
@@ -474,9 +480,18 @@
             ]
         },
         {
+            "atributo": "sigla",
+            "descricao": "sigla - Só a via federal e a estadual têm sigla",
+            "regra": "sigla is not NULL and sigla <> '' and not (jurisdicao in (1,2))",
+            "tipo_estilo": "Atributo incorreto",
+            "camadas": [
+                "edgv.infra_via_deslocamento_l"
+            ]
+        },
+        {
             "atributo": "administracao",
             "descricao": "administracao - Atributo incorreto para este tipo",
-            "regra": "tipo in (4) and not (administracao in (1,2,7))",
+            "regra": "tipo in (4) and not (administracao in (1,2,7,9999))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_via_deslocamento_l"
@@ -519,15 +534,6 @@
             "camadas": [
                 "edgv.elemnat_elemento_hidrografico_p",
                 "edgv.elemnat_elemento_hidrografico_l"
-            ]
-        },
-        {
-            "atributo": "regime",
-            "descricao": "regime - Atributo incorreto para este tipo",
-            "regra": "tipo in (3, 4, 5, 9) and not(regime in (1))",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.centroide_massa_dagua_p"
             ]
         },
         {
@@ -611,7 +617,49 @@
             "tipo_estilo": "Preencher atributo",
             "camadas": [
                 "edgv.centroide_limite_especial_p",
-                "edgv.llp_limite_legal_l"
+                "edgv.llp_limite_legal_l",
+                "edgv.centroide_limite_legal_p"
+            ]
+        },
+        {
+            "atributo": "geometria_aproximada",
+            "descricao": "geometria_aproximada - Todo limite da ortoimagem é aproximado",
+            "regra": "geometria_aproximada in (2)",
+            "tipo_estilo": "Atributo incorreto",
+            "camadas": [
+                "edgv.centroide_limite_especial_p",
+                "edgv.llp_limite_legal_l",
+                "edgv.centroide_limite_legal_p"
+            ]
+        },
+        {
+            "atributo": "em_litigio",
+            "descricao": "em_litigio - Preencher atributo",
+            "regra": "em_litigio in (9999)",
+            "tipo_estilo": "Preencher atributo",
+            "camadas": [
+                "edgv.delimitador_limite_legal_l"
+            ]
+        },
+        {
+            "atributo": "em_litigio",
+            "descricao": "em_litigio - Em litígio, e a feição não é limite legal",
+            "regra": "em_litigio in (1) and (limite_legal is NULL or not (limite_legal in (1,2,3,4)))",
+            "tipo_estilo": "Atributo incorreto",
+            "camadas": [
+                "edgv.elemnat_trecho_drenagem_l",
+                "edgv.delimitador_massa_dagua_l",
+                "edgv.infra_via_deslocamento_l",
+                "edgv.infra_ferrovia_l"
+            ]
+        },
+        {
+            "atributo": "codigo_uf",
+            "descricao": "codigo_uf - É por ele que a UF se constrói",
+            "regra": "tipo in (2,3) and (codigo_uf is NULL or codigo_uf = '')",
+            "tipo_estilo": "Preencher atributo",
+            "camadas": [
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -620,7 +668,8 @@
             "regra": "tipo in (1,2) and (sigla is null or sigla = '')",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "edgv.llp_limite_legal_a"
+                "edgv.llp_limite_legal_a",
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -629,7 +678,8 @@
             "regra": "tipo in (3) and (geocodigo_ibge is null or geocodigo_ibge = '')",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "edgv.llp_limite_legal_a"
+                "edgv.llp_limite_legal_a",
+                "edgv.centroide_limite_legal_p"
             ]
         }
     ]
