@@ -1,7 +1,7 @@
 {
     "nome": "Conjunto de dados geoespaciais vetoriais para MGCP TRD 4.6 v1.2.2",
     "descricao": "Linha de produção padrão para vetores do MGCP",
-    "versão": "1.2.2",
+    "versao": "1.2.2",
     "nome_abrev": "cdgv_mgcp_trd46_v1.2.2",
     "tipo_produto_id": 8,
     "fases": [
@@ -61,21 +61,11 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração da Hidrografia",
-                    "subfase_posterior": "Extração da Hidrografia",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Topônimos",
                     "subfase_posterior": "Extração a partir de Insumos da NGA",
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Topônimos",
-                    "subfase_posterior": "Extração de Topônimos",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Vias de Deslocamento",
                     "subfase_posterior": "Extração de Área sem Dados",
                     "tipo_pre_requisito_id": 1
@@ -91,11 +81,6 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Vias de Deslocamento",
-                    "subfase_posterior": "Extração de Vias de Deslocamento",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Elemento Hidrográfico",
                     "subfase_posterior": "Extração de Área sem Dados",
                     "tipo_pre_requisito_id": 1
@@ -109,11 +94,6 @@
                     "subfase_anterior": "Extração de Elemento Hidrográfico",
                     "subfase_posterior": "Extração de Área Edificada",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Elemento Hidrográfico",
-                    "subfase_posterior": "Extração de Elemento Hidrográfico",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Área sem Dados",
@@ -121,19 +101,9 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Área sem Dados",
-                    "subfase_posterior": "Extração de Área sem Dados",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Interseção de Hidrografia e Transporte",
                     "subfase_posterior": "Extração a partir de Insumos da NGA",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Interseção de Hidrografia e Transporte",
-                    "subfase_posterior": "Extração de Interseção de Hidrografia e Transporte",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Área Edificada",
@@ -144,11 +114,6 @@
                     "subfase_anterior": "Extração de Área Edificada",
                     "subfase_posterior": "Extração de Cobertura do Solo",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Área Edificada",
-                    "subfase_posterior": "Extração de Área Edificada",
-                    "tipo_pre_requisito_id": 2
                 },
                 {
                     "subfase_anterior": "Extração de Vias de Deslocamento",
@@ -176,34 +141,14 @@
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Cobertura do Solo",
-                    "subfase_posterior": "Extração de Cobertura do Solo",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração de Planimetria",
                     "subfase_posterior": "Extração a partir de Insumos da NGA",
                     "tipo_pre_requisito_id": 1
                 },
                 {
-                    "subfase_anterior": "Extração de Planimetria",
-                    "subfase_posterior": "Extração de Planimetria",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
                     "subfase_anterior": "Extração a partir de Insumos da NGA",
                     "subfase_posterior": "Verificação Final",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração a partir de Insumos da NGA",
-                    "subfase_posterior": "Extração a partir de Insumos da NGA",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Verificação Final",
-                    "subfase_posterior": "Verificação Final",
-                    "tipo_pre_requisito_id": 2
                 }
             ]
         },
@@ -225,6 +170,11 @@
                 }
             ],
             "pre_requisito_subfase": [
+                {
+                    "subfase_anterior": "Verificação Final",
+                    "subfase_posterior": "Validação Nível Produto",
+                    "tipo_pre_requisito_id": 1
+                },
                 {
                     "subfase_anterior": "Validação Nível Produto",
                     "subfase_posterior": "Validação da Ligação",

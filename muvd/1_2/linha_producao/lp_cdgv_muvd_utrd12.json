@@ -111,51 +111,6 @@
                     "subfase_anterior": "Extração de Interseção entre Hidrografia e Transporte",
                     "subfase_posterior": "Verificação Final",
                     "tipo_pre_requisito_id": 1
-                },
-                {
-                    "subfase_anterior": "Extração de Edificação",
-                    "subfase_posterior": "Extração de Edificação",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Via de Deslocamento",
-                    "subfase_posterior": "Extração de Via de Deslocamento",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Hidrografia",
-                    "subfase_posterior": "Extração de Hidrografia",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Planimetria",
-                    "subfase_posterior": "Extração de Planimetria",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Cerca e Muro",
-                    "subfase_posterior": "Extração de Cerca e Muro",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Interseção entre Hidrografia e Transporte",
-                    "subfase_posterior": "Extração de Interseção entre Hidrografia e Transporte",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Cobertura do Solo",
-                    "subfase_posterior": "Extração de Cobertura do Solo",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Extração de Área Edificada",
-                    "subfase_posterior": "Extração de Área Edificada",
-                    "tipo_pre_requisito_id": 2
-                },
-                {
-                    "subfase_anterior": "Verificação Final",
-                    "subfase_posterior": "Verificação Final",
-                    "tipo_pre_requisito_id": 2
                 }
             ]
         },
@@ -173,6 +128,11 @@
                 }
             ],
             "pre_requisito_subfase": [
+                {
+                    "subfase_anterior": "Verificação Final",
+                    "subfase_posterior": "Validação QGIS",
+                    "tipo_pre_requisito_id": 1
+                },
                 {
                     "subfase_anterior": "Validação QGIS",
                     "subfase_posterior": "Validação GAIT",

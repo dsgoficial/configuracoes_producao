@@ -230,6 +230,11 @@
             ],
             "pre_requisito_subfase": [
                 {
+                    "subfase_anterior": "Verificação Final",
+                    "subfase_posterior": "Validação Nível Produto",
+                    "tipo_pre_requisito_id": 1
+                },
+                {
                     "subfase_anterior": "Validação Nível Produto",
                     "subfase_posterior": "Validação da Ligação",
                     "tipo_pre_requisito_id": 1
