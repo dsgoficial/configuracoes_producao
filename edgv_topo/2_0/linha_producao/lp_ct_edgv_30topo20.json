@@ -6,19 +6,8 @@
     "tipo_produto_id": 12,
     "fases": [
         {
-            "tipo_fase_id": 16,
-            "ordem": 1,
-            "subfases": [
-                {
-                    "nome": "Preparo para Edição",
-                    "ordem": 1
-                }
-            ],
-            "pre_requisito_subfase": []
-        },
-        {
             "tipo_fase_id": 4,
-            "ordem": 2,
+            "ordem": 1,
             "subfases": [
                 {
                     "nome": "Edição",
@@ -29,7 +18,7 @@
         },
         {
             "tipo_fase_id": 5,
-            "ordem": 3,
+            "ordem": 2,
             "subfases": [
                 {
                     "nome": "Disseminação",

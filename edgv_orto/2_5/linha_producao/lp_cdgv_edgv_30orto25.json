@@ -6,27 +6,8 @@
     "tipo_produto_id": 22,
     "fases": [
         {
-            "tipo_fase_id": 16,
-            "ordem": 1,
-            "subfases": [
-                {
-                    "nome": "Coleta de Insumos Externos",
-                    "ordem": 1
-                },
-                {
-                    "nome": "Preparo das Imagens",
-                    "ordem": 2
-                },
-                {
-                    "nome": "Preparo da Altimetria",
-                    "ordem": 3
-                }
-            ],
-            "pre_requisito_subfase": []
-        },
-        {
             "tipo_fase_id": 1,
-            "ordem": 2,
+            "ordem": 1,
             "subfases": [
                 {
                     "nome": "Extração de Ferrovia",
@@ -151,7 +132,7 @@
         },
         {
             "tipo_fase_id": 3,
-            "ordem": 3,
+            "ordem": 2,
             "subfases": [
                 {
                     "nome": "Validação Nível Produto",
@@ -172,7 +153,7 @@
         },
         {
             "tipo_fase_id": 5,
-            "ordem": 4,
+            "ordem": 3,
             "subfases": [
                 {
                     "nome": "Disseminação",
