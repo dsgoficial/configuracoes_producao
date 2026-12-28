@@ -16,6 +16,6 @@ Os arquivos em `linha_producao` pressupõem que os insumos já estejam organizad
 
 Os cadastros que ainda incluem Preparo (tipo de fase 16) continuam válidos. Nos lotes novos o SAP ignora essa fase. Se o lote já contém etapas ou unidades de trabalho de Preparo, ele conserva o fluxo anterior.
 
-Na extração de CDGV, a primeira validação espera a Verificação Final da área. Uma fase de Disseminação sem camadas representa a publicação pela gerência e fica fora da fila vetorial. Atribua camadas a uma subfase dessa fase somente se houver trabalho de edição.
+Na extração de CDGV, a primeira validação espera a Verificação Final da área. O gerente libera e integra o lote inteiro. Depois da integração, o SAP gera os ZIPs e os carrega no Acervo. O gerente libera as cartas vinculadas por MI, quando quiser. A entrega das cartas depende da aprovação do chefe. Nenhuma dessas operações cria uma etapa de Disseminação.
 
 Para conferir os vínculos de todas as linhas sem consultar o banco, execute `python .dev/test_linhas_sap.py` com Python 3.9 ou superior.

@@ -186,17 +186,6 @@
                     "tipo_pre_requisito_id": 1
                 }
             ]
-        },
-        {
-            "tipo_fase_id": 5,
-            "ordem": 3,
-            "subfases": [
-                {
-                    "nome": "Disseminação",
-                    "ordem": 1
-                }
-            ],
-            "pre_requisito_subfase": []
         }
     ],
     "propriedades_camadas": [
