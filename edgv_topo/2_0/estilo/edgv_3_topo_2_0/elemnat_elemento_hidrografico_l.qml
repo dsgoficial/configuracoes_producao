@@ -145,7 +145,9 @@
 </elevation>
 <renderer-v2 symbollevels="0" enableorderby="0" forceraster="0" referencescale="-1" type="RuleRenderer">
 <rules key="{120e6d17-7301-4d5f-b4e0-4a88a41e5a93}">
-<rule symbol="0" key="{2db43d6a-f375-4153-8e6c-16c3942f5fed}" filter="tipo in (9,10,11,12)" label="Ok"/>
+<rule symbol="0" key="{2db43d6a-f375-4153-8e6c-16c3942f5fed}" filter="tipo in (9, 10, 11, 12)" label="Cachoeira, salto, catarata ou corredeira"/>
+<rule symbol="3" key="{da1c0c3a-0ff8-5c3a-a6e5-93553e99cf79}" filter="tipo in (6)" label="Foz marítima"/>
+<rule symbol="4" key="{102f7ec2-f199-5997-a0dd-35fbdec9394f}" filter="tipo in (18)" label="Recife"/>
 <rule symbol="1" key="{054df5b4-9086-4afd-b8a1-78a079f8830d}" filter="ELSE" label="Erro"/>
 <rule symbol="2" key="{f6816245-73c3-405e-8568-4fc34df26698}" label="Vértices"/>
 </rules>
@@ -317,6 +319,100 @@
 </data_defined_properties>
 </layer>
 </symbol>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="3" force_rhr="0" type="line">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{56ee7d50-14c8-5fcd-8ff8-5eb71f5836b8}" class="SimpleLine" pass="0">
+<Option type="Map">
+<Option value="0" name="align_dash_pattern" type="QString"/>
+<Option value="square" name="capstyle" type="QString"/>
+<Option value="5;2" name="customdash" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale" type="QString"/>
+<Option value="MM" name="customdash_unit" type="QString"/>
+<Option value="0" name="dash_pattern_offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="dash_pattern_offset_unit" type="QString"/>
+<Option value="0" name="draw_inside_polygon" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,229,255,255" name="line_color" type="QString"/>
+<Option value="solid" name="line_style" type="QString"/>
+<Option value="1.5" name="line_width" type="QString"/>
+<Option value="MM" name="line_width_unit" type="QString"/>
+<Option value="0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="0" name="ring_filter" type="QString"/>
+<Option value="0" name="trim_distance_end" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale" type="QString"/>
+<Option value="MM" name="trim_distance_end_unit" type="QString"/>
+<Option value="0" name="trim_distance_start" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale" type="QString"/>
+<Option value="MM" name="trim_distance_start_unit" type="QString"/>
+<Option value="0" name="tweak_dash_pattern_on_corners" type="QString"/>
+<Option value="0" name="use_custom_dash" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="width_map_unit_scale" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="4" force_rhr="0" type="line">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{623bb8d2-ea30-5025-9816-a27814fc5ab9}" class="SimpleLine" pass="0">
+<Option type="Map">
+<Option value="0" name="align_dash_pattern" type="QString"/>
+<Option value="square" name="capstyle" type="QString"/>
+<Option value="5;2" name="customdash" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale" type="QString"/>
+<Option value="MM" name="customdash_unit" type="QString"/>
+<Option value="0" name="dash_pattern_offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="dash_pattern_offset_unit" type="QString"/>
+<Option value="0" name="draw_inside_polygon" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="255,176,0,255" name="line_color" type="QString"/>
+<Option value="solid" name="line_style" type="QString"/>
+<Option value="1.5" name="line_width" type="QString"/>
+<Option value="MM" name="line_width_unit" type="QString"/>
+<Option value="0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="0" name="ring_filter" type="QString"/>
+<Option value="0" name="trim_distance_end" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale" type="QString"/>
+<Option value="MM" name="trim_distance_end_unit" type="QString"/>
+<Option value="0" name="trim_distance_start" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale" type="QString"/>
+<Option value="MM" name="trim_distance_start_unit" type="QString"/>
+<Option value="0" name="tweak_dash_pattern_on_corners" type="QString"/>
+<Option value="0" name="use_custom_dash" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="width_map_unit_scale" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
 </layer>
 </symbol>
 </symbols>

@@ -246,15 +246,6 @@
             ]
         },
         {
-            "atributo": "em_galeria_bueiro",
-            "descricao": "em_galeria_bueiro - Preencher atributo",
-            "regra": "em_galeria_bueiro in (9999)",
-            "tipo_estilo": "Preencher atributo",
-            "camadas": [
-                "edgv.*"
-            ]
-        },
-        {
             "atributo": "exibir_rotulo_aproximado",
             "descricao": "exibir_rotulo_aproximado - Preencher atributo",
             "regra": "exibir_rotulo_aproximado in (9999)",
@@ -492,7 +483,7 @@
         {
             "atributo": "material_construcao",
             "descricao": "material_construcao - Atributo incorreto para este tipo (R35_V)",
-            "regra": "((tipo - tipo %100)/100) in (1) and not (material_construcao in (01,2,3,5))",
+            "regra": "((tipo - tipo %100)/100) in (1) and not (material_construcao in (0,1,2,3,5))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.constr_edificacao_*"
@@ -796,35 +787,6 @@
             ]
         },
         {
-            "atributo": "material_construcao_elemento_viario",
-            "descricao": "material_construcao_elemento_viario - Elemento viário preenchido exige material de construção preenchido",
-            "regra": "not (tipo_elemento_viario in (97, 9999)) and material_construcao_elemento_viario in (9999)",
-            "tipo_estilo": "Preencher atributo",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l",
-                "edgv.infra_ferrovia_l"
-            ]
-        },
-        {
-            "atributo": "material_construcao_elemento_viario",
-            "descricao": "material_construcao_elemento_viario - Sem elemento viário, material de construção deve ser Não aplicável (97)",
-            "regra": "tipo_elemento_viario in (97) and not (material_construcao_elemento_viario in (97))",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l",
-                "edgv.infra_ferrovia_l"
-            ]
-        },
-        {
-            "atributo": "material_construcao_elemento_viario",
-            "descricao": "material_construcao_elemento_viario - Vau natural não tem material de construção, usar Não aplicável (97)",
-            "regra": "tipo_elemento_viario in (401) and not (material_construcao_elemento_viario in (97))",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l"
-            ]
-        },
-        {
             "atributo": "modal_uso",
             "descricao": "modal_uso - Preencher atributo",
             "regra": "modal_uso in (9999)",
@@ -920,23 +882,11 @@
             "regra": "nome is null",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
-                "edgv.elemnat_ilha_*",
-                "edgv.centroide_ilha_p",
-                "edgv.elemnat_toponimo_fisiografico_natural_*",
                 "edgv.llp_limite_especial_*",
                 "edgv.centroide_limite_especial_p",
                 "edgv.llp_localidade_p",
-                "edgv.llp_localidade_a"
-            ]
-        },
-        {
-            "atributo": "nome_elemento_viario",
-            "descricao": "nome_elemento_viario - Sem elemento viário não há nome de elemento viário",
-            "regra": "tipo_elemento_viario in (97, 9999) and not (nome_elemento_viario is null or nome_elemento_viario = '')",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l",
-                "edgv.infra_ferrovia_l"
+                "edgv.llp_localidade_a",
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -960,7 +910,7 @@
         {
             "atributo": "nr_faixas",
             "descricao": "nr_faixas - Atributo incorreto para este tipo (R113_V)",
-            "regra": "tipo in (2,5) and not (nr_faixas >=1)",
+            "regra": "tipo in (2,5,7) and not (nr_faixas >=1)",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_via_deslocamento_l"
@@ -1042,7 +992,7 @@
         {
             "atributo": "nr_pistas",
             "descricao": "nr_pistas - Atributo incorreto para este tipo (R115_V)",
-            "regra": "tipo in (2,5) and not (nr_pistas >=1)",
+            "regra": "tipo in (2,5,7) and not (nr_pistas >=1)",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_via_deslocamento_l"
@@ -1132,33 +1082,6 @@
             ]
         },
         {
-            "atributo": "posicao_pista_elemento_viario",
-            "descricao": "posicao_pista_elemento_viario - Elemento viário preenchido exige posição das pistas preenchida",
-            "regra": "not (tipo_elemento_viario in (97, 9999)) and posicao_pista_elemento_viario in (9999)",
-            "tipo_estilo": "Preencher atributo",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l"
-            ]
-        },
-        {
-            "atributo": "posicao_pista_elemento_viario",
-            "descricao": "posicao_pista_elemento_viario - Sem elemento viário, posição das pistas deve ser Não aplicável (97)",
-            "regra": "tipo_elemento_viario in (97) and not (posicao_pista_elemento_viario in (97))",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l"
-            ]
-        },
-        {
-            "atributo": "posicao_pista_elemento_viario",
-            "descricao": "posicao_pista_elemento_viario - Incomum, relacionamento com nr_pistas (análogo à R88)",
-            "regra": "not (tipo_elemento_viario in (97, 9999)) and ((nr_pistas <= 1 and not (posicao_pista_elemento_viario in (97))) or (nr_pistas > 1 and not (posicao_pista_elemento_viario in (12,13))))",
-            "tipo_estilo": "Atributo incomum",
-            "camadas": [
-                "edgv.infra_via_deslocamento_l"
-            ]
-        },
-        {
             "atributo": "posicao_relativa",
             "descricao": "posicao_relativa - Preencher atributo",
             "regra": "posicao_relativa in (9999)",
@@ -1170,7 +1093,7 @@
         {
             "atributo": "posicao_relativa",
             "descricao": "posicao_relativa - Atributo incorreto para este tipo (R99_V)",
-            "regra": "tipo in (5) and not (posicao_relativa in (2,3))",
+            "regra": "tipo in (5) and not (posicao_relativa in (2,3,9999))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_ferrovia_l"
@@ -1179,7 +1102,7 @@
         {
             "atributo": "posicao_relativa",
             "descricao": "posicao_relativa - Atributo incorreto para este tipo (R100_V)",
-            "regra": "tipo in (6) and not (posicao_relativa in (3))",
+            "regra": "tipo in (6) and not (posicao_relativa in (3,9999))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_ferrovia_l"
@@ -1188,7 +1111,7 @@
         {
             "atributo": "posicao_relativa",
             "descricao": "posicao_relativa - Atributo incorreto para este tipo (R101_V)",
-            "regra": "tipo in (7,8) and not (posicao_relativa in (2,3,6))",
+            "regra": "tipo in (7,8) and not (posicao_relativa in (2,3,6,9999))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_ferrovia_l"
@@ -1237,16 +1160,6 @@
             "tipo_estilo": "Preencher atributo",
             "camadas": [
                 "edgv.*"
-            ]
-        },
-        {
-            "atributo": "regime",
-            "descricao": "regime - Atributo incorreto para este tipo (R10_V)",
-            "regra": "tipo in (3,4,5,9) and not(regime in (1))",
-            "tipo_estilo": "Atributo incorreto",
-            "camadas": [
-                "edgv.cobter_massa_dagua_a",
-                "edgv.centroide_massa_dagua_p"
             ]
         },
         {
@@ -1444,7 +1357,7 @@
             "regra": "sobreposto_transportes in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "edgv.*"
+                "edgv.infra_alteracao_fisiografica_antropica_l"
             ]
         },
         {
@@ -1614,15 +1527,6 @@
             ]
         },
         {
-            "atributo": "tipo_elemento_viario",
-            "descricao": "tipo_elemento_viario - Preencher atributo",
-            "regra": "tipo_elemento_viario in (9999)",
-            "tipo_estilo": "Preencher atributo",
-            "camadas": [
-                "edgv.*"
-            ]
-        },
-        {
             "atributo": "tipo_exposicao",
             "descricao": "tipo_exposicao - Preencher atributo",
             "regra": "tipo_exposicao in (9999)",
@@ -1751,7 +1655,7 @@
         {
             "atributo": "trafego",
             "descricao": "trafego - Atributo incorreto para este tipo (R129_V)",
-            "regra": "tipo in (4,5) and not (trafego in (1))",
+            "regra": "tipo in (4,5,7) and not (trafego in (1))",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "edgv.infra_via_deslocamento_l"
@@ -1781,7 +1685,8 @@
             "regra": "tipo in (1,2) and (sigla is null or sigla = '')",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "edgv.llp_limite_legal_a"
+                "edgv.llp_limite_legal_a",
+                "edgv.centroide_limite_legal_p"
             ]
         },
         {
@@ -1790,7 +1695,38 @@
             "regra": "tipo in (3) and (geocodigo_ibge is null or geocodigo_ibge = '')",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "edgv.llp_limite_legal_a"
+                "edgv.llp_limite_legal_a",
+                "edgv.centroide_limite_legal_p"
+            ]
+        },
+        {
+            "atributo": "codigo_uf",
+            "descricao": "codigo_uf - É por ele que a UF se constrói",
+            "regra": "tipo in (2,3) and (codigo_uf is NULL or codigo_uf = '')",
+            "tipo_estilo": "Preencher atributo",
+            "camadas": [
+                "edgv.centroide_limite_legal_p"
+            ]
+        },
+        {
+            "atributo": "em_litigio",
+            "descricao": "em_litigio - Preencher atributo",
+            "regra": "em_litigio in (9999)",
+            "tipo_estilo": "Preencher atributo",
+            "camadas": [
+                "edgv.delimitador_limite_legal_l"
+            ]
+        },
+        {
+            "atributo": "em_litigio",
+            "descricao": "em_litigio - Em litígio, e a feição não é limite legal",
+            "regra": "em_litigio in (1) and (limite_legal is NULL or not (limite_legal in (1,2,3,4)))",
+            "tipo_estilo": "Atributo incorreto",
+            "camadas": [
+                "edgv.elemnat_trecho_drenagem_l",
+                "edgv.delimitador_massa_dagua_l",
+                "edgv.infra_via_deslocamento_l",
+                "edgv.infra_ferrovia_l"
             ]
         }
     ]

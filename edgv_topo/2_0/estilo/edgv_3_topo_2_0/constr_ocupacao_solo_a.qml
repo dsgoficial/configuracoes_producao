@@ -145,7 +145,15 @@
 </elevation>
 <renderer-v2 symbollevels="0" enableorderby="0" forceraster="0" referencescale="-1" type="RuleRenderer">
 <rules key="{e31e3f52-267e-48b7-a816-775c3c2b5f4d}">
-<rule symbol="0" key="{7fd4da7d-ee17-49b0-a5c0-af1f39ce7b79}" label="Ok"/>
+<rule symbol="0" filter="tipo &gt;= 100 and tipo &lt; 200" key="{7fd4da7d-ee17-49b0-a5c0-af1f39ce7b79}" label="Cemitério"/>
+<rule symbol="2" filter="tipo &gt;= 200 and tipo &lt; 300" key="{c0f0a424-fe5c-5702-a9aa-e2035cf2cf6e}" label="Campo ou quadra"/>
+<rule symbol="3" filter="tipo &gt;= 400 and tipo &lt; 500" key="{859f2973-635a-5866-abb5-97b57282075e}" label="Pátio"/>
+<rule symbol="4" filter="tipo = 501" key="{e9d36875-5921-5a3c-8548-914838559bff}" label="Piscina"/>
+<rule symbol="5" filter="tipo in (601, 701)" key="{15e43665-ae8f-5ebb-82d2-0286d88f9e7d}" label="Ruína ou sítio arqueológico"/>
+<rule symbol="6" filter="tipo &gt;= 800 and tipo &lt; 900" key="{a197af2d-2bb1-5139-a73a-b280c25a4aaa}" label="Instalação agrícola"/>
+<rule symbol="7" filter="tipo = 901" key="{245183bf-36d2-5061-a827-4482315143c3}" label="Estacionamento"/>
+<rule symbol="8" filter="tipo &gt;= 1400 and tipo &lt; 1500" key="{bca6b32f-9fab-5a43-8968-898a78ce00a2}" label="Praça, jardim ou parque"/>
+<rule symbol="9" filter="tipo is NULL or not ((tipo &gt;= 100 and tipo &lt; 200) or (tipo &gt;= 200 and tipo &lt; 300) or (tipo &gt;= 400 and tipo &lt; 500) or (tipo in (501, 601, 701, 901)) or (tipo &gt;= 800 and tipo &lt; 900) or (tipo &gt;= 1400 and tipo &lt; 1500))" key="{37fa7e90-c31b-5e8b-88e1-a9101428d087}" label="Outro"/>
 <rule symbol="1" key="{f3b51819-d3f1-47cf-bc99-7b5f52fedc4b}" label="Vértices"/>
 </rules>
 <symbols>
@@ -275,6 +283,430 @@
 </data_defined_properties>
 </layer>
 </symbol>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="2" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{4de404eb-b545-586f-9064-06b7d0666585}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="63,191,90,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{f3639d6a-9339-5d89-a317-eb7c5e445918}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="3" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{a87b8381-57ae-5088-8f5e-de74204e36c6}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="154,160,166,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{8be31d3d-ddb2-5747-955d-87f87551d7c7}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="4" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{b7346841-6cea-5315-90e9-ee3aac7c3f94}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="53,195,255,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{47f6b300-dffa-525c-a1c2-2e5d7472107b}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="5" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{81affe02-8292-546c-b2f9-459e5fbc4443}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="160,82,45,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{e4460354-662e-542d-9e53-3e8a6bb8cfc8}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="6" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{fd180f1f-a997-5d64-a4f1-5a1a29237d63}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="255,216,74,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{7bef70cd-37cf-537b-b9b2-8236db9d43e9}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="7" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{328d997a-22a5-5fc9-bbc0-67da5b202ad2}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="91,107,255,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{57dd9709-0b58-54f5-af79-47313aae8de9}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="8" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{0fa67ed0-c0d3-59e3-9ec3-859102deb0ce}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="198,245,165,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{567c089e-f6d6-5963-9b89-910a6f3840c3}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="9" force_rhr="0" type="fill">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{0ce9d805-99e8-52df-8671-f890c822250e}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="210,255,36,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="38,89,128,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0.25" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="solid" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+<layer enabled="1" locked="0" id="{9fa6abf6-3e4b-54f3-9a91-71da124244e3}" class="SimpleFill" pass="0">
+<Option type="Map">
+<Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString"/>
+<Option value="0,0,0,255" name="color" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,255" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="5.55112e-17" name="outline_width" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="cross" name="style" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
 </layer>
 </symbol>
 </symbols>

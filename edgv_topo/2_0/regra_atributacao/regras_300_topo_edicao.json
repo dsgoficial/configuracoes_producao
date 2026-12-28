@@ -1,0 +1,34 @@
+{
+    "metadados": {
+        "modelo": "EDGV 3.0 Topo",
+        "versao_modelo": "2.0",
+        "versao_regras": "0.2"
+    },
+    "grupo_estilo": [
+        {
+            "tipo_estilo": "Atributo incomum",
+            "cor_rgb": "255,255,127"
+        },
+        {
+            "tipo_estilo": "Atributo incorreto",
+            "cor_rgb": "255,127,127"
+        },
+        {
+            "tipo_estilo": "Preencher atributo",
+            "cor_rgb": "255,189,127"
+        }
+    ],
+    "regras": [
+        {
+            "atributo": "nome",
+            "descricao": "nome - todas feições dessa classe necessitam de nome (R4_V)",
+            "regra": "nome is null",
+            "tipo_estilo": "Atributo incorreto",
+            "camadas": [
+                "edgv.elemnat_ilha_*",
+                "edgv.centroide_ilha_p",
+                "edgv.elemnat_toponimo_fisiografico_natural_*"
+            ]
+        }
+    ]
+}

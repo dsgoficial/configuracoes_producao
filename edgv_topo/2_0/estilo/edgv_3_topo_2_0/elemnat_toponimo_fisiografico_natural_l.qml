@@ -571,7 +571,7 @@
 </renderer-v2>
 <labeling type="rule-based">
 <rules key="{6f03e098-ad15-48e8-ae56-1620c8bdcd1a}">
-<rule key="{e68c193e-e82b-445b-9a9a-dec83c6d6735}" filter="is_selected()" description="nome ">
+<rule key="{e68c193e-e82b-445b-9a9a-dec83c6d6735}" description="nome ">
 <settings calloutType="simple">
 <text-style fontStrikeout="0" fontSizeUnit="Point" textOpacity="1" previewBkgrdColor="255,255,255,255" multilineHeight="1" fontKerning="1" textOrientation="horizontal" fontWeight="50" legendString="Aa" namedStyle="Normal" forcedBold="0" fontUnderline="0" textColor="50,50,50,255" fontFamily="Arial" fontSize="12" fieldName="nome" fontWordSpacing="0" forcedItalic="0" blendMode="0" isExpression="0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" useSubstitutions="0" capitalization="0" fontItalic="0" allowHtml="0" fontLetterSpacing="0" multilineHeightUnit="Percentage">
 <families/>

@@ -145,7 +145,7 @@
 </elevation>
 <renderer-v2 symbollevels="0" enableorderby="0" forceraster="0" referencescale="-1" type="RuleRenderer">
 <rules key="{87ad934e-d999-449b-9829-bb0e9b2c81da}">
-<rule symbol="0" key="{b9a05f21-4a33-4074-ba73-f8d5392e9320}" filter="tipo = 4" label="Sumidouro"/>
+<rule symbol="0" key="{b9a05f21-4a33-4074-ba73-f8d5392e9320}" filter="tipo in (3, 4)" label="Sumidouro"/>
 <rule symbol="1" key="{718816e2-8d0b-4151-82c0-62fdab65fd59}" filter="tipo = 5" label="Vertedouro"/>
 <rule symbol="2" key="{8d5fde56-592e-4d74-ae82-7221890ee51e}" filter="ELSE" label="Erro"/>
 </rules>

@@ -153,6 +153,7 @@
 <rule symbol="5" key="{23b09ce2-3c6c-592f-b94d-176b9fa1ff1b}" filter="&quot;tipo&quot; = 5" label="Núcleo"/>
 <rule symbol="6" key="{65b4cb9b-4ddb-5e30-b199-e7b4239b4f1b}" filter="&quot;tipo&quot; = 9" label="Aldeia indígena"/>
 <rule symbol="7" key="{d4a91d0c-ffbf-5f85-b40f-383b05589e07}" filter="&quot;tipo&quot; = 10" label="Comunidade quilombola"/>
+<rule symbol="9" key="{4e4a556f-2ad3-5d4b-b3da-9ae30dbf6b82}" filter="&quot;tipo&quot; = 11" label="Bairro"/>
 <rule symbol="8" key="{738b128d-385a-5653-a4dc-33e17d716781}" filter="ELSE" label="Outro"/>
 </rules>
 <symbols>
@@ -567,6 +568,45 @@
 </data_defined_properties>
 </layer>
 </symbol>
+<symbol is_animated="0" frame_rate="10" clip_to_extent="1" alpha="1" name="9" force_rhr="0" type="marker">
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+<layer enabled="1" locked="0" id="{61d1b6fa-33e8-5c3e-8b21-9e98fe1eecd0}" class="SimpleMarker" pass="0">
+<Option type="Map">
+<Option value="0" name="angle" type="QString"/>
+<Option value="square" name="cap_style" type="QString"/>
+<Option value="53,195,255,255" name="color" type="QString"/>
+<Option value="1" name="horizontal_anchor_point" type="QString"/>
+<Option value="bevel" name="joinstyle" type="QString"/>
+<Option value="square" name="name" type="QString"/>
+<Option value="0,0" name="offset" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString"/>
+<Option value="MM" name="offset_unit" type="QString"/>
+<Option value="35,35,35,102" name="outline_color" type="QString"/>
+<Option value="solid" name="outline_style" type="QString"/>
+<Option value="0" name="outline_width" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString"/>
+<Option value="MM" name="outline_width_unit" type="QString"/>
+<Option value="diameter" name="scale_method" type="QString"/>
+<Option value="4" name="size" type="QString"/>
+<Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString"/>
+<Option value="MM" name="size_unit" type="QString"/>
+<Option value="1" name="vertical_anchor_point" type="QString"/>
+</Option>
+<data_defined_properties>
+<Option type="Map">
+<Option value="" name="name" type="QString"/>
+<Option name="properties"/>
+<Option value="collection" name="type" type="QString"/>
+</Option>
+</data_defined_properties>
+</layer>
+</symbol>
 </symbols>
 </renderer-v2>
 <labeling type="rule-based">
@@ -695,7 +735,7 @@
 </callout>
 </settings>
 </rule>
-<rule key="{f3b7e6a2-7b81-4859-9858-7ebcf56149ed}" filter="&quot;tipo&quot;" description="Tipo">
+<rule key="{f3b7e6a2-7b81-4859-9858-7ebcf56149ed}" filter="is_selected()" description="Tipo">
 <settings calloutType="simple">
 <text-style fontStrikeout="0" fontSizeUnit="Point" textOpacity="1" previewBkgrdColor="255,255,255,255" multilineHeight="1" fontKerning="1" textOrientation="horizontal" fontWeight="50" legendString="Aa" namedStyle="Regular" forcedBold="0" fontUnderline="0" textColor="50,50,50,255" fontFamily="Liberation Sans" fontSize="12" fieldName=" regexp_replace( &#xd;&#xa;represent_value(&quot;tipo&quot;,'tipo'),&#xd;&#xa;' \\(\\d*\\)',&#xd;&#xa;'')" fontWordSpacing="0" forcedItalic="0" blendMode="0" isExpression="1" fontSizeMapUnitScale="3x:0,0,0,0,0,0" useSubstitutions="0" capitalization="0" fontItalic="0" allowHtml="0" fontLetterSpacing="0" multilineHeightUnit="Percentage">
 <families/>
