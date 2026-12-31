@@ -740,7 +740,7 @@
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="2" type="int" name="Dense (2)"/>
               <Option value="3" type="int" name="Moderate (3)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="1" type="int" name="Sparse (1)"/>
             </Option>
@@ -791,7 +791,7 @@
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="2" type="int" name="Commercial (2)"/>
               <Option value="1" type="int" name="Industrial (1)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="4" type="int" name="Residential (4)"/>
               <Option value="19" type="int" name="Urbanized Multi-functional (19)"/>
@@ -810,7 +810,7 @@
               <Option value="4" type="int" name="High-Rise Built-up (4)"/>
               <Option value="1" type="int" name="Low Built-Up (1)"/>
               <Option value="2" type="int" name="Medium Built-Up (2)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
             </Option>
           </Option>
@@ -849,7 +849,7 @@
               <Option value="6" type="int" name="Destroyed (6)"/>
               <Option value="5" type="int" name="Dismantled (5)"/>
               <Option value="2" type="int" name="Intact (2)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="3" type="int" name="Unmaintained (3)"/>
             </Option>
@@ -867,7 +867,7 @@
               <Option value="10" type="int" name="Caravans (10)"/>
               <Option value="12" type="int" name="Houseboats (12)"/>
               <Option value="8" type="int" name="Huts (8)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="3" type="int" name="Row Houses (3)"/>
               <Option value="6" type="int" name="Shanties (6)"/>
@@ -906,7 +906,7 @@
               <Option value="1" type="int" name="Land Survey Data (1)"/>
               <Option value="3" type="int" name="Monoscopic Imagery (3)"/>
               <Option value="6" type="int" name="Multispectral Imagery (6)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="5" type="int" name="Reported Information (5)"/>
               <Option value="2" type="int" name="Stereoscopic Imagery (2)"/>

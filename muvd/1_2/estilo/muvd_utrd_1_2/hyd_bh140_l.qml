@@ -539,7 +539,7 @@
             <Option name="map" type="Map">
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="False (1000)" type="QString" value="1000"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="True (1001)" type="QString" value="1001"/>
             </Option>
           </Option>
@@ -589,7 +589,7 @@
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="Dry (4)" type="QString" value="4"/>
               <Option name="Intermittent (2)" type="QString" value="2"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Perennial (1)" type="QString" value="1"/>
             </Option>
@@ -614,7 +614,7 @@
               <Option name="Navigable and Operational (1)" type="QString" value="1"/>
               <Option name="Navigable but Abandoned (2)" type="QString" value="2"/>
               <Option name="Navigable with Periodic Restrictions (4)" type="QString" value="4"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Not Navigable (5)" type="QString" value="5"/>
               <Option name="Other (999)" type="QString" value="999"/>
             </Option>
@@ -640,7 +640,7 @@
               <Option name="Brine (14)" type="QString" value="14"/>
               <Option name="Fresh (11)" type="QString" value="11"/>
               <Option name="Mineral (4)" type="QString" value="4"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Saline (10)" type="QString" value="10"/>
               <Option name="Seawater (13)" type="QString" value="13"/>
@@ -674,7 +674,7 @@
               <Option name="Land Survey Data (1)" type="QString" value="1"/>
               <Option name="Monoscopic Imagery (3)" type="QString" value="3"/>
               <Option name="Multispectral Imagery (6)" type="QString" value="6"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Reported Information (5)" type="QString" value="5"/>
               <Option name="Stereoscopic Imagery (2)" type="QString" value="2"/>
@@ -691,7 +691,7 @@
             <Option name="map" type="Map">
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="False (1000)" type="QString" value="1000"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="True (1001)" type="QString" value="1001"/>
             </Option>
           </Option>
@@ -721,7 +721,7 @@
               <Option name="Braided Stream (2)" type="QString" value="2"/>
               <Option name="Channelized Stream (1)" type="QString" value="1"/>
               <Option name="Gorge (3)" type="QString" value="3"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Normal Channel (7)" type="QString" value="7"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Wadi (4)" type="QString" value="4"/>
@@ -746,7 +746,7 @@
               <Option name="Disappearing (2)" type="QString" value="2"/>
               <Option name="Dissipating (1)" type="QString" value="1"/>
               <Option name="Hole (4)" type="QString" value="4"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Sinkhole (3)" type="QString" value="3"/>
             </Option>
@@ -761,7 +761,7 @@
             <Option name="map" type="Map">
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="Contaminated (3)" type="QString" value="3"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Nonpotable (4)" type="QString" value="4"/>
               <Option name="Not Applicable (998)" type="QString" value="998"/>
               <Option name="Other (999)" type="QString" value="999"/>

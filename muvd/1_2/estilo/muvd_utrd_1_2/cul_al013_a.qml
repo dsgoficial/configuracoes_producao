@@ -1676,7 +1676,7 @@
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="1000" name="False (1000)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="1001" name="True (1001)"/>
 </Option>
 </Option>
@@ -1690,7 +1690,7 @@
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="1000" name="False (1000)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="1001" name="True (1001)"/>
 </Option>
 </Option>
@@ -1713,7 +1713,7 @@
 <Option type="QString" value="16" name="Civilian (16)"/>
 <Option type="QString" value="7" name="Joint Military and Civilian (7)"/>
 <Option type="QString" value="5" name="Military (5)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="26" name="Non-Governmental Organisation (26)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="20" name="United Nations (20)"/>
@@ -1944,7 +1944,7 @@
 <Option type="QString" value="814" name="National Government (814)"/>
 <Option type="QString" value="488" name="Navigation (488)"/>
 <Option type="QString" value="895" name="Night Club (895)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="465" name="Non-specialized Store (465)"/>
 <Option type="QString" value="230" name="Nonmetallic Mineral Product Manufacturing (230)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
@@ -2288,7 +2288,7 @@
 <Option type="QString" value="814" name="National Government (814)"/>
 <Option type="QString" value="488" name="Navigation (488)"/>
 <Option type="QString" value="895" name="Night Club (895)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="465" name="Non-specialized Store (465)"/>
 <Option type="QString" value="230" name="Nonmetallic Mineral Product Manufacturing (230)"/>
 <Option type="QString" value="725" name="Nuclear Research Centre (725)"/>
@@ -2454,7 +2454,7 @@
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="1000" name="False (1000)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="1001" name="True (1001)"/>
 </Option>
 </Option>
@@ -2486,7 +2486,7 @@
 <Option type="QString" value="153" name="Hide and/or Textile (153)"/>
 <Option type="QString" value="52" name="Lava (52)"/>
 <Option type="QString" value="64" name="Metal (64)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="45" name="Plant Material (45)"/>
 <Option type="QString" value="74" name="Plastic (74)"/>
@@ -2514,7 +2514,7 @@
 <Option type="QString" value="25" name="General Practice (25)"/>
 <Option type="QString" value="7" name="General Surgery (7)"/>
 <Option type="QString" value="9" name="Maternity (9)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="14" name="Pharmacy (14)"/>
@@ -2550,7 +2550,7 @@
 <Option type="QString" value="6" name="Destroyed (6)"/>
 <Option type="QString" value="5" name="Dismantled (5)"/>
 <Option type="QString" value="2" name="Intact (2)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="3" name="Unmaintained (3)"/>
 </Option>
@@ -2638,7 +2638,7 @@
 <Option type="QString" value="72" name="Mussels (72)"/>
 <Option type="QString" value="162" name="Natural Gas Condensate (162)"/>
 <Option type="QString" value="152" name="Nickel (152)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="73" name="No Product (73)"/>
 <Option type="QString" value="74" name="Non-solid Hydrocarbon Fuel (74)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
@@ -2705,7 +2705,7 @@
 <Option type="QString" value="2" name="Islam (2)"/>
 <Option type="QString" value="5" name="Judaism (5)"/>
 <Option type="QString" value="12" name="Nestorian (12)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="6" name="Orthodox (6)"/>
 <Option type="QString" value="999" name="Other (999)"/>
@@ -2739,7 +2739,7 @@
 <Option type="QString" value="6" name="Mission (6)"/>
 <Option type="QString" value="19" name="Monastery (19)"/>
 <Option type="QString" value="7" name="Mosque (7)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="20" name="Noviciate (20)"/>
 <Option type="QString" value="999" name="Other (999)"/>
@@ -2783,7 +2783,7 @@
 <Option type="QString" value="55" name="Flat with Clerestory (55)"/>
 <Option type="QString" value="82" name="Flat with Parapet (82)"/>
 <Option type="QString" value="1" name="Irregular (1)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="42" name="Pitched (42)"/>
@@ -2814,7 +2814,7 @@
 <Option type="QString" value="1" name="Land Survey Data (1)"/>
 <Option type="QString" value="3" name="Monoscopic Imagery (3)"/>
 <Option type="QString" value="6" name="Multispectral Imagery (6)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="5" name="Reported Information (5)"/>
 <Option type="QString" value="2" name="Stereoscopic Imagery (2)"/>
@@ -2854,7 +2854,7 @@
 <Option type="QString" value="1" name="Cellular Phone (1)"/>
 <Option type="QString" value="2" name="Microwave Radio Relay (2)"/>
 <Option type="QString" value="3" name="Mobile Phone (3)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="4" name="Radio Broadcast (4)"/>

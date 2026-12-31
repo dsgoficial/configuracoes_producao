@@ -435,7 +435,7 @@
 <Option type="QString" value="1" name="Land Survey Data (1)"/>
 <Option type="QString" value="3" name="Monoscopic Imagery (3)"/>
 <Option type="QString" value="6" name="Multispectral Imagery (6)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="5" name="Reported Information (5)"/>
 <Option type="QString" value="2" name="Stereoscopic Imagery (2)"/>
@@ -470,7 +470,7 @@
 <Option type="QString" value="9" name="Grassland with Trees (9)"/>
 <Option type="QString" value="51" name="Herb and Brush (51)"/>
 <Option type="QString" value="83" name="Meadow (83)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="10" name="Tropical Grass (10)"/>
 <Option type="QString" value="56" name="Without Trees (56)"/>

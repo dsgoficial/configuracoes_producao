@@ -28,7 +28,7 @@
       <rule key="{79155b0d-4f03-42bd-b40a-56df2f92042c}" symbol="11" label="rodovia_local_rev_primario_concreto" filter="&quot;WSI&quot; = 7 and &quot;RST&quot; = 27"/>
       <rule key="{ca7e2416-8297-4c56-be25-88dc488a947c}" symbol="12" label="rodovia_local_asfaltado" filter="&quot;WSI&quot; = 4 and &quot;RST&quot; = 29"/>
       <rule key="{133abdb6-17ac-4287-89e7-4d9b4736eda6}" symbol="13" label="caminho_carrocavel" filter=" &quot;wor&quot; = 2 and  &quot;tme&quot; = 16"/>
-      <rule key="{133abdb6-17ac-4287-89e7-4d9b4736eda6}" symbol="14" label="trilha" filter="&quot;wsi&quot; = -999999 and &quot;rst&quot; = -999999 "/>
+      <rule key="{133abdb6-17ac-4287-89e7-4d9b4736eda6}" symbol="14" label="trilha" filter="&quot;wsi&quot; = -9999 and &quot;rst&quot; = -9999 "/>
       <rule key="{8eb73a7a-35e8-4874-9aae-d9ddbf2435e3}" symbol="15" label="rampa" filter=" &quot;ror&quot; = 1001"/>
       <rule key="{36a40715-7652-4e4a-8245-9fe19d169cb6}" symbol="16" filter="ELSE"/>
       <rule key="{f95ea7e3-fc9b-4488-a6a3-60028b7f1a49}" symbol="17"/>
@@ -2462,7 +2462,7 @@
       </rule>
       <rule key="{9ec23d32-b12e-41ad-bae0-37d6b3191340}" filter="&quot;rst&quot;" description="RST VIEW">
         <settings calloutType="simple">
-          <text-style allowHtml="0" fieldName="CASE&#xd;&#xa;    WHEN &quot;rst&quot; = 9999 THEN 'A SER PREENCHIDO'&#xd;&#xa;    WHEN &quot;rst&quot; = 999 THEN 'Other'&#xd;&#xa;    WHEN &quot;rst&quot; = 4 THEN 'Corduroy'&#xd;&#xa;    WHEN &quot;rst&quot; = 36 THEN 'Stabilised Earth'&#xd;&#xa;    WHEN &quot;rst&quot; = 35 THEN 'Metal'&#xd;&#xa;    WHEN &quot;rst&quot; = 34 THEN 'Wood'&#xd;&#xa;    WHEN &quot;rst&quot; = 33 THEN 'Wood Plank'&#xd;&#xa;    WHEN &quot;rst&quot; = 31 THEN 'Cobble-stone'&#xd;&#xa;    WHEN &quot;rst&quot; = 29 THEN 'Asphaltic'&#xd;&#xa;    WHEN &quot;rst&quot; = 28 THEN 'Brick'&#xd;&#xa;    WHEN &quot;rst&quot; = 27 THEN 'Concrete'&#xd;&#xa;    WHEN &quot;rst&quot; = 25 THEN 'Coral'&#xd;&#xa;    WHEN &quot;rst&quot; = 24 THEN 'Gravel'&#xd;&#xa;    WHEN &quot;rst&quot; = 22 THEN 'Asphalt over Concrete'&#xd;&#xa;    WHEN &quot;rst&quot; = 21 THEN 'Sand'&#xd;&#xa;    WHEN &quot;rst&quot; = 17 THEN 'Macadam'&#xd;&#xa;    WHEN &quot;rst&quot; = 16 THEN 'Snow'&#xd;&#xa;    WHEN &quot;rst&quot; = 15 THEN 'Ice'&#xd;&#xa;    WHEN &quot;rst&quot; = 11 THEN 'Bituminous'&#xd;&#xa;    WHEN &quot;rst&quot; = -999999 THEN 'No Information'&#xd;&#xa;    ELSE 'Unknown'&#xd;&#xa;END&#xd;&#xa;" fontWordSpacing="0" legendString="Aa" fontSizeMapUnitScale="3x:0,0,0,0,0,0" fontStrikeout="0" fontUnderline="0" fontLetterSpacing="0" blendMode="0" fontSizeUnit="Point" multilineHeight="1" namedStyle="Normal" fontWeight="50" isExpression="1" textOpacity="1" capitalization="0" fontItalic="0" fontSize="10" fontKerning="1" textOrientation="horizontal" useSubstitutions="0" textColor="50,50,50,255" previewBkgrdColor="255,255,255,255" fontFamily="Arial">
+          <text-style allowHtml="0" fieldName="CASE&#xd;&#xa;    WHEN &quot;rst&quot; = 9999 THEN 'A SER PREENCHIDO'&#xd;&#xa;    WHEN &quot;rst&quot; = 999 THEN 'Other'&#xd;&#xa;    WHEN &quot;rst&quot; = 4 THEN 'Corduroy'&#xd;&#xa;    WHEN &quot;rst&quot; = 36 THEN 'Stabilised Earth'&#xd;&#xa;    WHEN &quot;rst&quot; = 35 THEN 'Metal'&#xd;&#xa;    WHEN &quot;rst&quot; = 34 THEN 'Wood'&#xd;&#xa;    WHEN &quot;rst&quot; = 33 THEN 'Wood Plank'&#xd;&#xa;    WHEN &quot;rst&quot; = 31 THEN 'Cobble-stone'&#xd;&#xa;    WHEN &quot;rst&quot; = 29 THEN 'Asphaltic'&#xd;&#xa;    WHEN &quot;rst&quot; = 28 THEN 'Brick'&#xd;&#xa;    WHEN &quot;rst&quot; = 27 THEN 'Concrete'&#xd;&#xa;    WHEN &quot;rst&quot; = 25 THEN 'Coral'&#xd;&#xa;    WHEN &quot;rst&quot; = 24 THEN 'Gravel'&#xd;&#xa;    WHEN &quot;rst&quot; = 22 THEN 'Asphalt over Concrete'&#xd;&#xa;    WHEN &quot;rst&quot; = 21 THEN 'Sand'&#xd;&#xa;    WHEN &quot;rst&quot; = 17 THEN 'Macadam'&#xd;&#xa;    WHEN &quot;rst&quot; = 16 THEN 'Snow'&#xd;&#xa;    WHEN &quot;rst&quot; = 15 THEN 'Ice'&#xd;&#xa;    WHEN &quot;rst&quot; = 11 THEN 'Bituminous'&#xd;&#xa;    WHEN &quot;rst&quot; = -9999 THEN 'No Information'&#xd;&#xa;    ELSE 'Unknown'&#xd;&#xa;END&#xd;&#xa;" fontWordSpacing="0" legendString="Aa" fontSizeMapUnitScale="3x:0,0,0,0,0,0" fontStrikeout="0" fontUnderline="0" fontLetterSpacing="0" blendMode="0" fontSizeUnit="Point" multilineHeight="1" namedStyle="Normal" fontWeight="50" isExpression="1" textOpacity="1" capitalization="0" fontItalic="0" fontSize="10" fontKerning="1" textOrientation="horizontal" useSubstitutions="0" textColor="50,50,50,255" previewBkgrdColor="255,255,255,255" fontFamily="Arial">
             <families/>
             <text-buffer bufferDraw="1" bufferJoinStyle="128" bufferBlendMode="0" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferColor="250,250,250,255" bufferOpacity="1" bufferSizeUnits="MM" bufferNoFill="1" bufferSize="1"/>
             <text-mask maskType="0" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0" maskSizeUnits="MM" maskEnabled="1" maskSize="1.5" maskJoinStyle="128" maskedSymbolLayers=""/>
@@ -2790,7 +2790,7 @@
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="6" type="int" name="Divided Different (6)"/>
               <Option value="5" type="int" name="Divided Same (5)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="7" type="int" name="Non-divided (7)"/>
               <Option value="999" type="int" name="Other (999)"/>
             </Option>
@@ -2813,7 +2813,7 @@
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="45" type="int" name="Above Surface (45)"/>
               <Option value="40" type="int" name="Below Ground Surface (40)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="998" type="int" name="Not Applicable (998)"/>
               <Option value="44" type="int" name="On Surface (44)"/>
               <Option value="17" type="int" name="On Waterbody Bottom (17)"/>
@@ -2837,7 +2837,7 @@
             <Option type="Map" name="map">
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="1000" type="int" name="False (1000)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="1001" type="int" name="True (1001)"/>
             </Option>
           </Option>
@@ -2858,7 +2858,7 @@
             <Option type="Map" name="map">
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="1000" type="int" name="False (1000)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="1001" type="int" name="True (1001)"/>
             </Option>
           </Option>
@@ -2883,7 +2883,7 @@
               <Option value="6" type="int" name="Destroyed (6)"/>
               <Option value="5" type="int" name="Dismantled (5)"/>
               <Option value="2" type="int" name="Intact (2)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="3" type="int" name="Unmaintained (3)"/>
             </Option>
@@ -2905,7 +2905,7 @@
             <Option type="Map" name="map">
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="1000" type="int" name="False (1000)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="1001" type="int" name="True (1001)"/>
             </Option>
           </Option>
@@ -2930,7 +2930,7 @@
               <Option value="15" type="int" name="Ice (15)"/>
               <Option value="17" type="int" name="Macadam (17)"/>
               <Option value="35" type="int" name="Metal (35)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="21" type="int" name="Sand (21)"/>
               <Option value="16" type="int" name="Snow (16)"/>
@@ -2967,7 +2967,7 @@
               <Option value="1" type="int" name="Land Survey Data (1)"/>
               <Option value="3" type="int" name="Monoscopic Imagery (3)"/>
               <Option value="6" type="int" name="Multispectral Imagery (6)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="5" type="int" name="Reported Information (5)"/>
               <Option value="2" type="int" name="Stereoscopic Imagery (2)"/>
@@ -2991,7 +2991,7 @@
               <Option value="10" type="int" name="Inland Water Vessel (10)"/>
               <Option value="5" type="int" name="Lorry (5)"/>
               <Option value="9" type="int" name="Motorcycle (9)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="17" type="int" name="Non-Vehicular (17)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="3" type="int" name="Pedestrian (3)"/>
@@ -3038,7 +3038,7 @@
               <Option value="9999" type="int" name="A SER PREENCHIDO (9999)"/>
               <Option value="1" type="int" name="Formallly Planned (1)"/>
               <Option value="2" type="int" name="Naturally Worn (2)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
             </Option>
           </Option>
         </config>
@@ -3054,7 +3054,7 @@
               <Option value="2" type="int" name="Closed in Winter (2)"/>
               <Option value="3" type="int" name="Fair-weather (3)"/>
               <Option value="4" type="int" name="Limited All-weather (4)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="5" type="int" name="Winter Only (5)"/>
             </Option>
@@ -3071,7 +3071,7 @@
               <Option value="1" type="int" name="Aggregate (1)"/>
               <Option value="2" type="int" name="Bound Surface (2)"/>
               <Option value="3" type="int" name="Flexible Pavement (3)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="4" type="int" name="Rigid Pavement (4)"/>
               <Option value="5" type="int" name="Unimproved (5)"/>
@@ -3090,7 +3090,7 @@
               <Option value="5" type="int" name="Intra-Urban Interconnection Way (5)"/>
               <Option value="4" type="int" name="Local Way (4)"/>
               <Option value="7" type="int" name="Minor Way (7)"/>
-              <Option value="-999999" type="int" name="No Information (-999999)"/>
+              <Option value="-9999" type="int" name="No Information (-9999)"/>
               <Option value="999" type="int" name="Other (999)"/>
               <Option value="1" type="int" name="Primary Way (1)"/>
               <Option value="2" type="int" name="Secondary Way (2)"/>

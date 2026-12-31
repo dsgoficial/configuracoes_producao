@@ -403,7 +403,7 @@
               <Option name="Land Survey Data (1)" type="QString" value="1"/>
               <Option name="Monoscopic Imagery (3)" type="QString" value="3"/>
               <Option name="Multispectral Imagery (6)" type="QString" value="6"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Reported Information (5)" type="QString" value="5"/>
               <Option name="Stereoscopic Imagery (2)" type="QString" value="2"/>

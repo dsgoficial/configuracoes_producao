@@ -613,7 +613,7 @@
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="1" name="Free-standing (1)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="2" name="Retaining (2)"/>
 </Option>

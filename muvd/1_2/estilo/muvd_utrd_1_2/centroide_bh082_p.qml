@@ -579,7 +579,7 @@
 <Option type="QString" value="814" name="National Government (814)"/>
 <Option type="QString" value="488" name="Navigation (488)"/>
 <Option type="QString" value="895" name="Night Club (895)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="465" name="Non-specialized Store (465)"/>
 <Option type="QString" value="230" name="Nonmetallic Mineral Product Manufacturing (230)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
@@ -747,7 +747,7 @@
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="4" name="Dry (4)"/>
 <Option type="QString" value="2" name="Intermittent (2)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="1" name="Perennial (1)"/>
 </Option>
@@ -764,7 +764,7 @@
 <Option type="QString" value="5" name="Basin (5)"/>
 <Option type="QString" value="1" name="Lake (1)"/>
 <Option type="QString" value="7" name="Landlocked Sea (7)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="2" name="Pond (2)"/>
 <Option type="QString" value="4" name="Reservoir (4)"/>
@@ -800,7 +800,7 @@
 <Option type="QString" value="14" name="Brine (14)"/>
 <Option type="QString" value="11" name="Fresh (11)"/>
 <Option type="QString" value="4" name="Mineral (4)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="10" name="Saline (10)"/>
 <Option type="QString" value="13" name="Seawater (13)"/>
@@ -834,7 +834,7 @@
 <Option type="QString" value="1" name="Land Survey Data (1)"/>
 <Option type="QString" value="3" name="Monoscopic Imagery (3)"/>
 <Option type="QString" value="6" name="Multispectral Imagery (6)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="5" name="Reported Information (5)"/>
 <Option type="QString" value="2" name="Stereoscopic Imagery (2)"/>
@@ -851,7 +851,7 @@
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="1000" name="False (1000)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="1001" name="True (1001)"/>
 </Option>
 </Option>
@@ -879,7 +879,7 @@
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="3" name="Contaminated (3)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="4" name="Nonpotable (4)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="999" name="Other (999)"/>

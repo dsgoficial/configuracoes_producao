@@ -278,7 +278,7 @@
 <Option type="QString" value="17" name="Hazelnut (17)"/>
 <Option type="QString" value="11" name="Maize (11)"/>
 <Option type="QString" value="20" name="Millet (20)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="113" name="Nut (113)"/>
 <Option type="QString" value="21" name="Oat (21)"/>
 <Option type="QString" value="22" name="Oil Crop (22)"/>
@@ -350,7 +350,7 @@
 <Option type="QString" value="5" name="Intermingled Trees (5)"/>
 <Option type="QString" value="8" name="Irregular (8)"/>
 <Option type="QString" value="1" name="Linear (1)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="2" name="Regular (2)"/>
 <Option type="QString" value="7" name="Trellised (7)"/>
@@ -368,7 +368,7 @@
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
 <Option type="QString" value="1" name="Fallow (1)"/>
 <Option type="QString" value="2" name="Grazing (2)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="3" name="Permanent (3)"/>
 <Option type="QString" value="5" name="Permanent Irrigation (5)"/>
@@ -394,7 +394,7 @@
 <Option type="QString" value="3" name="Center Pivot (3)"/>
 <Option type="QString" value="1" name="Furrow (1)"/>
 <Option type="QString" value="4" name="Linear Move (4)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="2" name="Overhead (2)"/>
 </Option>
@@ -408,7 +408,7 @@
 <Option type="Map">
 <Option type="Map" name="map">
 <Option type="QString" value="9999" name="A SER PREENCHIDO (9999)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="998" name="Not Applicable (998)"/>
 <Option type="QString" value="1" name="Terraced (1)"/>
 </Option>
@@ -455,7 +455,7 @@
 <Option type="QString" value="1" name="Land Survey Data (1)"/>
 <Option type="QString" value="3" name="Monoscopic Imagery (3)"/>
 <Option type="QString" value="6" name="Multispectral Imagery (6)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="5" name="Reported Information (5)"/>
 <Option type="QString" value="2" name="Stereoscopic Imagery (2)"/>

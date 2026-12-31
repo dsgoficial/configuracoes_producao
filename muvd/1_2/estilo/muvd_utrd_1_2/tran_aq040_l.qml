@@ -380,7 +380,7 @@
             <Option name="map" type="Map">
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="False (1000)" type="QString" value="1000"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="True (1001)" type="QString" value="1001"/>
             </Option>
           </Option>
@@ -397,7 +397,7 @@
               <Option name="Drawbridge (15)" type="QString" value="15"/>
               <Option name="Fixed (17)" type="QString" value="17"/>
               <Option name="Lift-bridge (11)" type="QString" value="11"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Opening (16)" type="QString" value="16"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Retractable (12)" type="QString" value="12"/>
@@ -423,7 +423,7 @@
               <Option name="Deck (3)" type="QString" value="3"/>
               <Option name="Floating (5)" type="QString" value="5"/>
               <Option name="Girder (6)" type="QString" value="6"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Open Spandrel Arch (1)" type="QString" value="1"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Slab (15)" type="QString" value="15"/>
@@ -445,7 +445,7 @@
             <Option name="map" type="Map">
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="False (1000)" type="QString" value="1000"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="True (1001)" type="QString" value="1001"/>
             </Option>
           </Option>
@@ -526,7 +526,7 @@
               <Option name="Hide and/or Textile (153)" type="QString" value="153"/>
               <Option name="Lava (52)" type="QString" value="52"/>
               <Option name="Metal (64)" type="QString" value="64"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Plant Material (45)" type="QString" value="45"/>
               <Option name="Plastic (74)" type="QString" value="74"/>
@@ -579,7 +579,7 @@
               <Option name="Destroyed (6)" type="QString" value="6"/>
               <Option name="Dismantled (5)" type="QString" value="5"/>
               <Option name="Intact (2)" type="QString" value="2"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Unmaintained (3)" type="QString" value="3"/>
             </Option>
@@ -594,7 +594,7 @@
             <Option name="map" type="Map">
               <Option name="A SER PREENCHIDO (9999)" type="QString" value="9999"/>
               <Option name="False (1000)" type="QString" value="1000"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="True (1001)" type="QString" value="1001"/>
             </Option>
           </Option>
@@ -626,7 +626,7 @@
               <Option name="Land Survey Data (1)" type="QString" value="1"/>
               <Option name="Monoscopic Imagery (3)" type="QString" value="3"/>
               <Option name="Multispectral Imagery (6)" type="QString" value="6"/>
-              <Option name="No Information (-999999)" type="QString" value="-999999"/>
+              <Option name="No Information (-9999)" type="QString" value="-9999"/>
               <Option name="Other (999)" type="QString" value="999"/>
               <Option name="Reported Information (5)" type="QString" value="5"/>
               <Option name="Stereoscopic Imagery (2)" type="QString" value="2"/>

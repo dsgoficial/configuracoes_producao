@@ -22,7 +22,7 @@
         {
             "atributo": "ssr",
             "descricao": "ssr - Preencher atributo obrigatório",
-            "regra": "ssr IS 9999",
+            "regra": "ssr = 9999",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "muvd.cul_al013_a"

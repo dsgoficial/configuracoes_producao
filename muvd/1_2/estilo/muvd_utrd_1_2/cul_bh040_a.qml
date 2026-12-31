@@ -360,7 +360,7 @@
               <Option type="QString" name="Destroyed (6)" value="6"/>
               <Option type="QString" name="Dismantled (5)" value="5"/>
               <Option type="QString" name="Intact (2)" value="2"/>
-              <Option type="QString" name="No Information (-999999)" value="-999999"/>
+              <Option type="QString" name="No Information (-9999)" value="-9999"/>
               <Option type="QString" name="Other (999)" value="999"/>
               <Option type="QString" name="Unmaintained (3)" value="3"/>
             </Option>
@@ -393,7 +393,7 @@
               <Option type="QString" name="Land Survey Data (1)" value="1"/>
               <Option type="QString" name="Monoscopic Imagery (3)" value="3"/>
               <Option type="QString" name="Multispectral Imagery (6)" value="6"/>
-              <Option type="QString" name="No Information (-999999)" value="-999999"/>
+              <Option type="QString" name="No Information (-9999)" value="-9999"/>
               <Option type="QString" name="Other (999)" value="999"/>
               <Option type="QString" name="Reported Information (5)" value="5"/>
               <Option type="QString" name="Stereoscopic Imagery (2)" value="2"/>

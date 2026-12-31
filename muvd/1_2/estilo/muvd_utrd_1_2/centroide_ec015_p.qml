@@ -445,7 +445,7 @@
 <Option type="QString" value="1" name="Land Survey Data (1)"/>
 <Option type="QString" value="3" name="Monoscopic Imagery (3)"/>
 <Option type="QString" value="6" name="Multispectral Imagery (6)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="5" name="Reported Information (5)"/>
 <Option type="QString" value="2" name="Stereoscopic Imagery (2)"/>
@@ -464,7 +464,7 @@
 <Option type="QString" value="1" name="Deciduous (1)"/>
 <Option type="QString" value="2" name="Evergreen (2)"/>
 <Option type="QString" value="3" name="Mixed (3)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 </Option>
 </Option>
@@ -523,7 +523,7 @@
 <Option type="QString" value="19" name="Mangrove (19)"/>
 <Option type="QString" value="20" name="Maple (20)"/>
 <Option type="QString" value="22" name="Nipa (22)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="23" name="Oak (23)"/>
 <Option type="QString" value="24" name="Olive (24)"/>
 <Option type="QString" value="57" name="Osier (57)"/>

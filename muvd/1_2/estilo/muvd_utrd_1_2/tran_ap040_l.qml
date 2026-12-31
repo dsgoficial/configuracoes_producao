@@ -328,7 +328,7 @@
 <Option type="QString" value="4" name="Border Crossing (4)"/>
 <Option type="QString" value="2" name="Crossing (2)"/>
 <Option type="QString" value="3" name="Entrance (3)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="1" name="Toll-gate (1)"/>
 </Option>
@@ -361,7 +361,7 @@
 <Option type="QString" value="153" name="Hide and/or Textile (153)"/>
 <Option type="QString" value="52" name="Lava (52)"/>
 <Option type="QString" value="64" name="Metal (64)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="45" name="Plant Material (45)"/>
 <Option type="QString" value="74" name="Plastic (74)"/>
@@ -400,7 +400,7 @@
 <Option type="QString" value="6" name="Destroyed (6)"/>
 <Option type="QString" value="5" name="Dismantled (5)"/>
 <Option type="QString" value="2" name="Intact (2)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="3" name="Unmaintained (3)"/>
 </Option>
@@ -433,7 +433,7 @@
 <Option type="QString" value="1" name="Land Survey Data (1)"/>
 <Option type="QString" value="3" name="Monoscopic Imagery (3)"/>
 <Option type="QString" value="6" name="Multispectral Imagery (6)"/>
-<Option type="QString" value="-999999" name="No Information (-999999)"/>
+<Option type="QString" value="-9999" name="No Information (-9999)"/>
 <Option type="QString" value="999" name="Other (999)"/>
 <Option type="QString" value="5" name="Reported Information (5)"/>
 <Option type="QString" value="2" name="Stereoscopic Imagery (2)"/>
