@@ -121,13 +121,6 @@
         {
             "schema": "edgv",
             "camada": "cobter_massa_dagua_a",
-            "subfase": "Extração da Hidrografia e Altimetria",
-            "camada_apontamento": false,
-            "camada_incomum": false
-        },
-        {
-            "schema": "edgv",
-            "camada": "cobter_massa_dagua_a",
             "subfase": "Verificação Final",
             "camada_apontamento": false,
             "camada_incomum": false
@@ -464,13 +457,6 @@
         {
             "schema": "edgv",
             "camada": "elemnat_ponto_cotado_p",
-            "subfase": "Extração da Hidrografia e Altimetria",
-            "camada_apontamento": false,
-            "camada_incomum": false
-        },
-        {
-            "schema": "edgv",
-            "camada": "elemnat_ponto_cotado_p",
             "subfase": "Verificação Final",
             "camada_apontamento": false,
             "camada_incomum": false
@@ -570,13 +556,6 @@
             "schema": "edgv",
             "camada": "elemnat_trecho_drenagem_l",
             "subfase": "Verificação Final",
-            "camada_apontamento": false,
-            "camada_incomum": false
-        },
-        {
-            "schema": "edgv",
-            "camada": "elemnat_trecho_drenagem_l",
-            "subfase": "Extração de Vias de Deslocamento",
             "camada_apontamento": false,
             "camada_incomum": false
         },
