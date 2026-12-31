@@ -10,7 +10,7 @@
       </rule>
       <rule filter=" &quot;wst&quot; IN (1,2)" key="{eb41a090-d231-48ef-870d-036b371c0a19}" label="WST" symbol="5"/>
       <rule filter=" &quot;wcc&quot; IN (2)" key="{5b6a2e62-2482-4359-bece-b8ea44f678d1}" label="WCC" symbol="6"/>
-      <rule filter=" &quot;lenght_otf&quot; &lt; 300" key="{0399b6de-6211-479c-971c-a64d28fab88d}" symbol="7"/>
+      <rule filter=" &quot;length_otf&quot; &lt; 300" key="{0399b6de-6211-479c-971c-a64d28fab88d}" symbol="7"/>
       <rule checkstate="0" key="{944a6ba5-5fa0-472c-bdcc-579b67a7cc5f}" symbol="8"/>
     </rules>
     <symbols>

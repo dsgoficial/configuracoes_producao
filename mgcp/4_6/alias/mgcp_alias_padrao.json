@@ -10957,7 +10957,7 @@
     },
     {
         "camadaApelido": "Tidal Water Centroide (ABA040)",
-        "camadaNome": "centroide_ba040_a",
+        "camadaNome": "centroide_ba040_p",
         "atributosApelido": [
             {
                 "alias": "Named Feature Identifier (NFI)",
@@ -10999,7 +10999,7 @@
     },
     {
         "camadaApelido": "Aqueduct Centroide (ABH010)",
-        "camadaNome": "centroide_bh010_a",
+        "camadaNome": "centroide_bh010_p",
         "atributosApelido": [
             {
                 "alias": "Condition of Facility (FUN)",
@@ -11049,7 +11049,7 @@
     },
     {
         "camadaApelido": "Bog Centroide (ABH015)",
-        "camadaNome": "centroide_bh015_a",
+        "camadaNome": "centroide_bh015_p",
         "atributosApelido": [
             {
                 "alias": "Bog Type (BOC)",
@@ -11091,7 +11091,7 @@
     },
     {
         "camadaApelido": "Canal Centroide (ABH020)",
-        "camadaNome": "centroide_bh020_a",
+        "camadaNome": "centroide_bh020_p",
         "atributosApelido": [
             {
                 "alias": "Hydrologic Persistence (HYP)",
@@ -11145,7 +11145,7 @@
     },
     {
         "camadaApelido": "Ditch Centroide (ABH030)",
-        "camadaNome": "centroide_bh030_a",
+        "camadaNome": "centroide_bh030_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -11195,7 +11195,7 @@
     },
     {
         "camadaApelido": "Lake Centroide (ABH080)",
-        "camadaNome": "centroide_bh080_a",
+        "camadaNome": "centroide_bh080_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -11241,7 +11241,7 @@
     },
     {
         "camadaApelido": "Reservoir Centroide (ABH130)",
-        "camadaNome": "centroide_bh130_a",
+        "camadaNome": "centroide_bh130_p",
         "atributosApelido": [
             {
                 "alias": "Hydrologic Persistence (HYP)",
@@ -11287,7 +11287,7 @@
     },
     {
         "camadaApelido": "Rice Field Centroide (ABH135)",
-        "camadaNome": "centroide_bh135_a",
+        "camadaNome": "centroide_bh135_p",
         "atributosApelido": [
             {
                 "alias": "Farming Pattern (FFP)",
@@ -11317,7 +11317,7 @@
     },
     {
         "camadaApelido": "River Centroide (ABH140)",
-        "camadaNome": "centroide_bh140_a",
+        "camadaNome": "centroide_bh140_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -11375,7 +11375,7 @@
     },
     {
         "camadaApelido": "Salt Flat Centroide (ABH150)",
-        "camadaNome": "centroide_bh150_a",
+        "camadaNome": "centroide_bh150_p",
         "atributosApelido": [
             {
                 "alias": "Named Feature Identifier (NFI)",
@@ -11413,7 +11413,7 @@
     },
     {
         "camadaApelido": "Sabkha Centroide (ABH160)",
-        "camadaNome": "centroide_bh160_a",
+        "camadaNome": "centroide_bh160_p",
         "atributosApelido": [
             {
                 "alias": "Name Identifier (NFN)",
@@ -11451,7 +11451,7 @@
     },
     {
         "camadaApelido": "Moraine Centroide (ABJ020)",
-        "camadaNome": "centroide_bj020_a",
+        "camadaNome": "centroide_bj020_p",
         "atributosApelido": [
             {
                 "alias": "Horizontal Accuracy Category (ACC)",
@@ -11477,7 +11477,7 @@
     },
     {
         "camadaApelido": "Glacier Centroide (ABJ030)",
-        "camadaNome": "centroide_bj030_a",
+        "camadaNome": "centroide_bj030_p",
         "atributosApelido": [
             {
                 "alias": "Named Feature Identifier (NFI)",
@@ -11515,7 +11515,7 @@
     },
     {
         "camadaApelido": "Snow Field and/or Ice-field Centroide (ABJ100)",
-        "camadaNome": "centroide_bj100_a",
+        "camadaNome": "centroide_bj100_p",
         "atributosApelido": [
             {
                 "alias": "Named Feature Identifier (NFI)",
@@ -11553,7 +11553,7 @@
     },
     {
         "camadaApelido": "Tundra Centroide (ABJ110)",
-        "camadaNome": "centroide_bj110_a",
+        "camadaNome": "centroide_bj110_p",
         "atributosApelido": [
             {
                 "alias": "Horizontal Accuracy Category (ACC)",
@@ -11579,7 +11579,7 @@
     },
     {
         "camadaApelido": "Soil Surface Region Centroide (ADA010)",
-        "camadaNome": "centroide_da010_a",
+        "camadaNome": "centroide_da010_p",
         "atributosApelido": [
             {
                 "alias": "Surface Material Type (SMC)",
@@ -11609,7 +11609,7 @@
     },
     {
         "camadaApelido": "Sand Dunes Centroide (ADB170)",
-        "camadaNome": "centroide_db170_a",
+        "camadaNome": "centroide_db170_p",
         "atributosApelido": [
             {
                 "alias": "Named Feature Identifier (NFI)",
@@ -11655,7 +11655,7 @@
     },
     {
         "camadaApelido": "Crop Land Centroide (AEA010)",
-        "camadaNome": "centroide_ea010_a",
+        "camadaNome": "centroide_ea010_p",
         "atributosApelido": [
             {
                 "alias": "Farming Method (FMM)",
@@ -11697,7 +11697,7 @@
     },
     {
         "camadaApelido": "Orchard Centroide (AEA040)",
-        "camadaNome": "centrode_ea040_a",
+        "camadaNome": "centroide_ea040_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -11743,7 +11743,7 @@
     },
     {
         "camadaApelido": "Vineyard Centroide (AEA050)",
-        "camadaNome": "centroide_ea050_a",
+        "camadaNome": "centroide_ea050_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -11781,7 +11781,7 @@
     },
     {
         "camadaApelido": "Hop Field Centroide (AEA055)",
-        "camadaNome": "centroide_ea055_a",
+        "camadaNome": "centroide_ea055_p",
         "atributosApelido": [
             {
                 "alias": "Horizontal Accuracy Category (ACC)",
@@ -11807,7 +11807,7 @@
     },
     {
         "camadaApelido": "Grassland Centroide (AEB010)",
-        "camadaNome": "centroide_eb010_a",
+        "camadaNome": "centroide_eb010_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -11849,7 +11849,7 @@
     },
     {
         "camadaApelido": "Cane Centroide (AEC010)",
-        "camadaNome": "centroide_ec010_a",
+        "camadaNome": "centroide_ec010_p",
         "atributosApelido": [
             {
                 "alias": "Horizontal Accuracy Category (ACC)",
@@ -11875,7 +11875,7 @@
     },
     {
         "camadaApelido": "Thicket Centroide (AEB020)",
-        "camadaNome": "centroide_eb020_a",
+        "camadaNome": "centroide_eb020_p",
         "atributosApelido": [
             {
                 "alias": "Undergrowth Density (DMB)",
@@ -11943,7 +11943,7 @@
     },
     {
         "camadaApelido": "Cleared Way Centroide (AEC040)",
-        "camadaNome": "centroide_ec040_a",
+        "camadaNome": "centroide_ec040_p",
         "atributosApelido": [
             {
                 "alias": "Horizontal Accuracy Category (ACC)",
@@ -11969,7 +11969,7 @@
     },
     {
         "camadaApelido": "Marsh Centroide (AED010)",
-        "camadaNome": "centroide_ed010_a",
+        "camadaNome": "centroide_ed010_p",
         "atributosApelido": [
             {
                 "alias": "Name Identifier (NFN)",
@@ -12011,7 +12011,7 @@
     },
     {
         "camadaApelido": "Swamp Centroide (AED020)",
-        "camadaNome": "centroide_ed020_a",
+        "camadaNome": "centroide_ed020_p",
         "atributosApelido": [
             {
                 "alias": "Name (NAM)",
@@ -12069,7 +12069,7 @@
     },
     {
         "camadaApelido": "Mangrove Swamp Centroide (AED030)",
-        "camadaNome": "centroide_ed030_a",
+        "camadaNome": "centroide_ed030_p",
         "atributosApelido": [
             {
                 "alias": "Named Feature Identifier (NFI)",
@@ -12115,7 +12115,7 @@
     },
     {
         "camadaApelido": "Void Collection Area Centroide (AZD020)",
-        "camadaNome": "centroide_zd020_a",
+        "camadaNome": "centroide_zd020_p",
         "atributosApelido": [
             {
                 "alias": "Horizontal Accuracy Category (ACC)",

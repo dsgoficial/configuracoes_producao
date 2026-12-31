@@ -49,7 +49,7 @@
         {
             "atributo": "srt",
             "descricao": "srt - Atributo incorreto",
-            "regra": "srt not in (110,112,114)",
+            "regra": "srt not in (2,21,25,110,112,114,116)",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
                 "mgcp.*"
@@ -114,8 +114,8 @@
             "camadas": [
                 "mgcp.centroide_bh140_p",
                 "mgcp.bh140_l",
-                "centroide_ed010_p",
-                "centroide_ed020_p"
+                "mgcp.centroide_ed010_p",
+                "mgcp.centroide_ed020_p"
             ]
         },
         {
@@ -126,8 +126,8 @@
             "camadas": [
                 "mgcp.centroide_bh140_p",
                 "mgcp.bh140_l",
-                "centroide_ed010_p",
-                "centroide_ed020_p"
+                "mgcp.centroide_ed010_p",
+                "mgcp.centroide_ed020_p"
             ]
         },
         {
@@ -138,17 +138,17 @@
             "camadas": [
                 "mgcp.centroide_bh140_p",
                 "mgcp.bh140_l",
-                "mgcp.bh145_p"                
+                "mgcp.bh145_p"
             ]
         },
-          {
+        {
             "atributo": "wst",
             "descricao": "wst - Atributo incomum",
             "regra": "wst not in (998)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "mgcp.centroide_bh140_p",
-                "mgcp.bh140_l"               
+                "mgcp.bh140_l"
             ]
         },
         {
@@ -157,7 +157,7 @@
             "regra": "wst in (0)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
-                "mgcp.bh145_p"               
+                "mgcp.bh145_p"
             ]
         },
         {
@@ -167,7 +167,7 @@
             "tipo_estilo": "Preencher atributo",
             "camadas": [
                 "mgcp.centroide_bh140_p",
-                "mgcp.bh140_l"                
+                "mgcp.bh140_l"
             ]
         },
         {
@@ -177,7 +177,7 @@
             "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "mgcp.centroide_bh140_p",
-                "mgcp.bh140_l"                
+                "mgcp.bh140_l"
             ]
         },
         {
@@ -190,9 +190,6 @@
                 "mgcp.bi020_l",
                 "mgcp.aq130_l",
                 "mgcp.aq040_l",
-                "mgcp.aq065_a",
-                "mgcp.aq040_a",
-                "mgcp.aq040_l",
                 "mgcp.aq065_p"
             ]
         },
@@ -202,7 +199,7 @@
             "regra": "scc in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "centroide_bh080_p"
+                "mgcp.centroide_bh080_p"
             ]
         },
         {
@@ -211,7 +208,7 @@
             "regra": "scc not in (11)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
-                "centroide_bh080_p"
+                "mgcp.centroide_bh080_p"
             ]
         },
         {
@@ -258,7 +255,6 @@
                 "mgcp.bi020_p",
                 "mgcp.aq130_a",
                 "mgcp.aq130_l",
-                "mgcp.aq130_l",
                 "mgcp.aq125_a",
                 "mgcp.aq125_p",
                 "mgcp.aq040_a",
@@ -296,7 +292,7 @@
             "regra": "swt in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "mgcp.bh070_p"
+                "mgcp.bh170_p"
             ]
         },
         {
@@ -305,7 +301,7 @@
             "regra": "swt not in (4)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
-                "mgcp.bh070_p"
+                "mgcp.bh170_p"
             ]
         },
         {
@@ -368,7 +364,7 @@
         {
             "atributo": "loc",
             "descricao": "loc - Atributo incomum",
-            "regra": "sep not in (44)",
+            "regra": "loc not in (44)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "mgcp.ap030_l",
@@ -406,7 +402,6 @@
                 "mgcp.gb045_a",
                 "mgcp.gb075_a",
                 "mgcp.gb030_p",
-                "mgcp.gb030_a",
                 "mgcp.bh070_l",
                 "mgcp.bh070_p"
             ]
@@ -429,8 +424,7 @@
                 "mgcp.gb055_a",
                 "mgcp.gb045_a",
                 "mgcp.gb075_a",
-                "mgcp.gb030_p",
-                "mgcp.gb030_a"
+                "mgcp.gb030_p"
             ]
         },
         {
@@ -450,8 +444,8 @@
             "regra": "wtc not in (1)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
-                "mgcp.ap030_l"               
-            ]            
+                "mgcp.ap030_l"
+            ]
         },
         {
             "atributo": "wtc",
@@ -461,7 +455,7 @@
             "camadas": [
                 "mgcp.ap010_l",
                 "mgcp.ap050_l"
-            ]            
+            ]
         },
         {
             "atributo": "gaw",
@@ -479,7 +473,7 @@
             "tipo_estilo": "Preencher atributo",
             "camadas": [
                 "mgcp.an010_l"
-            ]            
+            ]
         },
         {
             "atributo": "rgc",
@@ -768,7 +762,7 @@
             "camadas": [
                 "mgcp.centroide_ed020_p"
             ]
-        },        
+        },
         {
             "atributo": "dmb",
             "descricao": "dmb - Preencher atributo",
@@ -826,18 +820,18 @@
             ]
         },
         {
-            "atributo": "ffm",
-            "descricao": "ffm - Preencher atributo",
-            "regra": "ffm in (9999)",
+            "atributo": "fmm",
+            "descricao": "fmm - Preencher atributo",
+            "regra": "fmm in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
                 "mgcp.centroide_ea010_p"
             ]
         },
         {
-            "atributo": "ffm",
-            "descricao": "ffm - Atributo incomum",
-            "regra": "ffm not in (3)",
+            "atributo": "fmm",
+            "descricao": "fmm - Atributo incomum",
+            "regra": "fmm not in (3)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "mgcp.centroide_ea010_p"
@@ -892,8 +886,6 @@
                 "mgcp.ak160_p",
                 "mgcp.al015_a",
                 "mgcp.al015_p",
-                "mgcp.al015_a",
-                "mgcp.al015_p",
                 "mgcp.at030_l"
             ]
         },
@@ -906,8 +898,6 @@
                 "mgcp.ab000_a",
                 "mgcp.ak160_a",
                 "mgcp.ak160_p",
-                "mgcp.al015_a",
-                "mgcp.al015_p",
                 "mgcp.al015_a",
                 "mgcp.al015_p",
                 "mgcp.at030_l"
@@ -942,9 +932,9 @@
         },
         {
             "atributo": "voi",
-            "descricao": "voi - Atributo incorreto",
-            "regra": "hgt not in (UNK)",
-            "tipo_estilo": "Atributo incorreto",
+            "descricao": "voi - Atributo incomum",
+            "regra": "voi != 'UNK'",
+            "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "mgcp.*"
             ]
@@ -1078,7 +1068,7 @@
             "regra": "cab in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "mgcp.at042_l"
+                "mgcp.at042_p"
             ]
         },
         {
@@ -1087,7 +1077,7 @@
             "regra": "tos in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "mgcp.at042_l"
+                "mgcp.at042_p"
             ]
         },
         {
@@ -1096,7 +1086,7 @@
             "regra": "tos not in (1)",
             "tipo_estilo": "Atributo incomum",
             "camadas": [
-                "mgcp.at042_l"
+                "mgcp.at042_p"
             ]
         },
         {
@@ -1146,9 +1136,9 @@
         },
         {
             "atributo": "iko",
-            "descricao": "iko - Atributo incorreto",
-            "regra": "iko != N_A",
-            "tipo_estilo": "Atributo incorreto",
+            "descricao": "iko - Atributo incomum",
+            "regra": "iko != 'N_A'",
+            "tipo_estilo": "Atributo incomum",
             "camadas": [
                 "mgcp.gb005_a"
             ]
@@ -1161,7 +1151,7 @@
             "camadas": [
                 "mgcp.gb005_a",
                 "mgcp.gb055_a",
-                "mgcp.gb030_a"
+                "mgcp.gb030_p"
             ]
         },
         {
@@ -1172,7 +1162,7 @@
             "camadas": [
                 "mgcp.gb005_a",
                 "mgcp.gb055_a",
-                "mgcp.gb030_a"
+                "mgcp.gb030_p"
             ]
         },
         {
@@ -1240,7 +1230,7 @@
             "regra": "haf in (9999)",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "mgcp.gb030_a"
+                "mgcp.gb030_p"
             ]
         },
         {
@@ -1329,7 +1319,6 @@
             "regra": "wd1 is NULL",
             "tipo_estilo": "Preencher atributo",
             "camadas": [
-                "mgcp.aq040_a",
                 "mgcp.aq040_l"
             ]
         },
@@ -1339,8 +1328,7 @@
             "regra": "wd1 > wid",
             "tipo_estilo": "Atributo incorreto",
             "camadas": [
-                "mgcp.aq040_l",
-                "mgcp.aq040_a"
+                "mgcp.aq040_l"
             ]
         },
         {
