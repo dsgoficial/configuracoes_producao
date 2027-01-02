@@ -1,8 +1,8 @@
 {
-    "nome": "Conjunto de dados geoespaciais vetoriais para Carta Ortoimagem em EDGV Topo 2.0 v1.0.0",
+    "nome": "Conjunto de dados geoespaciais vetoriais para Carta Ortoimagem em EDGV Topo 2.0 v1.0.1",
     "descricao": "Linha de produção dos vetores da carta ortoimagem, na base contínua em EDGV Topo 2.0. Só as classes do produto orto; o corte por atributo (via federal e estadual, drenagem com nome) é aplicado na criação do banco de edição.",
-    "versao": "1.0.0",
-    "nome_abrev": "cdgv_orto_edgv_3topo20_v1.0.0",
+    "versao": "1.0.1",
+    "nome_abrev": "cdgv_orto_edgv_3topo20_v1.0.1",
     "tipo_produto_id": 22,
     "fases": [
         {
@@ -841,7 +841,7 @@
         },
         {
             "schema": "edgv",
-            "camada": "infra_ferrovia_l",
+            "camada": "infra_elemento_viario_l",
             "subfase": "Validação da Ligação",
             "camada_apontamento": false,
             "camada_incomum": false
@@ -849,7 +849,28 @@
         {
             "schema": "edgv",
             "camada": "infra_ferrovia_l",
+            "subfase": "Validação da Ligação",
+            "camada_apontamento": false,
+            "camada_incomum": false
+        },
+        {
+            "schema": "edgv",
+            "camada": "infra_elemento_viario_l",
             "subfase": "Validação Nível Produto",
+            "camada_apontamento": false,
+            "camada_incomum": false
+        },
+        {
+            "schema": "edgv",
+            "camada": "infra_ferrovia_l",
+            "subfase": "Validação Nível Produto",
+            "camada_apontamento": false,
+            "camada_incomum": false
+        },
+        {
+            "schema": "edgv",
+            "camada": "infra_elemento_viario_l",
+            "subfase": "Verificação Final",
             "camada_apontamento": false,
             "camada_incomum": false
         },
